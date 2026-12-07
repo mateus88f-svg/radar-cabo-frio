@@ -1,0 +1,4425 @@
+{
+ "ok": true,
+ "demo": false,
+ "provider": "Google Flights (SerpApi)",
+ "params": {
+  "id": "mxcorblp-uro4",
+  "dest": "MIA",
+  "date": "2026-12-10",
+  "flex": 0,
+  "dir": "out",
+  "cabin": "economy",
+  "hubs": [
+   "GRU",
+   "CGH",
+   "VCP"
+  ],
+  "mix": true
+ },
+ "route": "CFB-MIA",
+ "dest": "MIA",
+ "direction": "out",
+ "cabin": "economy",
+ "dates": [
+  "2026-12-10"
+ ],
+ "skipped": [],
+ "cfbWeekdays": [
+  0,
+  1,
+  4,
+  5
+ ],
+ "baseline": {
+  "value": 4111,
+  "n": 1,
+  "median": 2594,
+  "p25": 2594,
+  "min": 2594,
+  "source": "histórico do monitor + faixa típica do Google"
+ },
+ "calendar": [
+  {
+   "date": "2026-12-10",
+   "cash": 2594,
+   "effective": 2594,
+   "level": "imperdivel",
+   "count": 29
+  }
+ ],
+ "itineraries": [
+  {
+   "id": "1n0eihu",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T05:20",
+     "arriveAt": "2026-12-11T15:08",
+     "durationMin": 708,
+     "segments": [
+      {
+       "carrier": "DM",
+       "carrierName": "Arajet",
+       "flightNo": "6087",
+       "origin": "GRU",
+       "destination": "PUJ",
+       "departAt": "2026-12-11T05:20",
+       "arriveAt": "2026-12-11T11:20",
+       "durationMin": 420
+      },
+      {
+       "carrier": "DM",
+       "carrierName": "Arajet",
+       "flightNo": "5102",
+       "origin": "PUJ",
+       "destination": "MIA",
+       "departAt": "2026-12-11T13:21",
+       "arriveAt": "2026-12-11T15:08",
+       "durationMin": 167
+      }
+     ],
+     "cash": 2048,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "DM"
+     ],
+     "stops": 1,
+     "key": "serpapi:DM6087@2026-12-11T05:20+DM5102@2026-12-11T13:21"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 500,
+    "required": 180,
+    "ground": 0,
+    "slack": 320,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "DM"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "DM"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T15:08",
+   "durationMin": 1288,
+   "cash": 2594,
+   "effective": 2594,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 2048,
+      "effective": 2048
+     }
+    ],
+    "effective": 2594,
+    "cashPart": 2594,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 92600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.369,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4111,
+    "savings": 1517,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "nuqs9u",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T23:30",
+     "arriveAt": "2026-12-12T11:15",
+     "durationMin": 825,
+     "segments": [
+      {
+       "carrier": "DM",
+       "carrierName": "Arajet",
+       "flightNo": "6029",
+       "origin": "GRU",
+       "destination": "PUJ",
+       "departAt": "2026-12-11T23:30",
+       "arriveAt": "2026-12-12T05:30",
+       "durationMin": 420
+      },
+      {
+       "carrier": "DM",
+       "carrierName": "Arajet",
+       "flightNo": "5100",
+       "origin": "PUJ",
+       "destination": "MIA",
+       "departAt": "2026-12-12T09:28",
+       "arriveAt": "2026-12-12T11:15",
+       "durationMin": 167
+      }
+     ],
+     "cash": 2048,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "DM"
+     ],
+     "stops": 1,
+     "key": "serpapi:DM6029@2026-12-11T23:30+DM5100@2026-12-12T09:28"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1590,
+    "required": 180,
+    "ground": 0,
+    "slack": 1410,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "DM"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "DM"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:15",
+   "durationMin": 2495,
+   "cash": 2594,
+   "effective": 2594,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 2048,
+      "effective": 2048
+     }
+    ],
+    "effective": 2594,
+    "cashPart": 2594,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 92600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.369,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4111,
+    "savings": 1517,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "o7haew",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T02:25",
+     "arriveAt": "2026-12-12T00:05",
+     "durationMin": 1420,
+     "segments": [
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "160",
+       "origin": "GRU",
+       "destination": "BOG",
+       "departAt": "2026-12-11T02:25",
+       "arriveAt": "2026-12-11T06:25",
+       "durationMin": 360
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "6",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T20:05",
+       "arriveAt": "2026-12-12T00:05",
+       "durationMin": 240
+      }
+     ],
+     "cash": 2628,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AV"
+     ],
+     "stops": 1,
+     "key": "serpapi:AV160@2026-12-11T02:25+AV6@2026-12-11T20:05"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 325,
+    "required": 180,
+    "ground": 0,
+    "slack": 145,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "ok",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T00:05",
+   "durationMin": 1825,
+   "cash": 3174,
+   "effective": 3174,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 2628,
+      "effective": 2628
+     }
+    ],
+    "effective": 3174,
+    "cashPart": 3174,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 113400
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.228,
+    "level": "otima",
+    "label": "Ótimo preço",
+    "reference": 4111,
+    "savings": 937,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1wvkx59",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T17:25",
+     "arriveAt": "2026-12-13T00:05",
+     "durationMin": 1960,
+     "segments": [
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "184",
+       "origin": "GRU",
+       "destination": "BOG",
+       "departAt": "2026-12-11T17:25",
+       "arriveAt": "2026-12-11T21:30",
+       "durationMin": 365
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "6",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-12T20:05",
+       "arriveAt": "2026-12-13T00:05",
+       "durationMin": 240
+      }
+     ],
+     "cash": 2628,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AV"
+     ],
+     "stops": 1,
+     "key": "serpapi:AV184@2026-12-11T17:25+AV6@2026-12-12T20:05"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1225,
+    "required": 180,
+    "ground": 0,
+    "slack": 1045,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-13T00:05",
+   "durationMin": 3265,
+   "cash": 3174,
+   "effective": 3174,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 2628,
+      "effective": 2628
+     }
+    ],
+    "effective": 3174,
+    "cashPart": 3174,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 113400
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.228,
+    "level": "otima",
+    "label": "Ótimo preço",
+    "reference": 4111,
+    "savings": 937,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "7wx2y5",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T15:40",
+     "arriveAt": "2026-12-12T15:25",
+     "durationMin": 1545,
+     "segments": [
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1247",
+       "origin": "GRU",
+       "destination": "AEP",
+       "departAt": "2026-12-11T15:40",
+       "arriveAt": "2026-12-11T18:40",
+       "durationMin": 180
+      },
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1304",
+       "origin": "EZE",
+       "destination": "MIA",
+       "departAt": "2026-12-12T08:10",
+       "arriveAt": "2026-12-12T15:25",
+       "durationMin": 555
+      }
+     ],
+     "cash": 3169,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AR"
+     ],
+     "stops": 1,
+     "key": "serpapi:AR1247@2026-12-11T15:40+AR1304@2026-12-12T08:10"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1120,
+    "required": 180,
+    "ground": 0,
+    "slack": 940,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AR"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Aerolíneas Argentinas"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:25",
+   "durationMin": 2745,
+   "cash": 3715,
+   "effective": 3715,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3169,
+      "effective": 3169
+     }
+    ],
+    "effective": 3715,
+    "cashPart": 3715,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 132700
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.096,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4111,
+    "savings": 396,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1amg58t",
+   "type": "protected",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "MIA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T05:25",
+     "durationMin": 705,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8190",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-10T23:00",
+       "arriveAt": "2026-12-11T05:25",
+       "durationMin": 505
+      }
+     ],
+     "cash": 4668,
+     "awards": [],
+     "typical": [
+      3900,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 1,
+     "key": "serpapi:LA4615@2026-12-10T19:40+LA8190@2026-12-10T23:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 120,
+    "required": 0,
+    "ground": 0,
+    "slack": 120,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "protegida",
+    "protected": true
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T05:25",
+   "durationMin": 705,
+   "cash": 4668,
+   "effective": 4668,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 4668,
+      "effective": 4668
+     }
+    ],
+    "effective": 4668,
+    "cashPart": 4668,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 166700
+   },
+   "typicalHint": [
+    4850
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.135,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -557,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "cw4gwx",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T10:15",
+     "arriveAt": "2026-12-11T16:40",
+     "durationMin": 505,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8194",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T10:15",
+       "arriveAt": "2026-12-11T16:40",
+       "durationMin": 505
+      }
+     ],
+     "cash": 4567,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA8194@2026-12-11T10:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 795,
+    "required": 180,
+    "ground": 0,
+    "slack": 615,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T16:40",
+   "durationMin": 1380,
+   "cash": 5113,
+   "effective": 5113,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4567,
+      "effective": 4567
+     }
+    ],
+    "effective": 5113,
+    "cashPart": 5113,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 182600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.244,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1002,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "yg2ab1",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T12:35",
+     "arriveAt": "2026-12-11T18:55",
+     "durationMin": 500,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8198",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T12:35",
+       "arriveAt": "2026-12-11T18:55",
+       "durationMin": 500
+      }
+     ],
+     "cash": 4567,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA8198@2026-12-11T12:35"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 935,
+    "required": 180,
+    "ground": 0,
+    "slack": 755,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T18:55",
+   "durationMin": 1515,
+   "cash": 5113,
+   "effective": 5113,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4567,
+      "effective": 4567
+     }
+    ],
+    "effective": 5113,
+    "cashPart": 5113,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 182600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.244,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1002,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1febesl",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T23:00",
+     "arriveAt": "2026-12-12T05:25",
+     "durationMin": 505,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8190",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:00",
+       "arriveAt": "2026-12-12T05:25",
+       "durationMin": 505
+      }
+     ],
+     "cash": 4567,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA8190@2026-12-11T23:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1560,
+    "required": 180,
+    "ground": 0,
+    "slack": 1380,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T05:25",
+   "durationMin": 2145,
+   "cash": 5113,
+   "effective": 5113,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4567,
+      "effective": 4567
+     }
+    ],
+    "effective": 5113,
+    "cashPart": 5113,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 182600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.244,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1002,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1hy9irw",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T15:20",
+     "arriveAt": "2026-12-13T00:24",
+     "durationMin": 2104,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4037",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T15:20",
+       "arriveAt": "2026-12-11T16:25",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "85",
+       "origin": "GIG",
+       "destination": "YYZ",
+       "departAt": "2026-12-11T21:00",
+       "arriveAt": "2026-12-12T05:30",
+       "durationMin": 630
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "1648",
+       "origin": "YYZ",
+       "destination": "MIA",
+       "departAt": "2026-12-12T20:55",
+       "arriveAt": "2026-12-13T00:24",
+       "durationMin": 209
+      }
+     ],
+     "cash": 4905,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "AC"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4037@2026-12-11T15:20+AC85@2026-12-11T21:00+AC1648@2026-12-12T20:55"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1100,
+    "required": 290,
+    "ground": 110,
+    "slack": 810,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "AC"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "Air Canada"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-13T00:24",
+   "durationMin": 3284,
+   "cash": 5451,
+   "effective": 5451,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4905,
+      "effective": 4905
+     }
+    ],
+    "effective": 5451,
+    "cashPart": 5451,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 194700
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.326,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1340,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "sv05c9",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T00:05",
+     "arriveAt": "2026-12-11T06:40",
+     "durationMin": 515,
+     "segments": [
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "906",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T00:05",
+       "arriveAt": "2026-12-11T06:40",
+       "durationMin": 515
+      }
+     ],
+     "cash": 5182,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AA"
+     ],
+     "stops": 0,
+     "key": "serpapi:AA906@2026-12-11T00:05"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 185,
+    "required": 180,
+    "ground": 0,
+    "slack": 5,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "apertada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T06:40",
+   "durationMin": 780,
+   "cash": 5728,
+   "effective": 5728,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5182,
+      "effective": 5182
+     }
+    ],
+    "effective": 5728,
+    "cashPart": 5728,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 204600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.393,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1617,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "fq009r",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T22:35",
+     "arriveAt": "2026-12-12T05:10",
+     "durationMin": 515,
+     "segments": [
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "958",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T22:35",
+       "arriveAt": "2026-12-12T05:10",
+       "durationMin": 515
+      }
+     ],
+     "cash": 5182,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AA"
+     ],
+     "stops": 0,
+     "key": "serpapi:AA958@2026-12-11T22:35"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1535,
+    "required": 180,
+    "ground": 0,
+    "slack": 1355,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T05:10",
+   "durationMin": 2130,
+   "cash": 5728,
+   "effective": 5728,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5182,
+      "effective": 5182
+     }
+    ],
+    "effective": 5728,
+    "cashPart": 5728,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 204600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.393,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1617,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1oo95oa",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-11T23:15",
+     "arriveAt": "2026-12-12T05:50",
+     "durationMin": 515,
+     "segments": [
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "930",
+       "origin": "GRU",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:15",
+       "arriveAt": "2026-12-12T05:50",
+       "durationMin": 515
+      }
+     ],
+     "cash": 5182,
+     "awards": [],
+     "typical": [
+      1950,
+      3800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AA"
+     ],
+     "stops": 0,
+     "key": "serpapi:AA930@2026-12-11T23:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1575,
+    "required": 180,
+    "ground": 0,
+    "slack": 1395,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T05:50",
+   "durationMin": 2170,
+   "cash": 5728,
+   "effective": 5728,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5182,
+      "effective": 5182
+     }
+    ],
+    "effective": 5728,
+    "cashPart": 5728,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 204600
+   },
+   "typicalHint": [
+    517.5,
+    2875
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.393,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1617,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "12w5afz",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T06:40",
+     "arriveAt": "2026-12-11T15:45",
+     "durationMin": 665,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1402",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T06:40",
+       "arriveAt": "2026-12-11T08:30",
+       "durationMin": 110
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "7748",
+       "origin": "BSB",
+       "destination": "MIA",
+       "departAt": "2026-12-11T09:55",
+       "arriveAt": "2026-12-11T15:45",
+       "durationMin": 470
+      }
+     ],
+     "cash": 5187,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 1,
+     "key": "serpapi:G31402@2026-12-11T06:40+G37748@2026-12-11T09:55"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 580,
+    "required": 270,
+    "ground": 90,
+    "slack": 310,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T15:45",
+   "durationMin": 1325,
+   "cash": 5733,
+   "effective": 5733,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5187,
+      "effective": 5187
+     }
+    ],
+    "effective": 5733,
+    "cashPart": 5733,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 204800
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.395,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1622,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "6ks2jh",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T21:10",
+     "arriveAt": "2026-12-12T15:45",
+     "durationMin": 1235,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1286",
+       "origin": "CGH",
+       "destination": "POA",
+       "departAt": "2026-12-11T21:10",
+       "arriveAt": "2026-12-11T22:55",
+       "durationMin": 105
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1797",
+       "origin": "POA",
+       "destination": "BSB",
+       "departAt": "2026-12-12T05:25",
+       "arriveAt": "2026-12-12T07:50",
+       "durationMin": 145
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "7748",
+       "origin": "BSB",
+       "destination": "MIA",
+       "departAt": "2026-12-12T09:55",
+       "arriveAt": "2026-12-12T15:45",
+       "durationMin": 470
+      }
+     ],
+     "cash": 5187,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31286@2026-12-11T21:10+G31797@2026-12-12T05:25+G37748@2026-12-12T09:55"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1450,
+    "required": 270,
+    "ground": 90,
+    "slack": 1180,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:45",
+   "durationMin": 2765,
+   "cash": 5733,
+   "effective": 5733,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5187,
+      "effective": 5187
+     }
+    ],
+    "effective": 5733,
+    "cashPart": 5733,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 204800
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.395,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1622,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "12cxc3w",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T08:35",
+     "arriveAt": "2026-12-12T05:50",
+     "durationMin": 1395,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3150",
+       "origin": "CGH",
+       "destination": "POA",
+       "departAt": "2026-12-11T08:35",
+       "arriveAt": "2026-12-11T10:15",
+       "durationMin": 100
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "741",
+       "origin": "POA",
+       "destination": "SCL",
+       "departAt": "2026-12-11T17:40",
+       "arriveAt": "2026-12-11T20:55",
+       "durationMin": 195
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "500",
+       "origin": "SCL",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:10",
+       "arriveAt": "2026-12-12T05:50",
+       "durationMin": 520
+      }
+     ],
+     "cash": 5260,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA3150@2026-12-11T08:35+LA741@2026-12-11T17:40+LA500@2026-12-11T23:10"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 695,
+    "required": 270,
+    "ground": 90,
+    "slack": 425,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T05:50",
+   "durationMin": 2170,
+   "cash": 5806,
+   "effective": 5806,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5260,
+      "effective": 5260
+     }
+    ],
+    "effective": 5806,
+    "cashPart": 5806,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 207400
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.412,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1695,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1ucq3pb",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T21:05",
+     "arriveAt": "2026-12-12T19:25",
+     "durationMin": 1460,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3164",
+       "origin": "CGH",
+       "destination": "POA",
+       "departAt": "2026-12-11T21:05",
+       "arriveAt": "2026-12-11T22:45",
+       "durationMin": 100
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "2423",
+       "origin": "POA",
+       "destination": "LIM",
+       "departAt": "2026-12-12T07:30",
+       "arriveAt": "2026-12-12T10:25",
+       "durationMin": 295
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "2694",
+       "origin": "LIM",
+       "destination": "MIA",
+       "departAt": "2026-12-12T13:30",
+       "arriveAt": "2026-12-12T19:25",
+       "durationMin": 355
+      }
+     ],
+     "cash": 5260,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA3164@2026-12-11T21:05+LA2423@2026-12-12T07:30+LA2694@2026-12-12T13:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1445,
+    "required": 270,
+    "ground": 90,
+    "slack": 1175,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T19:25",
+   "durationMin": 2985,
+   "cash": 5806,
+   "effective": 5806,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5260,
+      "effective": 5260
+     }
+    ],
+    "effective": 5806,
+    "cashPart": 5806,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 207400
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.412,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1695,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "wo7y0d",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T15:20",
+     "arriveAt": "2026-12-12T11:09",
+     "durationMin": 1309,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4037",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T15:20",
+       "arriveAt": "2026-12-11T16:25",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "85",
+       "origin": "GIG",
+       "destination": "YYZ",
+       "departAt": "2026-12-11T21:00",
+       "arriveAt": "2026-12-12T05:30",
+       "durationMin": 630
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "1642",
+       "origin": "YYZ",
+       "destination": "MIA",
+       "departAt": "2026-12-12T07:40",
+       "arriveAt": "2026-12-12T11:09",
+       "durationMin": 209
+      }
+     ],
+     "cash": 5545,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "AC"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4037@2026-12-11T15:20+AC85@2026-12-11T21:00+AC1642@2026-12-12T07:40"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1100,
+    "required": 290,
+    "ground": 110,
+    "slack": 810,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "AC"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "Air Canada"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:09",
+   "durationMin": 2489,
+   "cash": 6091,
+   "effective": 6091,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5545,
+      "effective": 5545
+     }
+    ],
+    "effective": 6091,
+    "cashPart": 6091,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 217500
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.482,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -1980,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "860qyo",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T21:55",
+     "arriveAt": "2026-12-12T15:45",
+     "durationMin": 1190,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1640",
+       "origin": "CGH",
+       "destination": "REC",
+       "departAt": "2026-12-11T21:55",
+       "arriveAt": "2026-12-12T01:05",
+       "durationMin": 190
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1703",
+       "origin": "REC",
+       "destination": "BSB",
+       "departAt": "2026-12-12T04:45",
+       "arriveAt": "2026-12-12T07:25",
+       "durationMin": 160
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "7748",
+       "origin": "BSB",
+       "destination": "MIA",
+       "departAt": "2026-12-12T09:55",
+       "arriveAt": "2026-12-12T15:45",
+       "durationMin": 470
+      }
+     ],
+     "cash": 5575,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31640@2026-12-11T21:55+G31703@2026-12-12T04:45+G37748@2026-12-12T09:55"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1495,
+    "required": 270,
+    "ground": 90,
+    "slack": 1225,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:45",
+   "durationMin": 2765,
+   "cash": 6121,
+   "effective": 6121,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5575,
+      "effective": 5575
+     }
+    ],
+    "effective": 6121,
+    "cashPart": 6121,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 218600
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.489,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -2010,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1r43oah",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T04:35",
+     "arriveAt": "2026-12-12T04:55",
+     "durationMin": 1580,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1909",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T04:35",
+       "arriveAt": "2026-12-11T05:45",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "964",
+       "origin": "GIG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T22:15",
+       "arriveAt": "2026-12-12T04:55",
+       "durationMin": 520
+      }
+     ],
+     "cash": 5694,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AA"
+     ],
+     "stops": 1,
+     "key": "serpapi:G31909@2026-12-11T04:35+AA964@2026-12-11T22:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 455,
+    "required": 290,
+    "ground": 110,
+    "slack": 165,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T04:55",
+   "durationMin": 2115,
+   "cash": 6240,
+   "effective": 6240,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5694,
+      "effective": 5694
+     }
+    ],
+    "effective": 6240,
+    "cashPart": 6240,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 222900
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.518,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -2129,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "6fmmcc",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T21:10",
+     "arriveAt": "2026-12-12T19:25",
+     "durationMin": 1455,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4546",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T21:10",
+       "arriveAt": "2026-12-11T22:55",
+       "durationMin": 105
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "2403",
+       "origin": "BSB",
+       "destination": "LIM",
+       "departAt": "2026-12-12T09:05",
+       "arriveAt": "2026-12-12T11:50",
+       "durationMin": 285
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "2694",
+       "origin": "LIM",
+       "destination": "MIA",
+       "departAt": "2026-12-12T13:30",
+       "arriveAt": "2026-12-12T19:25",
+       "durationMin": 355
+      }
+     ],
+     "cash": 5762,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA4546@2026-12-11T21:10+LA2403@2026-12-12T09:05+LA2694@2026-12-12T13:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1450,
+    "required": 270,
+    "ground": 90,
+    "slack": 1180,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T19:25",
+   "durationMin": 2985,
+   "cash": 6308,
+   "effective": 6308,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5762,
+      "effective": 5762
+     }
+    ],
+    "effective": 6308,
+    "cashPart": 6308,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 225300
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.534,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -2197,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1knvpa9",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T11:10",
+     "arriveAt": "2026-12-12T02:50",
+     "durationMin": 1060,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1446",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T11:10",
+       "arriveAt": "2026-12-11T12:15",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "146",
+       "origin": "GIG",
+       "destination": "BOG",
+       "departAt": "2026-12-11T16:50",
+       "arriveAt": "2026-12-11T21:10",
+       "durationMin": 380
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "8",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:00",
+       "arriveAt": "2026-12-12T02:50",
+       "durationMin": 230
+      }
+     ],
+     "cash": 6247,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AV"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31446@2026-12-11T11:10+AV146@2026-12-11T16:50+AV8@2026-12-11T23:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 850,
+    "required": 270,
+    "ground": 90,
+    "slack": 580,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T02:50",
+   "durationMin": 1990,
+   "cash": 6793,
+   "effective": 6793,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 6247,
+      "effective": 6247
+     }
+    ],
+    "effective": 6793,
+    "cashPart": 6793,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 242600
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.652,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -2682,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "i08mya",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T18:45",
+     "arriveAt": "2026-12-12T11:40",
+     "durationMin": 1135,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1450",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T18:45",
+       "arriveAt": "2026-12-11T19:55",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "198",
+       "origin": "GIG",
+       "destination": "BOG",
+       "departAt": "2026-12-12T01:40",
+       "arriveAt": "2026-12-12T06:00",
+       "durationMin": 380
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "126",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-12T07:40",
+       "arriveAt": "2026-12-12T11:40",
+       "durationMin": 240
+      }
+     ],
+     "cash": 6247,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AV"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31450@2026-12-11T18:45+AV198@2026-12-12T01:40+AV126@2026-12-12T07:40"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1305,
+    "required": 270,
+    "ground": 90,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:40",
+   "durationMin": 2520,
+   "cash": 6793,
+   "effective": 6793,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 6247,
+      "effective": 6247
+     }
+    ],
+    "effective": 6793,
+    "cashPart": 6793,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 242600
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.652,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -2682,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "rdps2q",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T14:35",
+     "arriveAt": "2026-12-12T11:09",
+     "durationMin": 1354,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1448",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T14:35",
+       "arriveAt": "2026-12-11T15:40",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "85",
+       "origin": "GIG",
+       "destination": "YYZ",
+       "departAt": "2026-12-11T21:00",
+       "arriveAt": "2026-12-12T05:30",
+       "durationMin": 630
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "1642",
+       "origin": "YYZ",
+       "destination": "MIA",
+       "departAt": "2026-12-12T07:40",
+       "arriveAt": "2026-12-12T11:09",
+       "durationMin": 209
+      }
+     ],
+     "cash": 7401,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AC"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31448@2026-12-11T14:35+AC85@2026-12-11T21:00+AC1642@2026-12-12T07:40"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1055,
+    "required": 270,
+    "ground": 90,
+    "slack": 785,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AC"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Air Canada"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:09",
+   "durationMin": 2489,
+   "cash": 7947,
+   "effective": 7947,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 7401,
+      "effective": 7401
+     }
+    ],
+    "effective": 7947,
+    "cashPart": 7947,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 283800
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.933,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -3836,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "5187si",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T10:50",
+     "arriveAt": "2026-12-12T04:55",
+     "durationMin": 1205,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "2095",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T10:50",
+       "arriveAt": "2026-12-11T12:00",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "964",
+       "origin": "GIG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T22:15",
+       "arriveAt": "2026-12-12T04:55",
+       "durationMin": 520
+      }
+     ],
+     "cash": 7806,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AA"
+     ],
+     "stops": 1,
+     "key": "serpapi:G32095@2026-12-11T10:50+AA964@2026-12-11T22:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 830,
+    "required": 290,
+    "ground": 110,
+    "slack": 540,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T04:55",
+   "durationMin": 2115,
+   "cash": 8352,
+   "effective": 8352,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 7806,
+      "effective": 7806
+     }
+    ],
+    "effective": 8352,
+    "cashPart": 8352,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 298300
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.032,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -4241,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "hwp36h",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T10:50",
+     "arriveAt": "2026-12-12T02:50",
+     "durationMin": 1080,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "2095",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T10:50",
+       "arriveAt": "2026-12-11T12:00",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "146",
+       "origin": "GIG",
+       "destination": "BOG",
+       "departAt": "2026-12-11T16:50",
+       "arriveAt": "2026-12-11T21:10",
+       "durationMin": 380
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "8",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:00",
+       "arriveAt": "2026-12-12T02:50",
+       "durationMin": 230
+      }
+     ],
+     "cash": 8541,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AV"
+     ],
+     "stops": 2,
+     "key": "serpapi:G32095@2026-12-11T10:50+AV146@2026-12-11T16:50+AV8@2026-12-11T23:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 830,
+    "required": 290,
+    "ground": 110,
+    "slack": 540,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T02:50",
+   "durationMin": 1990,
+   "cash": 9087,
+   "effective": 9087,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 8541,
+      "effective": 8541
+     }
+    ],
+    "effective": 9087,
+    "cashPart": 9087,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 324500
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.21,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -4976,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "h10wzv",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T14:35",
+     "arriveAt": "2026-12-12T02:50",
+     "durationMin": 855,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1448",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T14:35",
+       "arriveAt": "2026-12-11T15:40",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "146",
+       "origin": "GIG",
+       "destination": "BOG",
+       "departAt": "2026-12-11T16:50",
+       "arriveAt": "2026-12-11T21:10",
+       "durationMin": 380
+      },
+      {
+       "carrier": "AV",
+       "carrierName": "Avianca",
+       "flightNo": "8",
+       "origin": "BOG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T23:00",
+       "arriveAt": "2026-12-12T02:50",
+       "durationMin": 230
+      }
+     ],
+     "cash": 8569,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AV"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31448@2026-12-11T14:35+AV146@2026-12-11T16:50+AV8@2026-12-11T23:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1055,
+    "required": 270,
+    "ground": 90,
+    "slack": 785,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AV"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Avianca"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T02:50",
+   "durationMin": 1990,
+   "cash": 9115,
+   "effective": 9115,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 8569,
+      "effective": 8569
+     }
+    ],
+    "effective": 9115,
+    "cashPart": 9115,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 325500
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.217,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -5004,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "rsyw0s",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "MIA",
+     "departAt": "2026-12-11T18:45",
+     "arriveAt": "2026-12-12T04:55",
+     "durationMin": 730,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1450",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T18:45",
+       "arriveAt": "2026-12-11T19:55",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AA",
+       "carrierName": "American",
+       "flightNo": "964",
+       "origin": "GIG",
+       "destination": "MIA",
+       "departAt": "2026-12-11T22:15",
+       "arriveAt": "2026-12-12T04:55",
+       "durationMin": 520
+      }
+     ],
+     "cash": 9970,
+     "awards": [],
+     "typical": [
+      3000,
+      5100
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AA"
+     ],
+     "stops": 1,
+     "key": "serpapi:G31450@2026-12-11T18:45+AA964@2026-12-11T22:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1305,
+    "required": 270,
+    "ground": 90,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "American"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T04:55",
+   "durationMin": 2115,
+   "cash": 10516,
+   "effective": 10516,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 9970,
+      "effective": 9970
+     }
+    ],
+    "effective": 10516,
+    "cashPart": 10516,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 375600
+   },
+   "typicalHint": [
+    517.5,
+    4050
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.558,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -6405,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1ojm88n",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "MIA",
+     "departAt": "2026-12-11T19:05",
+     "arriveAt": "2026-12-12T11:08",
+     "durationMin": 1083,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4040",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T19:05",
+       "arriveAt": "2026-12-11T20:10",
+       "durationMin": 65
+      },
+      {
+       "carrier": "UA",
+       "carrierName": "United",
+       "flightNo": "128",
+       "origin": "GIG",
+       "destination": "IAH",
+       "departAt": "2026-12-11T21:55",
+       "arriveAt": "2026-12-12T05:45",
+       "durationMin": 650
+      },
+      {
+       "carrier": "UA",
+       "carrierName": "United",
+       "flightNo": "604",
+       "origin": "IAH",
+       "destination": "MIA",
+       "departAt": "2026-12-12T07:35",
+       "arriveAt": "2026-12-12T11:08",
+       "durationMin": 153
+      }
+     ],
+     "cash": 20865,
+     "awards": [],
+     "typical": [
+      3150,
+      5800
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDTUlBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "UA"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4040@2026-12-11T19:05+UA128@2026-12-11T21:55+UA604@2026-12-12T07:35"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1325,
+    "required": 290,
+    "ground": 110,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "UA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "United"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "MIA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:08",
+   "durationMin": 2488,
+   "cash": 21411,
+   "effective": 21411,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 20865,
+      "effective": 20865
+     }
+    ],
+    "effective": 21411,
+    "cashPart": 21411,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 764700
+   },
+   "typicalHint": [
+    517.5,
+    4475
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -4.208,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4111,
+    "savings": -17300,
+    "recordLow": false
+   }
+  }
+ ],
+ "total": 29,
+ "errors": [],
+ "searchedAt": 1796612610550,
+ "history": [
+  {
+   "day": "2026-12-06",
+   "cash": 2594,
+   "effective": 2594,
+   "travelDate": "2026-12-10"
+  }
+ ],
+ "settings": {
+  "display": "points",
+  "preferredProgram": "latampass",
+  "milheiro": {
+   "latampass": 28,
+   "smiles": 17,
+   "azul": 16,
+   "tap": 30
+  },
+  "alertMinPct": 0.2,
+  "bufferIntlMin": 150,
+  "bufferDomMin": 90,
+  "deplaneMin": 30,
+  "maxLayoverHours": 28
+ },
+ "usage": {
+  "day": "2026-12-06",
+  "calls": 85
+ },
+ "maxPerDay": 300
+}
