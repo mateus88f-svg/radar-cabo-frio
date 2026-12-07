@@ -1,0 +1,6535 @@
+{
+ "ok": true,
+ "demo": false,
+ "provider": "Google Flights (SerpApi)",
+ "params": {
+  "id": "mxcokblo-mjd9",
+  "dest": "FRA",
+  "date": "2026-12-10",
+  "flex": 0,
+  "dir": "out",
+  "cabin": "economy",
+  "hubs": [
+   "GRU",
+   "CGH",
+   "VCP"
+  ],
+  "mix": true
+ },
+ "route": "CFB-FRA",
+ "dest": "FRA",
+ "direction": "out",
+ "cabin": "economy",
+ "dates": [
+  "2026-12-10"
+ ],
+ "skipped": [],
+ "cfbWeekdays": [
+  0,
+  1,
+  4,
+  5
+ ],
+ "baseline": {
+  "value": 4884,
+  "n": 1,
+  "median": 2428,
+  "p25": 2428,
+  "min": 2428,
+  "source": "histórico do monitor + faixa típica do Google"
+ },
+ "calendar": [
+  {
+   "date": "2026-12-10",
+   "cash": 2428,
+   "effective": 2428,
+   "level": "imperdivel",
+   "count": 42
+  }
+ ],
+ "itineraries": [
+  {
+   "id": "13t6muq",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T20:40",
+     "arriveAt": "2026-12-12T17:25",
+     "durationMin": 1005,
+     "segments": [
+      {
+       "carrier": "AZ",
+       "carrierName": "ITA",
+       "flightNo": "679",
+       "origin": "GRU",
+       "destination": "FCO",
+       "departAt": "2026-12-11T20:40",
+       "arriveAt": "2026-12-12T11:35",
+       "durationMin": 655
+      },
+      {
+       "carrier": "AZ",
+       "carrierName": "ITA",
+       "flightNo": "404",
+       "origin": "FCO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T15:20",
+       "arriveAt": "2026-12-12T17:25",
+       "durationMin": 125
+      }
+     ],
+     "cash": 1882,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AZ"
+     ],
+     "stops": 1,
+     "key": "serpapi:AZ679@2026-12-11T20:40+AZ404@2026-12-12T15:20"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1420,
+    "required": 180,
+    "ground": 0,
+    "slack": 1240,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AZ"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "ITA Airways"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T17:25",
+   "durationMin": 2505,
+   "cash": 2428,
+   "effective": 2428,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 1882,
+      "effective": 1882
+     }
+    ],
+    "effective": 2428,
+    "cashPart": 2428,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 86700
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.503,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4884,
+    "savings": 2456,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "syn0uh",
+   "type": "protected",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "FRA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T15:25",
+     "durationMin": 945,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8070",
+       "origin": "GRU",
+       "destination": "FRA",
+       "departAt": "2026-12-10T23:30",
+       "arriveAt": "2026-12-11T15:25",
+       "durationMin": 715
+      }
+     ],
+     "cash": 3467,
+     "awards": [],
+     "typical": [
+      4850,
+      16000
+     ],
+     "priceLevel": "low",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 1,
+     "key": "serpapi:LA4615@2026-12-10T19:40+LA8070@2026-12-10T23:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 150,
+    "required": 0,
+    "ground": 0,
+    "slack": 150,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "protegida",
+    "protected": true
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T15:25",
+   "durationMin": 945,
+   "cash": 3467,
+   "effective": 3467,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 3467,
+      "effective": 3467
+     }
+    ],
+    "effective": 3467,
+    "cashPart": 3467,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 123800
+   },
+   "typicalHint": [
+    10425
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.29,
+    "level": "otima",
+    "label": "Ótimo preço",
+    "reference": 4884,
+    "savings": 1417,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1q0p3a9",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T16:20",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 970,
+     "segments": [
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "82",
+       "origin": "GRU",
+       "destination": "LIS",
+       "departAt": "2026-12-11T16:20",
+       "arriveAt": "2026-12-12T05:15",
+       "durationMin": 595
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 3361,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "TP"
+     ],
+     "stops": 1,
+     "key": "serpapi:TP82@2026-12-11T16:20+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1160,
+    "required": 180,
+    "ground": 0,
+    "slack": 980,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 3907,
+   "effective": 3907,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3361,
+      "effective": 3361
+     }
+    ],
+    "effective": 3907,
+    "cashPart": 3907,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 139500
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.2,
+    "level": "boa",
+    "label": "Bom preço",
+    "reference": 4884,
+    "savings": 977,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1b0g5db",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T23:15",
+     "arriveAt": "2026-12-12T22:40",
+     "durationMin": 1165,
+     "segments": [
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "88",
+       "origin": "GRU",
+       "destination": "LIS",
+       "departAt": "2026-12-11T23:15",
+       "arriveAt": "2026-12-12T12:10",
+       "durationMin": 595
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "574",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T18:25",
+       "arriveAt": "2026-12-12T22:40",
+       "durationMin": 195
+      }
+     ],
+     "cash": 3361,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "TP"
+     ],
+     "stops": 1,
+     "key": "serpapi:TP88@2026-12-11T23:15+TP574@2026-12-12T18:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1575,
+    "required": 180,
+    "ground": 0,
+    "slack": 1395,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T22:40",
+   "durationMin": 2820,
+   "cash": 3907,
+   "effective": 3907,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3361,
+      "effective": 3361
+     }
+    ],
+    "effective": 3907,
+    "cashPart": 3907,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 139500
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.2,
+    "level": "boa",
+    "label": "Bom preço",
+    "reference": 4884,
+    "savings": 977,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "bcf859",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T01:30",
+     "arriveAt": "2026-12-11T22:40",
+     "durationMin": 1030,
+     "segments": [
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "84",
+       "origin": "GRU",
+       "destination": "LIS",
+       "departAt": "2026-12-11T01:30",
+       "arriveAt": "2026-12-11T14:30",
+       "durationMin": 600
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "574",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-11T18:25",
+       "arriveAt": "2026-12-11T22:40",
+       "durationMin": 195
+      }
+     ],
+     "cash": 3747,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "TP"
+     ],
+     "stops": 1,
+     "key": "serpapi:TP84@2026-12-11T01:30+TP574@2026-12-11T18:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 270,
+    "required": 180,
+    "ground": 0,
+    "slack": 90,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "ok",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T22:40",
+   "durationMin": 1380,
+   "cash": 4293,
+   "effective": 4293,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3747,
+      "effective": 3747
+     }
+    ],
+    "effective": 4293,
+    "cashPart": 4293,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 153300
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.121,
+    "level": "boa",
+    "label": "Bom preço",
+    "reference": 4884,
+    "savings": 591,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "b8erwg",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T15:05",
+     "arriveAt": "2026-12-12T09:45",
+     "durationMin": 880,
+     "segments": [
+      {
+       "carrier": "UX",
+       "carrierName": "Air Europa",
+       "flightNo": "58",
+       "origin": "GRU",
+       "destination": "MAD",
+       "departAt": "2026-12-11T15:05",
+       "arriveAt": "2026-12-12T05:10",
+       "durationMin": 605
+      },
+      {
+       "carrier": "UX",
+       "carrierName": "Air Europa",
+       "flightNo": "1503",
+       "origin": "MAD",
+       "destination": "FRA",
+       "departAt": "2026-12-12T07:00",
+       "arriveAt": "2026-12-12T09:45",
+       "durationMin": 165
+      }
+     ],
+     "cash": 3839,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "UX"
+     ],
+     "stops": 1,
+     "key": "serpapi:UX58@2026-12-11T15:05+UX1503@2026-12-12T07:00"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1085,
+    "required": 180,
+    "ground": 0,
+    "slack": 905,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "UX"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Air Europa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T09:45",
+   "durationMin": 2045,
+   "cash": 4385,
+   "effective": 4385,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3839,
+      "effective": 3839
+     }
+    ],
+    "effective": 4385,
+    "cashPart": 4385,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 156600
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.102,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 499,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "qpob01",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T15:45",
+     "arriveAt": "2026-12-12T11:50",
+     "durationMin": 965,
+     "segments": [
+      {
+       "carrier": "AZ",
+       "carrierName": "ITA",
+       "flightNo": "675",
+       "origin": "GRU",
+       "destination": "FCO",
+       "departAt": "2026-12-11T15:45",
+       "arriveAt": "2026-12-12T07:05",
+       "durationMin": 680
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "231",
+       "origin": "FCO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T09:55",
+       "arriveAt": "2026-12-12T11:50",
+       "durationMin": 115
+      }
+     ],
+     "cash": 3937,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AZ",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:AZ675@2026-12-11T15:45+LH231@2026-12-12T09:55"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1125,
+    "required": 180,
+    "ground": 0,
+    "slack": 945,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AZ",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "ITA Airways",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T11:50",
+   "durationMin": 2170,
+   "cash": 4483,
+   "effective": 4483,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3937,
+      "effective": 3937
+     }
+    ],
+    "effective": 4483,
+    "cashPart": 4483,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 160100
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.082,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 401,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1uf175a",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T20:40",
+     "arriveAt": "2026-12-12T15:25",
+     "durationMin": 885,
+     "segments": [
+      {
+       "carrier": "AZ",
+       "carrierName": "ITA",
+       "flightNo": "679",
+       "origin": "GRU",
+       "destination": "FCO",
+       "departAt": "2026-12-11T20:40",
+       "arriveAt": "2026-12-12T11:35",
+       "durationMin": 655
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "233",
+       "origin": "FCO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T13:30",
+       "arriveAt": "2026-12-12T15:25",
+       "durationMin": 115
+      }
+     ],
+     "cash": 3937,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AZ",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:AZ679@2026-12-11T20:40+LH233@2026-12-12T13:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1420,
+    "required": 180,
+    "ground": 0,
+    "slack": 1240,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AZ",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "ITA Airways",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:25",
+   "durationMin": 2385,
+   "cash": 4483,
+   "effective": 4483,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 3937,
+      "effective": 3937
+     }
+    ],
+    "effective": 4483,
+    "cashPart": 4483,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 160100
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.082,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 401,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "z193wu",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T17:50",
+     "arriveAt": "2026-12-12T15:25",
+     "durationMin": 1055,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8120",
+       "origin": "GRU",
+       "destination": "FCO",
+       "departAt": "2026-12-11T17:50",
+       "arriveAt": "2026-12-12T09:20",
+       "durationMin": 690
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "233",
+       "origin": "FCO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T13:30",
+       "arriveAt": "2026-12-12T15:25",
+       "durationMin": 115
+      }
+     ],
+     "cash": 4062,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:LA8120@2026-12-11T17:50+LH233@2026-12-12T13:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1250,
+    "required": 180,
+    "ground": 0,
+    "slack": 1070,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:25",
+   "durationMin": 2385,
+   "cash": 4608,
+   "effective": 4608,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4062,
+      "effective": 4062
+     }
+    ],
+    "effective": 4608,
+    "cashPart": 4608,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 164600
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.057,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 276,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "8yfcmd",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T19:05",
+     "arriveAt": "2026-12-12T19:50",
+     "durationMin": 1245,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4040",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T19:05",
+       "arriveAt": "2026-12-11T20:10",
+       "durationMin": 65
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "78",
+       "origin": "GIG",
+       "destination": "OPO",
+       "departAt": "2026-12-11T23:25",
+       "arriveAt": "2026-12-12T12:20",
+       "durationMin": 595
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1177",
+       "origin": "OPO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T16:10",
+       "arriveAt": "2026-12-12T19:50",
+       "durationMin": 160
+      }
+     ],
+     "cash": 4245,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4040@2026-12-11T19:05+TP78@2026-12-11T23:25+LH1177@2026-12-12T16:10"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1325,
+    "required": 290,
+    "ground": 110,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T19:50",
+   "durationMin": 2650,
+   "cash": 4791,
+   "effective": 4791,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4245,
+      "effective": 4245
+     }
+    ],
+    "effective": 4791,
+    "cashPart": 4791,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 171100
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.019,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 93,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "135sy7f",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T19:05",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1040,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4040",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T19:05",
+       "arriveAt": "2026-12-11T20:10",
+       "durationMin": 65
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "72",
+       "origin": "GIG",
+       "destination": "LIS",
+       "departAt": "2026-12-11T22:05",
+       "arriveAt": "2026-12-12T10:45",
+       "durationMin": 580
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4279,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4040@2026-12-11T19:05+TP72@2026-12-11T22:05+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1325,
+    "required": 290,
+    "ground": 110,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 4825,
+   "effective": 4825,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4279,
+      "effective": 4279
+     }
+    ],
+    "effective": 4825,
+    "cashPart": 4825,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 172300
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.012,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 59,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1e4h8p7",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T04:35",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1675,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1909",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T04:35",
+       "arriveAt": "2026-12-11T05:45",
+       "durationMin": 70
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "74",
+       "origin": "GIG",
+       "destination": "LIS",
+       "departAt": "2026-12-11T16:35",
+       "arriveAt": "2026-12-12T05:15",
+       "durationMin": 580
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4296,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31909@2026-12-11T04:35+TP74@2026-12-11T16:35+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 455,
+    "required": 290,
+    "ground": 110,
+    "slack": 165,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 4842,
+   "effective": 4842,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4296,
+      "effective": 4296
+     }
+    ],
+    "effective": 4842,
+    "cashPart": 4842,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 172900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.009,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 42,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "bp41ua",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T11:35",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1255,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4173",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T11:35",
+       "arriveAt": "2026-12-11T12:40",
+       "durationMin": 65
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "74",
+       "origin": "GIG",
+       "destination": "LIS",
+       "departAt": "2026-12-11T16:35",
+       "arriveAt": "2026-12-12T05:15",
+       "durationMin": 580
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4296,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4173@2026-12-11T11:35+TP74@2026-12-11T16:35+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 875,
+    "required": 290,
+    "ground": 110,
+    "slack": 585,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 4842,
+   "effective": 4842,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4296,
+      "effective": 4296
+     }
+    ],
+    "effective": 4842,
+    "cashPart": 4842,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 172900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.009,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 42,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "zn24qi",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T19:05",
+     "arriveAt": "2026-12-12T22:40",
+     "durationMin": 1415,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4040",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T19:05",
+       "arriveAt": "2026-12-11T20:10",
+       "durationMin": 65
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "72",
+       "origin": "GIG",
+       "destination": "LIS",
+       "departAt": "2026-12-11T22:05",
+       "arriveAt": "2026-12-12T10:45",
+       "durationMin": 580
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "574",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T18:25",
+       "arriveAt": "2026-12-12T22:40",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4296,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4040@2026-12-11T19:05+TP72@2026-12-11T22:05+TP574@2026-12-12T18:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1325,
+    "required": 290,
+    "ground": 110,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T22:40",
+   "durationMin": 2820,
+   "cash": 4842,
+   "effective": 4842,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4296,
+      "effective": 4296
+     }
+    ],
+    "effective": 4842,
+    "cashPart": 4842,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 172900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.009,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 42,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "7onvzn",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T14:55",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1055,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4957",
+       "origin": "VCP",
+       "destination": "CNF",
+       "departAt": "2026-12-11T14:55",
+       "arriveAt": "2026-12-11T16:05",
+       "durationMin": 70
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "104",
+       "origin": "CNF",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:15",
+       "arriveAt": "2026-12-12T06:30",
+       "durationMin": 555
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4303,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD4957@2026-12-11T14:55+TP104@2026-12-11T18:15+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1075,
+    "required": 290,
+    "ground": 110,
+    "slack": 785,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 4849,
+   "effective": 4849,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4303,
+      "effective": 4303
+     }
+    ],
+    "effective": 4849,
+    "cashPart": 4849,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 173200
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": 0.007,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": 35,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "qhplzv",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:05",
+     "arriveAt": "2026-12-12T22:40",
+     "durationMin": 1475,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "8750",
+       "origin": "VCP",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:05",
+       "arriveAt": "2026-12-12T07:10",
+       "durationMin": 605
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "574",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T18:25",
+       "arriveAt": "2026-12-12T22:40",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4351,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD8750@2026-12-11T18:05+TP574@2026-12-12T18:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1265,
+    "required": 290,
+    "ground": 110,
+    "slack": 975,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T22:40",
+   "durationMin": 2820,
+   "cash": 4897,
+   "effective": 4897,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4351,
+      "effective": 4351
+     }
+    ],
+    "effective": 4897,
+    "cashPart": 4897,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 174900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.003,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -13,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "10aq3o4",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:05",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1100,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "8750",
+       "origin": "VCP",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:05",
+       "arriveAt": "2026-12-12T07:10",
+       "durationMin": 605
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4504,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD8750@2026-12-11T18:05+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1265,
+    "required": 290,
+    "ground": 110,
+    "slack": 975,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5050,
+   "effective": 5050,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4504,
+      "effective": 4504
+     }
+    ],
+    "effective": 5050,
+    "cashPart": 5050,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 180400
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.034,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -166,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1t8w7on",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:05",
+     "arriveAt": "2026-12-12T16:10",
+     "durationMin": 1085,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "8750",
+       "origin": "VCP",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:05",
+       "arriveAt": "2026-12-12T07:10",
+       "durationMin": 605
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "1924",
+       "origin": "LIS",
+       "destination": "OPO",
+       "departAt": "2026-12-12T10:00",
+       "arriveAt": "2026-12-12T11:00",
+       "durationMin": 60
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1175",
+       "origin": "OPO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:30",
+       "arriveAt": "2026-12-12T16:10",
+       "durationMin": 160
+      }
+     ],
+     "cash": 4587,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD8750@2026-12-11T18:05+TP1924@2026-12-12T10:00+LH1175@2026-12-12T12:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1265,
+    "required": 290,
+    "ground": 110,
+    "slack": 975,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:10",
+   "durationMin": 2430,
+   "cash": 5133,
+   "effective": 5133,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4587,
+      "effective": 4587
+     }
+    ],
+    "effective": 5133,
+    "cashPart": 5133,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 183300
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.051,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -249,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "cnku5r",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:05",
+     "arriveAt": "2026-12-12T16:10",
+     "durationMin": 1085,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "8750",
+       "origin": "VCP",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:05",
+       "arriveAt": "2026-12-12T07:10",
+       "durationMin": 605
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "1922",
+       "origin": "LIS",
+       "destination": "OPO",
+       "departAt": "2026-12-12T09:00",
+       "arriveAt": "2026-12-12T10:00",
+       "durationMin": 60
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1175",
+       "origin": "OPO",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:30",
+       "arriveAt": "2026-12-12T16:10",
+       "durationMin": 160
+      }
+     ],
+     "cash": 4587,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:AD8750@2026-12-11T18:05+TP1922@2026-12-12T09:00+LH1175@2026-12-12T12:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1265,
+    "required": 290,
+    "ground": 110,
+    "slack": 975,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:10",
+   "durationMin": 2430,
+   "cash": 5133,
+   "effective": 5133,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4587,
+      "effective": 4587
+     }
+    ],
+    "effective": 5133,
+    "cashPart": 5133,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 183300
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.051,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -249,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1jo6asa",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T09:15",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1630,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3609",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T09:15",
+       "arriveAt": "2026-12-11T11:00",
+       "durationMin": 105
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "58",
+       "origin": "BSB",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:30",
+       "arriveAt": "2026-12-12T06:40",
+       "durationMin": 550
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4587,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA3609@2026-12-11T09:15+TP58@2026-12-11T18:30+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 735,
+    "required": 270,
+    "ground": 90,
+    "slack": 465,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5133,
+   "effective": 5133,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4587,
+      "effective": 4587
+     }
+    ],
+    "effective": 5133,
+    "cashPart": 5133,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 183300
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.051,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -249,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "5f40jt",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T09:15",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1395,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3609",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T09:15",
+       "arriveAt": "2026-12-11T11:00",
+       "durationMin": 105
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "58",
+       "origin": "BSB",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:30",
+       "arriveAt": "2026-12-12T06:40",
+       "durationMin": 550
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4605,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA3609@2026-12-11T09:15+TP58@2026-12-11T18:30+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 735,
+    "required": 270,
+    "ground": 90,
+    "slack": 465,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 5151,
+   "effective": 5151,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4605,
+      "effective": 4605
+     }
+    ],
+    "effective": 5151,
+    "cashPart": 5151,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 184000
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.055,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -267,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1lnwvpt",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T12:35",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1430,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1310",
+       "origin": "CGH",
+       "destination": "CNF",
+       "departAt": "2026-12-11T12:35",
+       "arriveAt": "2026-12-11T13:55",
+       "durationMin": 80
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "104",
+       "origin": "CNF",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:15",
+       "arriveAt": "2026-12-12T06:30",
+       "durationMin": 555
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4700,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31310@2026-12-11T12:35+TP104@2026-12-11T18:15+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 935,
+    "required": 270,
+    "ground": 90,
+    "slack": 665,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5246,
+   "effective": 5246,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4700,
+      "effective": 4700
+     }
+    ],
+    "effective": 5246,
+    "cashPart": 5246,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 187400
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.074,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -362,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "cz11ic",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T13:35",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1370,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1410",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T13:35",
+       "arriveAt": "2026-12-11T15:25",
+       "durationMin": 110
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "58",
+       "origin": "BSB",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:30",
+       "arriveAt": "2026-12-12T06:40",
+       "durationMin": 550
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4704,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31410@2026-12-11T13:35+TP58@2026-12-11T18:30+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 995,
+    "required": 270,
+    "ground": 90,
+    "slack": 725,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5250,
+   "effective": 5250,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4704,
+      "effective": 4704
+     }
+    ],
+    "effective": 5250,
+    "cashPart": 5250,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 187500
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.075,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -366,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "orxkto",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T12:35",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1195,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1310",
+       "origin": "CGH",
+       "destination": "CNF",
+       "departAt": "2026-12-11T12:35",
+       "arriveAt": "2026-12-11T13:55",
+       "durationMin": 80
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "104",
+       "origin": "CNF",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:15",
+       "arriveAt": "2026-12-12T06:30",
+       "durationMin": 555
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4717,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31310@2026-12-11T12:35+TP104@2026-12-11T18:15+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 935,
+    "required": 270,
+    "ground": 90,
+    "slack": 665,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 5263,
+   "effective": 5263,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4717,
+      "effective": 4717
+     }
+    ],
+    "effective": 5263,
+    "cashPart": 5263,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 188000
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.078,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -379,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "3bsspf",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T13:35",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1135,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1410",
+       "origin": "CGH",
+       "destination": "BSB",
+       "departAt": "2026-12-11T13:35",
+       "arriveAt": "2026-12-11T15:25",
+       "durationMin": 110
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "58",
+       "origin": "BSB",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:30",
+       "arriveAt": "2026-12-12T06:40",
+       "durationMin": 550
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4722,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31410@2026-12-11T13:35+TP58@2026-12-11T18:30+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 995,
+    "required": 270,
+    "ground": 90,
+    "slack": 725,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 5268,
+   "effective": 5268,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4722,
+      "effective": 4722
+     }
+    ],
+    "effective": 5268,
+    "cashPart": 5268,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 188100
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.079,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 4884,
+    "savings": -384,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "ethh63",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T14:55",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1290,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1312",
+       "origin": "CGH",
+       "destination": "CNF",
+       "departAt": "2026-12-11T14:55",
+       "arriveAt": "2026-12-11T16:15",
+       "durationMin": 80
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "104",
+       "origin": "CNF",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:15",
+       "arriveAt": "2026-12-12T06:30",
+       "durationMin": 555
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 4870,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31312@2026-12-11T14:55+TP104@2026-12-11T18:15+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1075,
+    "required": 270,
+    "ground": 90,
+    "slack": 805,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5416,
+   "effective": 5416,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4870,
+      "effective": 4870
+     }
+    ],
+    "effective": 5416,
+    "cashPart": 5416,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 193400
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.109,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -532,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1hwom5a",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T14:55",
+     "arriveAt": "2026-12-12T12:30",
+     "durationMin": 1055,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1312",
+       "origin": "CGH",
+       "destination": "CNF",
+       "departAt": "2026-12-11T14:55",
+       "arriveAt": "2026-12-11T16:15",
+       "durationMin": 80
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "104",
+       "origin": "CNF",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:15",
+       "arriveAt": "2026-12-12T06:30",
+       "durationMin": 555
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "570",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T08:15",
+       "arriveAt": "2026-12-12T12:30",
+       "durationMin": 195
+      }
+     ],
+     "cash": 4887,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "TP"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31312@2026-12-11T14:55+TP104@2026-12-11T18:15+TP570@2026-12-12T08:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1075,
+    "required": 270,
+    "ground": 90,
+    "slack": 805,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "TP"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "TAP"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:30",
+   "durationMin": 2210,
+   "cash": 5433,
+   "effective": 5433,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 4887,
+      "effective": 4887
+     }
+    ],
+    "effective": 5433,
+    "cashPart": 5433,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 194000
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.112,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -549,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1r5o9u8",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T21:25",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 900,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "8752",
+       "origin": "VCP",
+       "destination": "LIS",
+       "departAt": "2026-12-11T21:25",
+       "arriveAt": "2026-12-12T10:05",
+       "durationMin": 580
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 5100,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD8752@2026-12-11T21:25+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1465,
+    "required": 290,
+    "ground": 110,
+    "slack": 1175,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5646,
+   "effective": 5646,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5100,
+      "effective": 5100
+     }
+    ],
+    "effective": 5646,
+    "cashPart": 5646,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 201600
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.156,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -762,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1i7g3v9",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T23:30",
+     "arriveAt": "2026-12-12T15:25",
+     "durationMin": 715,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8070",
+       "origin": "GRU",
+       "destination": "FRA",
+       "departAt": "2026-12-11T23:30",
+       "arriveAt": "2026-12-12T15:25",
+       "durationMin": 715
+      }
+     ],
+     "cash": 5250,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA8070@2026-12-11T23:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1590,
+    "required": 180,
+    "ground": 0,
+    "slack": 1410,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T15:25",
+   "durationMin": 2385,
+   "cash": 5796,
+   "effective": 5796,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5250,
+      "effective": 5250
+     }
+    ],
+    "effective": 5796,
+    "cashPart": 5796,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 207000
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.187,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -912,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1w9gk58",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T06:00",
+     "arriveAt": "2026-12-12T16:25",
+     "durationMin": 1825,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3237",
+       "origin": "VCP",
+       "destination": "BSB",
+       "departAt": "2026-12-11T06:00",
+       "arriveAt": "2026-12-11T07:35",
+       "durationMin": 95
+      },
+      {
+       "carrier": "TP",
+       "carrierName": "Tap Air Portugal",
+       "flightNo": "58",
+       "origin": "BSB",
+       "destination": "LIS",
+       "departAt": "2026-12-11T18:30",
+       "arriveAt": "2026-12-12T06:40",
+       "durationMin": 550
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1167",
+       "origin": "LIS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T12:25",
+       "arriveAt": "2026-12-12T16:25",
+       "durationMin": 180
+      }
+     ],
+     "cash": 5305,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "TP",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA3237@2026-12-11T06:00+TP58@2026-12-11T18:30+LH1167@2026-12-12T12:25"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 540,
+    "required": 290,
+    "ground": 110,
+    "slack": 250,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "TP",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "TAP",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T16:25",
+   "durationMin": 2445,
+   "cash": 5851,
+   "effective": 5851,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 5305,
+      "effective": 5305
+     }
+    ],
+    "effective": 5851,
+    "cashPart": 5851,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 209000
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.198,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -967,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1qzx3uh",
+   "type": "protected",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "FRA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T22:05",
+     "durationMin": 1345,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8084",
+       "origin": "GRU",
+       "destination": "LHR",
+       "departAt": "2026-12-10T23:55",
+       "arriveAt": "2026-12-11T14:25",
+       "durationMin": 690
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "919",
+       "origin": "LHR",
+       "destination": "FRA",
+       "departAt": "2026-12-11T19:30",
+       "arriveAt": "2026-12-11T22:05",
+       "durationMin": 95
+      }
+     ],
+     "cash": 7216,
+     "awards": [],
+     "typical": [
+      4850,
+      16000
+     ],
+     "priceLevel": "low",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "LH"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA4615@2026-12-10T19:40+LA8084@2026-12-10T23:55+LH919@2026-12-11T19:30"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 175,
+    "required": 0,
+    "ground": 0,
+    "slack": 175,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "protegida",
+    "protected": true
+   },
+   "carriers": [
+    "LA",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T22:05",
+   "durationMin": 1345,
+   "cash": 7216,
+   "effective": 7216,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 7216,
+      "effective": 7216
+     }
+    ],
+    "effective": 7216,
+    "cashPart": 7216,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 257700
+   },
+   "typicalHint": [
+    10425
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.477,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -2332,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "13vhr4k",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T10:50",
+     "arriveAt": "2026-12-12T17:55",
+     "durationMin": 1625,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "2095",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T10:50",
+       "arriveAt": "2026-12-11T12:00",
+       "durationMin": 70
+      },
+      {
+       "carrier": "KL",
+       "carrierName": "KLM",
+       "flightNo": "706",
+       "origin": "GIG",
+       "destination": "AMS",
+       "departAt": "2026-12-11T20:45",
+       "arriveAt": "2026-12-12T12:00",
+       "durationMin": 675
+      },
+      {
+       "carrier": "KL",
+       "carrierName": "KLM",
+       "flightNo": "1821",
+       "origin": "AMS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T16:50",
+       "arriveAt": "2026-12-12T17:55",
+       "durationMin": 65
+      }
+     ],
+     "cash": 7068,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "KL"
+     ],
+     "stops": 2,
+     "key": "serpapi:G32095@2026-12-11T10:50+KL706@2026-12-11T20:45+KL1821@2026-12-12T16:50"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 830,
+    "required": 290,
+    "ground": 110,
+    "slack": 540,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "KL"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "KLM"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T17:55",
+   "durationMin": 2535,
+   "cash": 7614,
+   "effective": 7614,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 7068,
+      "effective": 7068
+     }
+    ],
+    "effective": 7614,
+    "cashPart": 7614,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 271900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.559,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -2730,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "8qfzk1",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T10:50",
+     "arriveAt": "2026-12-12T22:05",
+     "durationMin": 1875,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "2095",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T10:50",
+       "arriveAt": "2026-12-11T12:00",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AF",
+       "carrierName": "Air France",
+       "flightNo": "485",
+       "origin": "GIG",
+       "destination": "CDG",
+       "departAt": "2026-12-11T20:45",
+       "arriveAt": "2026-12-12T11:45",
+       "durationMin": 660
+      },
+      {
+       "carrier": "AF",
+       "carrierName": "Air France",
+       "flightNo": "1018",
+       "origin": "CDG",
+       "destination": "FRA",
+       "departAt": "2026-12-12T20:45",
+       "arriveAt": "2026-12-12T22:05",
+       "durationMin": 80
+      }
+     ],
+     "cash": 7070,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AF"
+     ],
+     "stops": 2,
+     "key": "serpapi:G32095@2026-12-11T10:50+AF485@2026-12-11T20:45+AF1018@2026-12-12T20:45"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 830,
+    "required": 290,
+    "ground": 110,
+    "slack": 540,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AF"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Air France"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T22:05",
+   "durationMin": 2785,
+   "cash": 7616,
+   "effective": 7616,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 7070,
+      "effective": 7070
+     }
+    ],
+    "effective": 7616,
+    "cashPart": 7616,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 272000
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.559,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -2732,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "u9ixgy",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T14:35",
+     "arriveAt": "2026-12-12T17:55",
+     "durationMin": 1400,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1448",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T14:35",
+       "arriveAt": "2026-12-11T15:40",
+       "durationMin": 65
+      },
+      {
+       "carrier": "KL",
+       "carrierName": "KLM",
+       "flightNo": "706",
+       "origin": "GIG",
+       "destination": "AMS",
+       "departAt": "2026-12-11T20:45",
+       "arriveAt": "2026-12-12T12:00",
+       "durationMin": 675
+      },
+      {
+       "carrier": "KL",
+       "carrierName": "KLM",
+       "flightNo": "1821",
+       "origin": "AMS",
+       "destination": "FRA",
+       "departAt": "2026-12-12T16:50",
+       "arriveAt": "2026-12-12T17:55",
+       "durationMin": 65
+      }
+     ],
+     "cash": 8144,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "KL"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31448@2026-12-11T14:35+KL706@2026-12-11T20:45+KL1821@2026-12-12T16:50"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1055,
+    "required": 270,
+    "ground": 90,
+    "slack": 785,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "KL"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "KLM"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T17:55",
+   "durationMin": 2535,
+   "cash": 8690,
+   "effective": 8690,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 8144,
+      "effective": 8144
+     }
+    ],
+    "effective": 8690,
+    "cashPart": 8690,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 310400
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.779,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -3806,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "19iw0d1",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T19:05",
+     "arriveAt": "2026-12-13T06:35",
+     "durationMin": 1890,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4040",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T19:05",
+       "arriveAt": "2026-12-11T20:10",
+       "durationMin": 65
+      },
+      {
+       "carrier": "UA",
+       "carrierName": "United",
+       "flightNo": "128",
+       "origin": "GIG",
+       "destination": "IAH",
+       "departAt": "2026-12-11T21:55",
+       "arriveAt": "2026-12-12T05:45",
+       "durationMin": 650
+      },
+      {
+       "carrier": "UA",
+       "carrierName": "United",
+       "flightNo": "547",
+       "origin": "IAH",
+       "destination": "ORD",
+       "departAt": "2026-12-12T07:20",
+       "arriveAt": "2026-12-12T10:10",
+       "durationMin": 170
+      },
+      {
+       "carrier": "UA",
+       "carrierName": "United",
+       "flightNo": "944",
+       "origin": "ORD",
+       "destination": "FRA",
+       "departAt": "2026-12-12T15:15",
+       "arriveAt": "2026-12-13T06:35",
+       "durationMin": 500
+      }
+     ],
+     "cash": 8579,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD",
+      "UA"
+     ],
+     "stops": 3,
+     "key": "serpapi:AD4040@2026-12-11T19:05+UA128@2026-12-11T21:55+UA547@2026-12-12T07:20+UA944@2026-12-12T15:15"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 1325,
+    "required": 290,
+    "ground": 110,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "AD",
+    "UA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul",
+    "United"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-13T06:35",
+   "durationMin": 3295,
+   "cash": 9125,
+   "effective": 9125,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 8579,
+      "effective": 8579
+     }
+    ],
+    "effective": 9125,
+    "cashPart": 9125,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 325900
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -0.868,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -4241,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "13g9vu3",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:45",
+     "arriveAt": "2026-12-12T22:05",
+     "durationMin": 1400,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1450",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T18:45",
+       "arriveAt": "2026-12-11T19:55",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AF",
+       "carrierName": "Air France",
+       "flightNo": "485",
+       "origin": "GIG",
+       "destination": "CDG",
+       "departAt": "2026-12-11T20:45",
+       "arriveAt": "2026-12-12T11:45",
+       "durationMin": 660
+      },
+      {
+       "carrier": "AF",
+       "carrierName": "Air France",
+       "flightNo": "1018",
+       "origin": "CDG",
+       "destination": "FRA",
+       "departAt": "2026-12-12T20:45",
+       "arriveAt": "2026-12-12T22:05",
+       "durationMin": 80
+      }
+     ],
+     "cash": 9632,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AF"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31450@2026-12-11T18:45+AF485@2026-12-11T20:45+AF1018@2026-12-12T20:45"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1305,
+    "required": 270,
+    "ground": 90,
+    "slack": 1035,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AF"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Air France"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T22:05",
+   "durationMin": 2785,
+   "cash": 10178,
+   "effective": 10178,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 9632,
+      "effective": 9632
+     }
+    ],
+    "effective": 10178,
+    "cashPart": 10178,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 363500
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.084,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -5294,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1b41if7",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T19:25",
+     "arriveAt": "2026-12-12T14:05",
+     "durationMin": 880,
+     "segments": [
+      {
+       "carrier": "LX",
+       "carrierName": "SWISS",
+       "flightNo": "93",
+       "origin": "GRU",
+       "destination": "ZRH",
+       "departAt": "2026-12-11T19:25",
+       "arriveAt": "2026-12-12T10:40",
+       "durationMin": 675
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "1189",
+       "origin": "ZRH",
+       "destination": "FRA",
+       "departAt": "2026-12-12T13:05",
+       "arriveAt": "2026-12-12T14:05",
+       "durationMin": 60
+      }
+     ],
+     "cash": 10825,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LX",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:LX93@2026-12-11T19:25+LH1189@2026-12-12T13:05"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1345,
+    "required": 180,
+    "ground": 0,
+    "slack": 1165,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "LX",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Swiss",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T14:05",
+   "durationMin": 2305,
+   "cash": 11371,
+   "effective": 11371,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 10825,
+      "effective": 10825
+     }
+    ],
+    "effective": 11371,
+    "cashPart": 11371,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 406100
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.328,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -6487,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "szfpgp",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-11T18:45",
+     "arriveAt": "2026-12-12T10:15",
+     "durationMin": 690,
+     "segments": [
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "507",
+       "origin": "GRU",
+       "destination": "FRA",
+       "departAt": "2026-12-11T18:45",
+       "arriveAt": "2026-12-12T10:15",
+       "durationMin": 690
+      }
+     ],
+     "cash": 10847,
+     "awards": [],
+     "typical": [
+      1800,
+      4500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LH"
+     ],
+     "stops": 0,
+     "key": "serpapi:LH507@2026-12-11T18:45"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 1305,
+    "required": 180,
+    "ground": 0,
+    "slack": 1125,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T10:15",
+   "durationMin": 2075,
+   "cash": 11393,
+   "effective": 11393,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 10847,
+      "effective": 10847
+     }
+    ],
+    "effective": 11393,
+    "cashPart": 11393,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 406900
+   },
+   "typicalHint": [
+    517.5,
+    3150
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.333,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -6509,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1cc9byn",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "VCP",
+     "destination": "FRA",
+     "departAt": "2026-12-11T10:50",
+     "arriveAt": "2026-12-12T06:55",
+     "durationMin": 965,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "2095",
+       "origin": "VCP",
+       "destination": "GIG",
+       "departAt": "2026-12-11T10:50",
+       "arriveAt": "2026-12-11T12:00",
+       "durationMin": 70
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "501",
+       "origin": "GIG",
+       "destination": "FRA",
+       "departAt": "2026-12-11T15:40",
+       "arriveAt": "2026-12-12T06:55",
+       "durationMin": 675
+      }
+     ],
+     "cash": 11024,
+     "awards": [],
+     "typical": [
+      3700,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDVkNQcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:G32095@2026-12-11T10:50+LH501@2026-12-11T15:40"
+    }
+   ],
+   "connection": {
+    "at": "GRU→VCP",
+    "from": "GRU",
+    "to": "VCP",
+    "gap": 830,
+    "required": 290,
+    "ground": 110,
+    "slack": 540,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T06:55",
+   "durationMin": 1875,
+   "cash": 11570,
+   "effective": 11570,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 11024,
+      "effective": 11024
+     }
+    ],
+    "effective": 11570,
+    "cashPart": 11570,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 413200
+   },
+   "typicalHint": [
+    517.5,
+    4600
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.369,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -6686,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "1pbtshj",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T11:10",
+     "arriveAt": "2026-12-12T06:55",
+     "durationMin": 945,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1446",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T11:10",
+       "arriveAt": "2026-12-11T12:15",
+       "durationMin": 65
+      },
+      {
+       "carrier": "LH",
+       "carrierName": "Lufthansa",
+       "flightNo": "501",
+       "origin": "GIG",
+       "destination": "FRA",
+       "departAt": "2026-12-11T15:40",
+       "arriveAt": "2026-12-12T06:55",
+       "durationMin": 675
+      }
+     ],
+     "cash": 11053,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "LH"
+     ],
+     "stops": 1,
+     "key": "serpapi:G31446@2026-12-11T11:10+LH501@2026-12-11T15:40"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 850,
+    "required": 270,
+    "ground": 90,
+    "slack": 580,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T06:55",
+   "durationMin": 1875,
+   "cash": 11599,
+   "effective": 11599,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 11053,
+      "effective": 11053
+     }
+    ],
+    "effective": 11599,
+    "cashPart": 11599,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 414300
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.375,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -6715,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "11iizzw",
+   "type": "self",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 546,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-10T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CGH",
+     "destination": "FRA",
+     "departAt": "2026-12-11T14:35",
+     "arriveAt": "2026-12-13T06:40",
+     "durationMin": 2165,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1448",
+       "origin": "CGH",
+       "destination": "GIG",
+       "departAt": "2026-12-11T14:35",
+       "arriveAt": "2026-12-11T15:40",
+       "durationMin": 65
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "85",
+       "origin": "GIG",
+       "destination": "YYZ",
+       "departAt": "2026-12-11T21:00",
+       "arriveAt": "2026-12-12T05:30",
+       "durationMin": 630
+      },
+      {
+       "carrier": "AC",
+       "carrierName": "Air Canada",
+       "flightNo": "840",
+       "origin": "YYZ",
+       "destination": "FRA",
+       "departAt": "2026-12-12T16:45",
+       "arriveAt": "2026-12-13T06:40",
+       "durationMin": 475
+      }
+     ],
+     "cash": 11142,
+     "awards": [],
+     "typical": [
+      3300,
+      5500
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0dIcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3",
+      "AC"
+     ],
+     "stops": 2,
+     "key": "serpapi:G31448@2026-12-11T14:35+AC85@2026-12-11T21:00+AC840@2026-12-12T16:45"
+    }
+   ],
+   "connection": {
+    "at": "GRU→CGH",
+    "from": "GRU",
+    "to": "CGH",
+    "gap": 1055,
+    "required": 270,
+    "ground": 90,
+    "slack": 785,
+    "intl": true,
+    "changeAirport": true,
+    "overnight": true,
+    "risk": "folgada",
+    "protected": false
+   },
+   "carriers": [
+    "LA",
+    "G3",
+    "AC"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL",
+    "Air Canada"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-13T06:40",
+   "durationMin": 3300,
+   "cash": 11688,
+   "effective": 11688,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 546,
+      "effective": 546
+     },
+     {
+      "kind": "cash",
+      "brl": 11142,
+      "effective": 11142
+     }
+    ],
+    "effective": 11688,
+    "cashPart": 11688,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 417400
+   },
+   "typicalHint": [
+    517.5,
+    4400
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -1.393,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -6804,
+    "recordLow": false
+   }
+  },
+  {
+   "id": "13996ks",
+   "type": "protected",
+   "legs": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "FRA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T18:50",
+     "durationMin": 1150,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-10T19:40",
+       "arriveAt": "2026-12-10T21:00",
+       "durationMin": 80
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "714",
+       "origin": "GRU",
+       "destination": "MAD",
+       "departAt": "2026-12-10T23:35",
+       "arriveAt": "2026-12-11T13:35",
+       "durationMin": 600
+      },
+      {
+       "carrier": "IB",
+       "carrierName": "Iberia",
+       "flightNo": "1333",
+       "origin": "MAD",
+       "destination": "FRA",
+       "departAt": "2026-12-11T16:05",
+       "arriveAt": "2026-12-11T18:50",
+       "durationMin": 165
+      }
+     ],
+     "cash": 15475,
+     "awards": [],
+     "typical": [
+      4850,
+      16000
+     ],
+     "priceLevel": "low",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQ0ZCcgcIARIDRlJBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA",
+      "IB"
+     ],
+     "stops": 2,
+     "key": "serpapi:LA4615@2026-12-10T19:40+LA714@2026-12-10T23:35+IB1333@2026-12-11T16:05"
+    }
+   ],
+   "connection": {
+    "at": "GRU",
+    "from": "GRU",
+    "to": "GRU",
+    "gap": 155,
+    "required": 0,
+    "ground": 0,
+    "slack": 155,
+    "intl": true,
+    "changeAirport": false,
+    "overnight": false,
+    "risk": "protegida",
+    "protected": true
+   },
+   "carriers": [
+    "LA",
+    "IB"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Iberia"
+   ],
+   "mixed": true,
+   "origin": "CFB",
+   "destination": "FRA",
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T18:50",
+   "durationMin": 1150,
+   "cash": 15475,
+   "effective": 15475,
+   "payment": {
+    "choice": [
+     {
+      "kind": "cash",
+      "brl": 15475,
+      "effective": 15475
+     }
+    ],
+    "effective": 15475,
+    "cashPart": 15475,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 552700
+   },
+   "typicalHint": [
+    10425
+   ],
+   "travelDate": "2026-12-10",
+   "deal": {
+    "pct": -2.169,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4884,
+    "savings": -10591,
+    "recordLow": false
+   }
+  }
+ ],
+ "total": 42,
+ "errors": [],
+ "searchedAt": 1796612283604,
+ "history": [
+  {
+   "day": "2026-12-06",
+   "cash": 2428,
+   "effective": 2428,
+   "travelDate": "2026-12-10"
+  }
+ ],
+ "settings": {
+  "display": "points",
+  "preferredProgram": "latampass",
+  "milheiro": {
+   "latampass": 28,
+   "smiles": 17,
+   "azul": 16,
+   "tap": 30
+  },
+  "alertMinPct": 0.2,
+  "bufferIntlMin": 150,
+  "bufferDomMin": 90,
+  "deplaneMin": 30,
+  "maxLayoverHours": 28
+ },
+ "usage": {
+  "day": "2026-12-06",
+  "calls": 85
+ },
+ "maxPerDay": 300
+}
