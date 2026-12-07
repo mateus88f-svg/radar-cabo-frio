@@ -8,8 +8,8 @@ import { DEFAULT_SETTINGS } from '../lib/config.js';
 import { emptyAwards, saveResult, markFailure, inOutage, summarizeCabins, attachFromCache, mergeAwards, nextItems, awardRoutes } from '../lib/awards.js';
 import { createFlightSource, BudgetExceeded } from '../lib/source.js';
 import { demoProvider } from '../lib/providers/demo.js';
-import { searchTrip } from '../lib/search.js';
-import { runMonitor, board, maybeAlert } from '../lib/monitor.js';
+import { searchTrip, searchDay } from '../lib/search.js';
+import { runMonitor, board, maybeAlert, candidateDates } from '../lib/monitor.js';
 import { addDays } from '../lib/time.js';
 import { today } from '../lib/config.js';
 
@@ -133,6 +133,20 @@ export const casos = [
     eq(r.error, null); ok(db.observations.length >= 1); eq(board(db.recent).length, 1);
     const sum = { ...board(db.recent)[0], deal: { pct: 0.4, level: 'imperdivel', reference: 9999 } };
     ok(maybeAlert(db, db.watchlist[0], sum)); ok(!maybeAlert(db, db.watchlist[0], sum), 'alerta repetido');
+  }],
+  ['São Paulo como destino: só o trecho de Cabo Frio, sem conexão, nos dias do voo', async () => {
+    const source = createFlightSource(demoProvider, { state: { cache: {} } });
+    let date = addDays(today(), 20);
+    while (![0, 1, 4, 5].includes(new Date(`${date}T12:00Z`).getUTCDay())) date = addDays(date, 1);
+    for (const direction of ['out', 'back']) {
+      const r = await searchDay(source, S, { dest: 'GRU', date, direction });
+      ok(r.itineraries.length > 0, `sem voo (${direction})`);
+      ok(r.itineraries.every((it) => it.type === 'direct' && it.legs.length === 1), 'deveria ser voo direto');
+      const l = r.itineraries[0].legs[0];
+      eq([l.origin, l.destination], direction === 'out' ? ['CFB', 'GRU'] : ['GRU', 'CFB']);
+    }
+    const back = candidateDates({ dest: 'GRU', direction: 'back', horizon_days: 14 });
+    ok(back.length && back.every((d) => [0, 1, 4, 5].includes(new Date(`${d}T12:00Z`).getUTCDay())), 'volta de SP fora dos dias do voo');
   }],
   ['cota mensal: monitor gasta só a fatia do dia, em rodízio, e o teto do mês bloqueia', async () => {
     const d = today(); const [y, mo, dd] = d.split('-').map(Number);

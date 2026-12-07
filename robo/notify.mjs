@@ -8,7 +8,7 @@ export function alertText(a, { demo = false, siteUrl = '' } = {}) {
   const lines = [
     `✈️ <b>${a.title}</b>`,
     `${p.label}${p.reference ? ` — ${Math.round(a.pct * 100)}% abaixo da referência (${brl(p.reference)})` : ''}`,
-    `📅 ${p.travelDate.split('-').reverse().join('/')} · ${p.carrierNames.join(' + ')} · conexão ${p.connectionAt}${p.protected ? ' (bilhete único)' : ' (autoconexão)'}`,
+    `📅 ${p.travelDate.split('-').reverse().join('/')} · ${p.carrierNames.join(' + ')} · ${p.connectionAt ? `conexão ${p.connectionAt}${p.protected ? ' (bilhete único)' : ' (autoconexão)'}` : 'sem conexão'}`,
     `🎯 ${p.pointsLine}  ·  💵 ${brl(a.cash)}`,
   ];
   if (p.bookingUrl) lines.push(`<a href="${p.bookingUrl}">Ver no Google Flights</a>`);

@@ -198,8 +198,9 @@ function renderStatus() {
   const l = $('#live');
   const m = p.monitor || {};
   const next = m.at ? m.at + (m.intervalHours || 6) * 3600e3 : null;
-  l.className = `live ${m.error ? '' : 'ok'}`;
-  $('#live-text').textContent = p.local ? 'simulação local' : m.error ? 'robô com erro' : `atualizado ${ago(p.generatedAt)}${next && next > Date.now() ? ` · próxima ~${hhmm(next)}` : ''}`;
+  const paused = /^(Cota de hoje|Limite mensal|Monitor pausado)/.test(m.error || '');
+  l.className = `live ${m.error && !paused ? '' : 'ok'}`;
+  $('#live-text').textContent = p.local ? 'simulação local' : paused ? `atualizado ${ago(p.generatedAt)} · em pausa até amanhã (cota grátis)` : m.error ? 'robô com erro' : `atualizado ${ago(p.generatedAt)}${next && next > Date.now() ? ` · próxima ~${hhmm(next)}` : ''}`;
   l.title = m.error || `Última rodada: ${m.at ? new Date(m.at).toLocaleString('pt-BR') : '—'}`;
 }
 
@@ -211,7 +212,9 @@ function renderRegionFilter() {
 }
 
 function renderDeals() {
-  const deals = state.painel?.board || [];
+  // Só os destinos ligados no Monitor (um destino desligado some daqui na hora, sem esperar o robô)
+  const watched = (d) => !state.watchlist?.length || state.watchlist.some((w) => w.enabled !== false && w.dest === d.dest && (w.direction || 'out') === d.direction);
+  const deals = (state.painel?.board || []).filter(watched);
   const list = deals.filter((d) => state.region === 'all' || d.region === state.region);
   const grid = $('#deals-grid');
   if (!list.length) {
@@ -228,7 +231,7 @@ function renderDeals() {
       <div class="sub">${d.deal ? `Referência ${brl(d.deal.reference)} · economia de ${brl(Math.max(0, d.deal.savings))}` : ''}</div>
       <div class="meta">
         <span>📅 ${fmtDate(d.travelDate)} · ${esc(d.carrierNames.join(' + '))}</span>
-        <span>🔁 Conexão ${esc(d.connectionAt)} ${d.protected ? '· bilhete único' : '· autoconexão'}${d.overnight ? ' · pernoite em SP' : ''}</span>
+        <span>${d.connectionAt ? `🔁 Conexão ${esc(d.connectionAt)} ${d.protected ? '· bilhete único' : '· autoconexão'}${d.overnight ? ' · pernoite em SP' : ''}` : '✈️ Voo sem conexão'}</span>
         <span>⏱ visto ${ago(d.observedAt)}</span>
       </div>
     </article>`;
@@ -243,7 +246,7 @@ function alertHtml(a) {
     <div class="row-between"><span class="t">${esc(a.title)}</span><span class="when">${ago(a.created_at)}</span></div>
     <div>${dealBadge(p.deal)}</div>
     <div>${fmtDate(a.travel_date)} · <strong>${state.settings.display === 'cash' ? brl(a.cash) : esc(p.pointsLine)}</strong> · ${state.settings.display === 'cash' ? esc(p.pointsLine) : brl(a.cash)}</div>
-    <div class="muted small">${esc(p.carrierNames.join(' + '))} · conexão ${esc(p.connectionAt)}</div>
+    <div class="muted small">${esc(p.carrierNames.join(' + '))} · ${p.connectionAt ? `conexão ${esc(p.connectionAt)}` : 'sem conexão'}</div>
   </div>`;
 }
 function bindAlertClicks(root) {
@@ -345,7 +348,7 @@ async function robotSearch(p, out) {
 function renderResults(r) {
   const out = $('#search-out');
   const title = r.direction === 'back' ? `${placeName(r.dest)} → Cabo Frio` : `Cabo Frio → ${placeName(r.dest)}`;
-  let list = r.itineraries.filter((it) => !state.onlyProtected || it.type === 'protected');
+  let list = r.itineraries.filter((it) => !state.onlyProtected || it.type !== 'self');
   if (state.selectedDate) list = list.filter((it) => it.travelDate === state.selectedDate);
   const key = state.sort === 'cash' ? (it) => it.cash : state.sort === 'fast' ? (it) => it.durationMin : (it) => it.effective;
   list = [...list].sort((a, b) => key(a) - key(b));
@@ -428,8 +431,9 @@ function splitProtected(it) {
 }
 
 function itinHtml(it) {
-  const typeTag = it.type === 'protected' ? '<span class="tag protected">Bilhete único · conexão protegida</span>' : '<span class="tag self">Autoconexão · 2 bilhetes</span>';
-  const legs = it.type === 'protected' ? splitProtected(it) : legHtml(it.legs[0]) + connHtml(it.connection) + legHtml(it.legs[1]);
+  const typeTag = it.type === 'direct' ? '<span class="tag protected">Bilhete único · sem conexão</span>'
+    : it.type === 'protected' ? '<span class="tag protected">Bilhete único · conexão protegida</span>' : '<span class="tag self">Autoconexão · 2 bilhetes</span>';
+  const legs = it.type === 'direct' ? legHtml(it.legs[0]) : it.type === 'protected' ? splitProtected(it) : legHtml(it.legs[0]) + connHtml(it.connection) + legHtml(it.legs[1]);
   return `<article class="itin">
     <div class="price">${priceBlock(it)}<div>${dealBadge(it.deal)}</div></div>
     <div class="body">
