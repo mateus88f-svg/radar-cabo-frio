@@ -6,7 +6,7 @@ import { mapSerpApi } from '../lib/providers/serpapi.js';
 import { finalizeLeg } from '../lib/util.js';
 import { DEFAULT_SETTINGS } from '../lib/config.js';
 import { emptyAwards, saveResult, markFailure, inOutage, summarizeCabins, attachFromCache, mergeAwards, nextItems, awardRoutes } from '../lib/awards.js';
-import { createFlightSource } from '../lib/source.js';
+import { createFlightSource, BudgetExceeded } from '../lib/source.js';
 import { demoProvider } from '../lib/providers/demo.js';
 import { searchTrip } from '../lib/search.js';
 import { runMonitor, board, maybeAlert } from '../lib/monitor.js';
@@ -133,6 +133,26 @@ export const casos = [
     eq(r.error, null); ok(db.observations.length >= 1); eq(board(db.recent).length, 1);
     const sum = { ...board(db.recent)[0], deal: { pct: 0.4, level: 'imperdivel', reference: 9999 } };
     ok(maybeAlert(db, db.watchlist[0], sum)); ok(!maybeAlert(db, db.watchlist[0], sum), 'alerta repetido');
+  }],
+  ['cota mensal: monitor gasta só a fatia do dia, em rodízio, e o teto do mês bloqueia', async () => {
+    const d = today(); const [y, mo, dd] = d.split('-').map(Number);
+    const daysLeft = new Date(Date.UTC(y, mo, 0)).getUTCDate() - dd + 1;
+    let n = 0;
+    const fake = { name: 'fake', paid: true, label: 'fake', search: async () => { n++; return []; } };
+    const W = (id, dest) => ({ id, dest, direction: 'out', cabin: 'economy', horizon_days: 60, enabled: true });
+    // sobram 2 consultas por dia no mês -> fatia do monitor hoje = 1
+    const db = { watchlist: [W(1, 'NAT'), W(2, 'SSA'), W(3, 'FOR')], settings: S, observations: [], recent: [], alerts: [],
+      state: { cache: {}, usage: { day: d, calls: 0, month: d.slice(0, 7), monthCalls: 240 - daysLeft * 2 } } };
+    const source = createFlightSource(fake, { state: db.state });
+    const r1 = await runMonitor(source, db);
+    eq(r1.error, null); ok(n >= 1, 'não consultou'); eq(db.state.watchCursor, 1, 'rodízio');
+    eq(db.state.usage.monthCalls, 240 - daysLeft * 2 + n, 'contagem do mês');
+    const r2 = await runMonitor(source, db);
+    ok(/Cota de hoje/.test(r2.error || ''), `esperava pausa, veio ${r2.error}`);
+    const cheio = createFlightSource(fake, { state: { cache: {}, usage: { day: d, calls: 0, month: d.slice(0, 7), monthCalls: 240 } } });
+    let barrou = false;
+    try { await cheio.search({ origin: 'CFB', destination: 'GRU', date: addDays(d, 10) }); } catch (e) { barrou = e instanceof BudgetExceeded; }
+    ok(barrou, 'teto mensal não barrou');
   }],
   ['leitor LATAM: formato real do BFF air-offers (resgate)', async () => {
     const { parseLatam } = await leitores();

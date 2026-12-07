@@ -5,6 +5,8 @@
   "monitorDatesPerTick": 1,
   "monitorIntervalHours": 6,
   "maxApiCallsPerDay": 300,
+  "maxApiCallsPerMonth": 240,
+  "monitorShare": 0.75,
   "cacheTtlMin": 180,
   "horizonDays": 150
  },

@@ -693,8 +693,10 @@ function renderSettings() {
   $('#provider-info').innerHTML = [
     ['Preços em dinheiro', p.local ? 'Simulação no navegador (robô ainda sem dados)' : p.demo ? 'Simulação (falta o segredo SERPAPI_KEY)' : esc(p.provider)],
     ['Resgates em pontos', 'Cache alimentado pelo botão nos favoritos (aba Resgates)'],
-    ['Consultas pagas hoje', p.local ? '—' : `${p.usage?.calls ?? 0} de ${p.usage?.max ?? '—'} (teto diário)`],
-    ['Monitor', `a cada ${m.intervalHours || 6} h · ${m.datesPerTick || 1} data(s) por destino · ${m.watching ?? '—'} destinos`],
+    ['Consultas SerpApi', p.local ? '—' : p.usage?.monthMax
+      ? `${p.usage.month ?? 0} de ${p.usage.monthMax} no mês · ${p.usage.calls ?? 0} hoje (monitor: até ${p.usage.monitorToday ?? '—'}/dia)`
+      : `${p.usage?.calls ?? 0} de ${p.usage?.max ?? '—'} hoje`],
+    ['Monitor', `a cada ${m.intervalHours || 6} h · ${m.datesPerTick || 1} data(s) por destino · ${m.watching ?? '—'} destinos em rodízio`],
     ['Telegram', n.telegram ? 'configurado' : 'não configurado (segredos TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID)'],
     ['Webhook', n.webhook ? 'configurado' : 'não configurado (segredo WEBHOOK_URL)'],
     ['Voo CFB↔GRU', `dias: ${CONFIG.cfbWeekdays.map((d) => WD[d]).join(', ')} · ida ${CFB_LEG.outDep}→${CFB_LEG.outArr} · volta ${CFB_LEG.backDep}→${CFB_LEG.backArr}`],

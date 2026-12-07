@@ -4,7 +4,7 @@
 import { CONFIG, configure } from '../lib/config.js';
 import { demoProvider } from '../lib/providers/demo.js';
 import { serpapiProvider } from '../lib/providers/serpapi.js';
-import { createFlightSource, pruneCache, callsToday } from '../lib/source.js';
+import { createFlightSource, pruneCache, callsToday, callsThisMonth, monitorAllowanceToday } from '../lib/source.js';
 import { runMonitor, backfillDemo, board } from '../lib/monitor.js';
 import { awardRoutes, AWARD_PROGRAMS, programStatus, inOutage, getAvailability } from '../lib/awards.js';
 import { loadDb, saveState, writeJson, isDemo } from './io.mjs';
@@ -48,7 +48,10 @@ writeJson('data/painel.json', {
     ...result.lastRun, error: result.error, intervalHours: Number(db.cfg.radar?.monitorIntervalHours) || 6,
     datesPerTick: CONFIG.monitorDatesPerTick, watching: db.watchlist.filter((w) => w.enabled).length,
   },
-  usage: { day: db.state.usage?.day || null, calls: callsToday(db.state), max: CONFIG.maxApiCallsPerDay },
+  usage: {
+    day: db.state.usage?.day || null, calls: callsToday(db.state), max: CONFIG.maxApiCallsPerDay,
+    month: callsThisMonth(db.state), monthMax: CONFIG.maxApiCallsPerMonth, monitorToday: monitorAllowanceToday(db.state),
+  },
   sourceErrors: result.sourceErrors,
   notifications: { telegram: notify.telegram, webhook: notify.webhook, errors: notify.errors },
   awards: Object.fromEntries(Object.keys(AWARD_PROGRAMS).map((p) => [p, {
