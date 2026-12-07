@@ -102,7 +102,7 @@
    "cabin": "economy",
    "horizon_days": 150,
    "max_price": null,
-   "enabled": true
+   "enabled": false
   },
   {
    "id": 9,
