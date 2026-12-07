@@ -16,6 +16,24 @@ export function alertText(a, { demo = false, siteUrl = '' } = {}) {
   return lines.join('\n');
 }
 
+// Na primeira vez que o Telegram é configurado (ou o chat muda), manda uma mensagem de boas-vindas
+// para confirmar que o bot e o chat estão certos. Guarda o chat em state.telegramHello.
+export async function telegramHello(state, { siteUrl = '' } = {}) {
+  const tg = env('TELEGRAM_BOT_TOKEN');
+  const chat = env('TELEGRAM_CHAT_ID');
+  if (!tg || !chat || state.telegramHello === chat) return null;
+  const text = ['✅ <b>Radar Cabo Frio conectado</b>', 'A partir de agora os alertas de preço chegam aqui.', siteUrl && `<a href="${siteUrl}">Abrir o Radar</a>`].filter(Boolean).join('\n');
+  try {
+    const r = await fetch(`https://api.telegram.org/bot${tg}/sendMessage`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true }), signal: AbortSignal.timeout(15000),
+    });
+    if (!r.ok) return `Telegram ${r.status}: ${(await r.json().catch(() => ({}))).description || 'falhou'}`;
+    state.telegramHello = chat;
+    return null;
+  } catch (e) { return `Telegram: ${e.message}`; }
+}
+
 export async function sendNotifications(alerts, opts = {}) {
   const tg = env('TELEGRAM_BOT_TOKEN');
   const chat = env('TELEGRAM_CHAT_ID');

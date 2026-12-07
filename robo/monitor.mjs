@@ -8,7 +8,7 @@ import { createFlightSource, pruneCache, callsToday, callsThisMonth, monitorAllo
 import { runMonitor, backfillDemo, board } from '../lib/monitor.js';
 import { awardRoutes, AWARD_PROGRAMS, programStatus, inOutage, getAvailability } from '../lib/awards.js';
 import { loadDb, saveState, writeJson, isDemo } from './io.mjs';
-import { sendNotifications } from './notify.mjs';
+import { sendNotifications, telegramHello } from './notify.mjs';
 
 const demo = isDemo();
 const db = loadDb();
@@ -34,6 +34,8 @@ const reason = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? 'manual' 
 const result = await runMonitor(source, db, { reason, demo });
 const siteUrl = process.env.SITE_URL || '';
 const notify = await sendNotifications(result.alerts, { demo, siteUrl });
+const hello = await telegramHello(db.state, { siteUrl });
+if (hello) notify.errors.push(hello);
 
 pruneCache(db.state);
 saveState(db);

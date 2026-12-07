@@ -48,7 +48,7 @@ export function loadDb() {
     observations: readJson('data/historico.json', []),
     alerts: readJson('data/alertas.json', []),
     recent: state.recent || [],
-    state: { cache: state.cache || {}, usage: state.usage || null, cursors: state.cursors || {}, lastScan: state.lastScan || {}, watchCursor: state.watchCursor || 0, mode: state.mode || null },
+    state: { cache: state.cache || {}, usage: state.usage || null, cursors: state.cursors || {}, lastScan: state.lastScan || {}, watchCursor: state.watchCursor || 0, telegramHello: state.telegramHello || null, mode: state.mode || null },
     awards: readJson('data/premios.json', emptyAwards()),
   };
 }
