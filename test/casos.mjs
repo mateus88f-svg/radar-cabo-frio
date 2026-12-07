@@ -134,4 +134,55 @@ export const casos = [
     const sum = { ...board(db.recent)[0], deal: { pct: 0.4, level: 'imperdivel', reference: 9999 } };
     ok(maybeAlert(db, db.watchlist[0], sum)); ok(!maybeAlert(db, db.watchlist[0], sum), 'alerta repetido');
   }],
+  ['leitor LATAM: formato real do BFF air-offers (resgate)', async () => {
+    const { parseLatam } = await leitores();
+    const brand = (id, cabin, label, pts, tax, seats) => ({ id, cabin: { id: cabin, label }, price: { currency: 'LOYALTY_POINTS', amount: pts }, taxes: { currency: 'BRL', amount: tax }, seatsRemaining: { count: seats } });
+    const json = { content: [{
+      summary: {
+        stopOvers: 0, duration: 610, flightCode: 'LA8146',
+        origin: { departure: '2027-02-11T17:50:00', iataCode: 'GRU' }, destination: { arrival: '2027-02-12T07:00:00', iataCode: 'LIS' },
+        brands: [brand('SL', 'Y', 'Economy', 150242, 68.61, 9), brand('SE', 'Y', 'Economy', 180000, 68.61, 9), brand('RA', 'J', 'Business', 420000, 120.5, 2)],
+      },
+      itinerary: [{ flight: { flightNumber: 8146, airlineCode: 'LA', operatingAirlineCode: 'LA' }, origin: 'GRU', destination: 'LIS', departure: '2027-02-11T17:50:00', arrival: '2027-02-12T07:00:00' }],
+    }] };
+    const [c] = parseLatam(json, 'https://www.latamairlines.com/bff/air-offers/v2/offers/search/redemption?origin=GRU&destination=LIS&outFrom=2027-02-11&cabinType=Economy&redemption=true');
+    eq([c.origin, c.destination, c.date], ['GRU', 'LIS', '2027-02-11']);
+    eq(c.trips.length, 3);
+    eq(c.trips[0], { cabin: 'Y', flights: ['LA8146'], carriers: ['LA'], departAt: '2027-02-11T17:50', arriveAt: '2027-02-12T07:00', stops: 0, points: 150242, taxes: 68.61, seats: 9 });
+    eq(c.trips[2].cabin, 'J');
+  }],
+  ['leitor Azul: formato real da disponibilidade em pontos (só pontos, não pontos + dinheiro)', async () => {
+    const { parseAzul } = await leitores();
+    const pax = (points, money, level) => ({ paxType: 'ADT', currencyCode: 'BRL', points, totalAmount: money, money, amountLevel: level, taxesAndFees: 35.75, conveniencyFee: 39.9, originalPoints: points, discountPoints: { amount: 1300 } });
+    const id = (n, from, to, std, sta) => ({ operatedBy: 'AD', carrierCode: 'AD', flightNumber: n, departureStation: from, arrivalStation: to, std, sta });
+    const json = { trips: [{
+      departureStation: 'GRU', arrivalStation: 'NAT', std: '2026-12-31T00:00:00', currencyCode: 'BRL',
+      journeys: [{
+        identifier: { ...id('4232', 'GRU', 'NAT', '2026-12-31T05:00:00', '2026-12-31T12:30:00'), connections: { count: 1 }, stops: { count: 0 } },
+        status: { available: true },
+        segments: [
+          { identifier: id('4232', 'GRU', 'REC', '2026-12-31T05:00:00', '2026-12-31T08:00:00'), legs: [{ legInfo: { remainingSeats: 19 } }] },
+          { identifier: id('2988', 'REC', 'NAT', '2026-12-31T11:25:00', '2026-12-31T12:30:00'), legs: [{ legInfo: { remainingSeats: 12 } }] },
+        ],
+        fares: [{ productClass: { code: 'F+', category: 'Regular', name: 'Azul' }, status: { available: true },
+          paxFares: [pax(128700, 75.65, 1), pax(64350, 881.65, 5), pax(12870, 1320.65, 2)] }],
+      }],
+    }] };
+    const [c] = parseAzul(json);
+    eq([c.origin, c.destination, c.date], ['GRU', 'NAT', '2026-12-31']);
+    eq(c.trips, [{ cabin: 'Y', flights: ['AD4232', 'AD2988'], carriers: ['AD'], departAt: '2026-12-31T05:00', arriveAt: '2026-12-31T12:30', stops: 1, points: 128700, taxes: 75.65, seats: 12 }]);
+    eq(parseAzul({ data: json }).length, 1, 'aceita também {data:{trips}}');
+  }],
 ];
+
+// Os leitores do favorito (captura.js) rodam no site da companhia; aqui carregamos o mesmo arquivo em modo de teste.
+let _leitores;
+async function leitores() {
+  if (_leitores) return _leitores;
+  const url = new URL('../captura.js', import.meta.url);
+  const src = typeof window === 'undefined'
+    ? (await import('node:fs')).readFileSync(url, 'utf8')
+    : await (await fetch(url)).text();
+  _leitores = new Function('RADAR_URL', 'RADAR_TEST', src)('', true);
+  return _leitores;
+}
