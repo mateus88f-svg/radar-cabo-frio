@@ -1,0 +1,2598 @@
+{
+ "cache": {},
+ "usage": null,
+ "cursors": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 3,
+  "5": 3,
+  "6": 3,
+  "7": 3,
+  "8": 3,
+  "9": 3,
+  "10": 3,
+  "11": 3,
+  "12": 3
+ },
+ "lastScan": {
+  "1": 1796610531701,
+  "2": 1796610531702,
+  "3": 1796610531703,
+  "4": 1796610531707,
+  "5": 1796610531709,
+  "6": 1796610531711,
+  "7": 1796610531712,
+  "8": 1796610531714,
+  "9": 1796610531717,
+  "10": 1796610531721,
+  "11": 1796610531722,
+  "12": 1796610531724
+ },
+ "mode": "demo",
+ "recent": [
+  {
+   "id": "1a93h4g",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 4327,
+   "effective": 4327,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T10:03",
+   "durationMin": 2123,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "LIS",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-12T10:03",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 4327,
+     "flights": [
+      "LA 3401",
+      "LA 6211"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 173500
+     }
+    ],
+    "taxes": 281,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 154500
+   },
+   "payment": {
+    "cashPart": 4327,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.18,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3668,
+    "savings": -659,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20LIS%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-LIS",
+   "observedAt": 1796610531701
+  },
+  {
+   "id": "1qxcnce",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 4669,
+   "effective": 4669,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T10:03",
+   "durationMin": 2123,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "LIS",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-13T10:03",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 4669,
+     "flights": [
+      "LA 3401",
+      "LA 6211"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 166800
+   },
+   "payment": {
+    "cashPart": 4669,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.306,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3575,
+    "savings": -1094,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20LIS%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-LIS",
+   "observedAt": 1796610531702
+  },
+  {
+   "id": "12pmxhj",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 4831,
+   "effective": 4831,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-15T08:38",
+   "durationMin": 2038,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "LIS",
+     "departAt": "2026-12-14T19:55",
+     "arriveAt": "2026-12-15T08:38",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 3986,
+     "flights": [
+      "AD 1941"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 32000
+     },
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 269000
+     }
+    ],
+    "taxes": 443,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 172500
+   },
+   "payment": {
+    "cashPart": 4831,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.351,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3575,
+    "savings": -1256,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20LIS%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-LIS",
+   "observedAt": 1796610531702
+  },
+  {
+   "id": "t62gpm",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 5984,
+   "effective": 5984,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T12:34",
+   "durationMin": 2214,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "FRA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-12T12:34",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 5984,
+     "flights": [
+      "LA 3401",
+      "LA 3724"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 229500
+     }
+    ],
+    "taxes": 447,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 213700
+   },
+   "payment": {
+    "cashPart": 5984,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.379,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4340,
+    "savings": -1644,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20FRA%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FRA",
+   "observedAt": 1796610531702
+  },
+  {
+   "id": "aq677g",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 5980,
+   "effective": 5980,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T13:48",
+   "durationMin": 2288,
+   "carriers": [
+    "LA",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-12T22:30",
+     "arriveAt": "2026-12-13T13:48",
+     "carriers": [
+      "LH"
+     ],
+     "cash": 5279,
+     "flights": [
+      "LH 1638"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 213600
+   },
+   "payment": {
+    "cashPart": 5980,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.385,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4319,
+    "savings": -1661,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20FRA%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FRA",
+   "observedAt": 1796610531703
+  },
+  {
+   "id": "1s16o9w",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 5941,
+   "effective": 5941,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-15T13:48",
+   "durationMin": 2288,
+   "carriers": [
+    "LA",
+    "LH"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Lufthansa"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "FRA",
+     "departAt": "2026-12-14T22:30",
+     "arriveAt": "2026-12-15T13:48",
+     "carriers": [
+      "LH"
+     ],
+     "cash": 5096,
+     "flights": [
+      "LH 1638"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 32000
+     },
+     {
+      "program": "tap",
+      "name": "TAP Miles&Go",
+      "points": 215000
+     }
+    ],
+    "taxes": 385,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 212200
+   },
+   "payment": {
+    "cashPart": 5941,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.376,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4319,
+    "savings": -1622,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20FRA%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FRA",
+   "observedAt": 1796610531703
+  },
+  {
+   "id": "fo7vji",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 1727,
+   "effective": 1673,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T18:54",
+   "durationMin": 1394,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "NAT",
+     "departAt": "2026-12-11T15:35",
+     "arriveAt": "2026-12-11T18:54",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 924,
+     "flights": [
+      "AD 6345"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 59800
+   },
+   "payment": {
+    "cashPart": 803,
+    "pointsParts": [
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 50500
+     }
+    ],
+    "taxes": 62
+   },
+   "deal": {
+    "pct": -0.637,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1055,
+    "savings": -672,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20NAT%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-NAT",
+   "observedAt": 1796610531704
+  },
+  {
+   "id": "1v6lds1",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 1428,
+   "effective": 1428,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T12:11",
+   "durationMin": 991,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "NAT",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-12T12:11",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1428,
+     "flights": [
+      "LA 3401",
+      "LA 863"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 51000
+   },
+   "payment": {
+    "cashPart": 1428,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.354,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1055,
+    "savings": -373,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20NAT%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-NAT",
+   "observedAt": 1796610531704
+  },
+  {
+   "id": "1d4xbn4",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 1624,
+   "effective": 1624,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T16:56",
+   "durationMin": 1276,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "NAT",
+     "departAt": "2026-12-14T13:20",
+     "arriveAt": "2026-12-14T16:56",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 779,
+     "flights": [
+      "LA 4844"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 59000
+     }
+    ],
+    "taxes": 98,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 58000
+   },
+   "payment": {
+    "cashPart": 1624,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.529,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1062,
+    "savings": -562,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20NAT%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-NAT",
+   "observedAt": 1796610531706
+  },
+  {
+   "id": "h4phg0",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 3506,
+   "effective": 3506,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T05:32",
+   "durationMin": 712,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": false,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MIA",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T05:32",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 3506,
+     "flights": [
+      "LA 3401",
+      "LA 3345"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 125200
+   },
+   "payment": {
+    "cashPart": 3506,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.135,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3089,
+    "savings": -417,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20MIA%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MIA",
+   "observedAt": 1796610531707
+  },
+  {
+   "id": "su3a8o",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 3969,
+   "effective": 3969,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T05:32",
+   "durationMin": 712,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": false,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MIA",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-12T05:32",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 3969,
+     "flights": [
+      "LA 3401",
+      "LA 3345"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 141800
+   },
+   "payment": {
+    "cashPart": 3969,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.276,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3110,
+    "savings": -859,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20MIA%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MIA",
+   "observedAt": 1796610531707
+  },
+  {
+   "id": "14jrabo",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 4005,
+   "effective": 4005,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-15T05:50",
+   "durationMin": 2170,
+   "carriers": [
+    "LA",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "American"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "MIA",
+     "departAt": "2026-12-14T23:25",
+     "arriveAt": "2026-12-15T05:50",
+     "carriers": [
+      "AA"
+     ],
+     "cash": 3160,
+     "flights": [
+      "AA 7831"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 143000
+   },
+   "payment": {
+    "cashPart": 4005,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.286,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3114,
+    "savings": -891,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20MIA%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MIA",
+   "observedAt": 1796610531708
+  },
+  {
+   "id": "cvuk21",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 4005,
+   "effective": 4005,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T05:17",
+   "durationMin": 2137,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "MCO",
+     "departAt": "2026-12-11T22:30",
+     "arriveAt": "2026-12-12T05:17",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 3202,
+     "flights": [
+      "AD 8859"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 143000
+   },
+   "payment": {
+    "cashPart": 4005,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.366,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 2932,
+    "savings": -1073,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20MCO%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MCO",
+   "observedAt": 1796610531709
+  },
+  {
+   "id": "hbtyj5",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 3728,
+   "effective": 3629,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T05:17",
+   "durationMin": 2137,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "MCO",
+     "departAt": "2026-12-12T22:30",
+     "arriveAt": "2026-12-13T05:17",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 3027,
+     "flights": [
+      "AD 8859"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 24500
+     },
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 161500
+     }
+    ],
+    "taxes": 397,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 129600
+   },
+   "payment": {
+    "cashPart": 701,
+    "pointsParts": [
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 161500
+     }
+    ],
+    "taxes": 344
+   },
+   "deal": {
+    "pct": -0.259,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 2961,
+    "savings": -767,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20MCO%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MCO",
+   "observedAt": 1796610531709
+  },
+  {
+   "id": "xssxqc",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 3973,
+   "effective": 3973,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T17:10",
+   "durationMin": 1410,
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "MCO",
+     "departAt": "2026-12-14T10:10",
+     "arriveAt": "2026-12-14T17:10",
+     "carriers": [
+      "G3"
+     ],
+     "cash": 3128,
+     "flights": [
+      "G3 8227"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 32000
+     },
+     {
+      "program": "smiles",
+      "name": "Smiles",
+      "points": 179000
+     }
+    ],
+    "taxes": 284,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 141900
+   },
+   "payment": {
+    "cashPart": 3973,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.338,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 2969,
+    "savings": -1004,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20MCO%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MCO",
+   "observedAt": 1796610531710
+  },
+  {
+   "id": "bbi1md",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 5948,
+   "effective": 5948,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T06:21",
+   "durationMin": 1841,
+   "carriers": [
+    "LA",
+    "UX"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Air Europa"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "MAD",
+     "departAt": "2026-12-11T16:15",
+     "arriveAt": "2026-12-12T06:21",
+     "carriers": [
+      "UX"
+     ],
+     "cash": 5145,
+     "flights": [
+      "UX 6967"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 212400
+   },
+   "payment": {
+    "cashPart": 5948,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.568,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3794,
+    "savings": -2154,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20MAD%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MAD",
+   "observedAt": 1796610531711
+  },
+  {
+   "id": "ixnx5v",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 4793,
+   "effective": 4793,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T11:07",
+   "durationMin": 2127,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MAD",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-13T11:07",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 4793,
+     "flights": [
+      "LA 3401",
+      "LA 1246"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 174000
+     }
+    ],
+    "taxes": 245,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 171200
+   },
+   "payment": {
+    "cashPart": 4793,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.288,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3722,
+    "savings": -1071,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20MAD%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MAD",
+   "observedAt": 1796610531711
+  },
+  {
+   "id": "1jkacl7",
+   "type": "protected",
+   "travelDate": "2026-12-13",
+   "cash": 5054,
+   "effective": 5054,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-15T11:07",
+   "durationMin": 2127,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MAD",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-15T11:07",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 5054,
+     "flights": [
+      "LA 3401",
+      "LA 1246"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 187000
+     }
+    ],
+    "taxes": 270,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 180500
+   },
+   "payment": {
+    "cashPart": 5054,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.343,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3762,
+    "savings": -1292,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20MAD%20on%202026-12-13%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-MAD",
+   "observedAt": 1796610531712
+  },
+  {
+   "id": "4x1zc0",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 5587,
+   "effective": 5587,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-12T10:17",
+   "durationMin": 2077,
+   "carriers": [
+    "LA",
+    "AF"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Air France"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "CDG",
+     "departAt": "2026-12-11T19:00",
+     "arriveAt": "2026-12-12T10:17",
+     "carriers": [
+      "AF"
+     ],
+     "cash": 4784,
+     "flights": [
+      "AF 1678"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 199500
+   },
+   "payment": {
+    "cashPart": 5587,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.384,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4038,
+    "savings": -1549,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20CDG%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-CDG",
+   "observedAt": 1796610531713
+  },
+  {
+   "id": "r95ukv",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 5895,
+   "effective": 5895,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T12:12",
+   "durationMin": 2192,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "CDG",
+     "departAt": "2026-12-12T21:05",
+     "arriveAt": "2026-12-13T12:12",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 5194,
+     "flights": [
+      "LA 7835"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 212000
+     }
+    ],
+    "taxes": 549,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 210500
+   },
+   "payment": {
+    "cashPart": 5895,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.468,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4016,
+    "savings": -1879,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20CDG%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-CDG",
+   "observedAt": 1796610531713
+  },
+  {
+   "id": "1nbp3h5",
+   "type": "protected",
+   "travelDate": "2026-12-13",
+   "cash": 5209,
+   "effective": 5209,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-15T12:12",
+   "durationMin": 2192,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "CDG",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-15T12:12",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 5209,
+     "flights": [
+      "LA 3401",
+      "LA 7835"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 186000
+   },
+   "payment": {
+    "cashPart": 5209,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.297,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 4016,
+    "savings": -1193,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20CDG%20on%202026-12-13%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-CDG",
+   "observedAt": 1796610531713
+  },
+  {
+   "id": "1ps0mes",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 1498,
+   "effective": 1498,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T18:01",
+   "durationMin": 1341,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "SSA",
+     "departAt": "2026-12-11T15:35",
+     "arriveAt": "2026-12-11T18:01",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 695,
+     "flights": [
+      "AD 5423"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 53500
+   },
+   "payment": {
+    "cashPart": 1498,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.532,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 978,
+    "savings": -520,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20SSA%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SSA",
+   "observedAt": 1796610531715
+  },
+  {
+   "id": "5r4s2d",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 1239,
+   "effective": 1239,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T12:00",
+   "durationMin": 980,
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2026-12-12T09:40",
+     "arriveAt": "2026-12-12T12:00",
+     "carriers": [
+      "G3"
+     ],
+     "cash": 538,
+     "flights": [
+      "G3 2663"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 44300
+   },
+   "payment": {
+    "cashPart": 1239,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.266,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 979,
+    "savings": -260,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20SSA%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SSA",
+   "observedAt": 1796610531716
+  },
+  {
+   "id": "1g69xek",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 1539,
+   "effective": 1539,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T21:35",
+   "durationMin": 1555,
+   "carriers": [
+    "LA",
+    "G3"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "GOL"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2026-12-14T19:15",
+     "arriveAt": "2026-12-14T21:35",
+     "carriers": [
+      "G3"
+     ],
+     "cash": 694,
+     "flights": [
+      "G3 3501"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 55000
+   },
+   "payment": {
+    "cashPart": 1539,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.57,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 980,
+    "savings": -559,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20SSA%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SSA",
+   "observedAt": 1796610531717
+  },
+  {
+   "id": "ncogjl",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 1684,
+   "effective": 1526,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T12:20",
+   "durationMin": 1000,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "FOR",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T12:20",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1684,
+     "flights": [
+      "LA 3401",
+      "LA 8447"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 52500
+     }
+    ],
+    "taxes": 56,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 54500
+   },
+   "payment": {
+    "cashPart": 0,
+    "pointsParts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 52500
+     }
+    ],
+    "taxes": 56
+   },
+   "deal": {
+    "pct": -0.52,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1108,
+    "savings": -576,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20FOR%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FOR",
+   "observedAt": 1796610531718
+  },
+  {
+   "id": "8d29k6",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 1209,
+   "effective": 1106,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T11:28",
+   "durationMin": 948,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "VCP",
+     "destination": "FOR",
+     "departAt": "2026-12-12T08:00",
+     "arriveAt": "2026-12-12T11:28",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 508,
+     "flights": [
+      "AD 7674"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 24500
+     },
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 23000
+     }
+    ],
+    "taxes": 90,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 39500
+   },
+   "payment": {
+    "cashPart": 701,
+    "pointsParts": [
+     {
+      "program": "azul",
+      "name": "Azul Fidelidade",
+      "points": 23000
+     }
+    ],
+    "taxes": 37
+   },
+   "deal": {
+    "pct": -0.107,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1092,
+    "savings": -117,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20VCP%20to%20FOR%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FOR",
+   "observedAt": 1796610531719
+  },
+  {
+   "id": "wu90zs",
+   "type": "self",
+   "travelDate": "2026-12-13",
+   "cash": 1751,
+   "effective": 1751,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T11:44",
+   "durationMin": 964,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU→CGH",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 845,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "CGH",
+     "destination": "FOR",
+     "departAt": "2026-12-14T08:05",
+     "arriveAt": "2026-12-14T11:44",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 906,
+     "flights": [
+      "LA 6137"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 62500
+   },
+   "payment": {
+    "cashPart": 1751,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.601,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1094,
+    "savings": -657,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CGH%20to%20FOR%20on%202026-12-14%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-FOR",
+   "observedAt": 1796610531720
+  },
+  {
+   "id": "1lq7ok0",
+   "type": "self",
+   "travelDate": "2026-12-10",
+   "cash": 1745,
+   "effective": 1672,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T19:14",
+   "durationMin": 1414,
+   "carriers": [
+    "LA",
+    "AR"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Aerolíneas Argentinas"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-10T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 803,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "EZE",
+     "departAt": "2026-12-11T16:15",
+     "arriveAt": "2026-12-11T19:14",
+     "carriers": [
+      "AR"
+     ],
+     "cash": 942,
+     "flights": [
+      "AR 4214"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 59700
+   },
+   "payment": {
+    "cashPart": 803,
+    "pointsParts": [
+     {
+      "program": "smiles",
+      "name": "Smiles",
+      "points": 27500
+     }
+    ],
+    "taxes": 401
+   },
+   "deal": {
+    "pct": -0.217,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1434,
+    "savings": -311,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20EZE%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-EZE",
+   "observedAt": 1796610531721
+  },
+  {
+   "id": "3b5n8w",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 1694,
+   "effective": 1694,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T13:02",
+   "durationMin": 1042,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "EZE",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-12T13:02",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1694,
+     "flights": [
+      "LA 3401",
+      "LA 8036"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 60500
+   },
+   "payment": {
+    "cashPart": 1694,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.195,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1418,
+    "savings": -276,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20EZE%20on%202026-12-11%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-EZE",
+   "observedAt": 1796610531722
+  },
+  {
+   "id": "ena2l4",
+   "type": "protected",
+   "travelDate": "2026-12-13",
+   "cash": 2026,
+   "effective": 1956,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T13:02",
+   "durationMin": 1042,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "EZE",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-14T13:02",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2026,
+     "flights": [
+      "LA 3401",
+      "LA 8036"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 59500
+     }
+    ],
+    "taxes": 290,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 69900
+   },
+   "payment": {
+    "cashPart": 0,
+    "pointsParts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 59500
+     }
+    ],
+    "taxes": 290
+   },
+   "deal": {
+    "pct": -0.429,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1418,
+    "savings": -608,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20EZE%20on%202026-12-13%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-EZE",
+   "observedAt": 1796610531722
+  },
+  {
+   "id": "ejs4sm",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 1877,
+   "effective": 1877,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T13:51",
+   "durationMin": 1091,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "SCL",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T13:51",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1877,
+     "flights": [
+      "LA 3401",
+      "LA 2504"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 61000
+     }
+    ],
+    "taxes": 579,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 67000
+   },
+   "payment": {
+    "cashPart": 1877,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.082,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 1734,
+    "savings": -143,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20SCL%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SCL",
+   "observedAt": 1796610531723
+  },
+  {
+   "id": "1hlzaoe",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 1750,
+   "effective": 1750,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T13:10",
+   "durationMin": 1050,
+   "carriers": [
+    "LA",
+    "H2"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Sky"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "SCL",
+     "departAt": "2026-12-12T08:55",
+     "arriveAt": "2026-12-12T13:10",
+     "carriers": [
+      "H2"
+     ],
+     "cash": 1049,
+     "flights": [
+      "H2 8636"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 62500
+   },
+   "payment": {
+    "cashPart": 1750,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.016,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 1723,
+    "savings": -27,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20SCL%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SCL",
+   "observedAt": 1796610531723
+  },
+  {
+   "id": "1sdifzg",
+   "type": "protected",
+   "travelDate": "2026-12-13",
+   "cash": 2458,
+   "effective": 2458,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T13:51",
+   "durationMin": 1091,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "SCL",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-14T13:51",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2458,
+     "flights": [
+      "LA 3401",
+      "LA 2504"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 93000
+     }
+    ],
+    "taxes": 369,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 87800
+   },
+   "payment": {
+    "cashPart": 2458,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.427,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1723,
+    "savings": -735,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20SCL%20on%202026-12-13%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-SCL",
+   "observedAt": 1796610531723
+  },
+  {
+   "id": "fc90yn",
+   "type": "protected",
+   "travelDate": "2026-12-10",
+   "cash": 4287,
+   "effective": 2643,
+   "departAt": "2026-12-10T19:40",
+   "arriveAt": "2026-12-11T06:58",
+   "durationMin": 798,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": false,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "JFK",
+     "departAt": "2026-12-10T19:40",
+     "arriveAt": "2026-12-11T06:58",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 4287,
+     "flights": [
+      "LA 3401",
+      "LA 7557"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 80000
+     }
+    ],
+    "taxes": 403,
+    "excellent": true
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 94400
+   },
+   "payment": {
+    "cashPart": 0,
+    "pointsParts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 80000
+     }
+    ],
+    "taxes": 403
+   },
+   "deal": {
+    "pct": -0.303,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3291,
+    "savings": -996,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20JFK%20on%202026-12-10%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-JFK",
+   "observedAt": 1796610531724
+  },
+  {
+   "id": "qqiqi2",
+   "type": "self",
+   "travelDate": "2026-12-11",
+   "cash": 4198,
+   "effective": 4198,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-13T07:16",
+   "durationMin": 2256,
+   "carriers": [
+    "LA",
+    "AA"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "American"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 701,
+     "flights": [
+      "LA 3401"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "JFK",
+     "departAt": "2026-12-12T23:25",
+     "arriveAt": "2026-12-13T07:16",
+     "carriers": [
+      "AA"
+     ],
+     "cash": 3497,
+     "flights": [
+      "AA 1967"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 149900
+   },
+   "payment": {
+    "cashPart": 4198,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.272,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3301,
+    "savings": -897,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRU%20to%20JFK%20on%202026-12-12%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-JFK",
+   "observedAt": 1796610531724
+  },
+  {
+   "id": "vgxxkr",
+   "type": "protected",
+   "travelDate": "2026-12-13",
+   "cash": 3985,
+   "effective": 3985,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T06:58",
+   "durationMin": 798,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": false,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "JFK",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-14T06:58",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 3985,
+     "flights": [
+      "LA 3401",
+      "LA 7557"
+     ]
+    }
+   ],
+   "allPoints": {
+    "parts": [
+     {
+      "program": "latampass",
+      "name": "LATAM Pass",
+      "points": 164500
+     }
+    ],
+    "taxes": 306,
+    "excellent": false
+   },
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 142300
+   },
+   "payment": {
+    "cashPart": 3985,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.207,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 3301,
+    "savings": -684,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?q=Flights%20from%20CFB%20to%20JFK%20on%202026-12-13%20one%20way&curr=BRL&hl=pt-BR",
+   "route": "CFB-JFK",
+   "observedAt": 1796610531724
+  }
+ ]
+}
