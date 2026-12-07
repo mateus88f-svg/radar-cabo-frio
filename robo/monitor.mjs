@@ -31,7 +31,8 @@ if (demo && !db.observations.length) {
 }
 
 const reason = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? 'manual' : 'agendado';
-const result = await runMonitor(source, db, { reason, demo });
+const full = process.env.FULL_SCAN === 'true';
+const result = await runMonitor(source, db, { reason: full ? 'varredura completa' : reason, demo, full });
 const siteUrl = process.env.SITE_URL || '';
 const notify = await sendNotifications(result.alerts, { demo, siteUrl });
 const hello = await telegramHello(db.state, { siteUrl });

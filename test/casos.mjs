@@ -163,6 +163,9 @@ export const casos = [
     eq(db.state.usage.monthCalls, 240 - daysLeft * 2 + n, 'contagem do mês');
     const r2 = await runMonitor(source, db);
     ok(/Cota de hoje/.test(r2.error || ''), `esperava pausa, veio ${r2.error}`);
+    const antes = n;
+    const r3 = await runMonitor(source, db, { full: true });
+    eq(r3.error, null, 'varredura completa'); ok(n > antes, 'varredura completa não consultou'); eq(db.state.watchCursor, 1, 'deu a volta completa');
     const cheio = createFlightSource(fake, { state: { cache: {}, usage: { day: d, calls: 0, month: d.slice(0, 7), monthCalls: 240 } } });
     let barrou = false;
     try { await cheio.search({ origin: 'CFB', destination: 'GRU', date: addDays(d, 10) }); } catch (e) { barrou = e instanceof BudgetExceeded; }
