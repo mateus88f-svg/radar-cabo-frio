@@ -6,6 +6,7 @@ import { demoProvider } from '../lib/providers/demo.js';
 import { serpapiProvider } from '../lib/providers/serpapi.js';
 import { createFlightSource, pruneCache, callsToday, callsThisMonth, monitorAllowanceToday } from '../lib/source.js';
 import { runMonitor, backfillDemo, board } from '../lib/monitor.js';
+import { routeKey } from '../lib/deals.js';
 import { awardRoutes, AWARD_PROGRAMS, programStatus, inOutage, getAvailability } from '../lib/awards.js';
 import { loadDb, saveState, writeJson, isDemo } from './io.mjs';
 import { sendNotifications, telegramHello } from './notify.mjs';
@@ -46,7 +47,7 @@ writeJson('data/painel.json', {
   generatedAt: Date.now(),
   demo,
   provider: provider.label,
-  board: board(db.recent),
+  board: board(db.recent.filter((r) => db.watchlist.some((w) => w.enabled && r.route === routeKey(w.direction, w.dest, w.cabin)))),
   monitor: {
     ...result.lastRun, error: result.error, intervalHours: Number(db.cfg.radar?.monitorIntervalHours) || 6,
     datesPerTick: CONFIG.monitorDatesPerTick, watching: db.watchlist.filter((w) => w.enabled).length,
