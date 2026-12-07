@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Testes do Radar</title>
+<style>body{font:14px system-ui;margin:24px}.ok{color:#0a7a32}.fail{color:#b3261e}</style></head>
+<body>
+<h1>Testes do motor</h1>
+<ul id="out"></ul>
+<p id="sum">rodando…</p>
+<script type="module">
+import { casos } from './casos.mjs';
+const out = document.getElementById('out');
+let pass = 0, fail = 0;
+for (const [nome, fn] of casos) {
+  const li = document.createElement('li');
+  try { await fn(); li.className = 'ok'; li.textContent = `ok — ${nome}`; pass++; }
+  catch (e) { li.className = 'fail'; li.textContent = `FALHOU — ${nome}: ${e.message}`; fail++; }
+  out.appendChild(li);
+}
+document.getElementById('sum').textContent = `RESULTADO: ${pass} passaram, ${fail} falharam`;
+</script>
+</body>
+</html>

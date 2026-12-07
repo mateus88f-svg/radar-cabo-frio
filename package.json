@@ -1,0 +1,12 @@
+{
+  "name": "radar-cabo-frio",
+  "version": "2.0.0",
+  "description": "Página web que monitora voos saindo de Cabo Frio (CFB) com conexão em São Paulo, em pontos LATAM Pass, Smiles e Azul.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "monitor": "node robo/monitor.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

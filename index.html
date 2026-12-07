@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar Cabo Frio — voos de CFB para o mundo</title>
+  <meta name="description" content="Voos saindo de Cabo Frio (CFB) com conexão em São Paulo, em pontos LATAM Pass, Smiles e Azul, com alerta de oportunidades.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%230b3d5c'/><path d='M20 58 L80 38 L72 50 L80 62 Z' fill='%23ffb547'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="demo-banner" class="demo-banner" hidden>
+    <strong>MODO DEMONSTRAÇÃO</strong> — preços e horários são <strong>simulados</strong>.
+    <span id="demo-why"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0b3d5c"/><circle cx="20" cy="20" r="12" fill="none" stroke="#2fb3a8" stroke-width="1.5" opacity=".6"/><circle cx="20" cy="20" r="6" fill="none" stroke="#2fb3a8" stroke-width="1.5" opacity=".8"/><path d="M8 23 L32 15 L28.5 20 L32 25 Z" fill="#ffb547"/></svg>
+      <div>
+        <div class="brand-name">Radar Cabo Frio</div>
+        <div class="brand-sub">CFB → São Paulo → o mundo</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="deals" aria-selected="true">Oportunidades</button>
+      <button role="tab" data-tab="search">Buscar voos</button>
+      <button role="tab" data-tab="awards">Resgates</button>
+      <button role="tab" data-tab="monitor">Monitor <span id="alert-count" class="count" hidden></span></button>
+      <button role="tab" data-tab="settings">Ajustes</button>
+    </nav>
+    <div class="top-right">
+      <div class="display-toggle" role="group" aria-label="Mostrar preços em">
+        <button data-display="points">Pontos</button>
+        <button data-display="cash">R$</button>
+      </div>
+      <div id="live" class="live" title="Status do monitor"><span class="dot"></span><span id="live-text">carregando…</span></div>
+    </div>
+  </header>
+
+  <main>
+    <div id="import-box"></div>
+
+    <!-- OPORTUNIDADES -->
+    <section id="tab-deals" class="tab-panel">
+      <div class="panel-head">
+        <div>
+          <h1>Oportunidades saindo de Cabo Frio</h1>
+          <p class="muted">O robô vigia seus destinos o tempo todo e compara cada preço com a referência da rota (histórico observado + faixa típica do Google). Destaques primeiro.</p>
+        </div>
+        <button id="run-now" class="btn">Varrer agora</button>
+      </div>
+      <div id="region-filter" class="chips"></div>
+      <div class="deals-layout">
+        <div id="deals-grid" class="deals-grid"></div>
+        <aside class="feed">
+          <h2>Alertas</h2>
+          <div id="feed" class="feed-list"><p class="muted small">Nenhum alerta ainda. Quando surgir preço abaixo do normal, ele aparece aqui e no seu Telegram.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BUSCA -->
+    <section id="tab-search" class="tab-panel" hidden>
+      <form id="search-form" class="search-card">
+        <div class="field grow">
+          <label for="f-dest">Para onde?</label>
+          <input id="f-dest" list="dest-list" placeholder="Lisboa, Frankfurt, Natal… ou código (LIS)" autocomplete="off" required>
+          <datalist id="dest-list"></datalist>
+        </div>
+        <div class="field">
+          <label for="f-dir">Sentido</label>
+          <select id="f-dir">
+            <option value="out">Ida: Cabo Frio → destino</option>
+            <option value="back">Volta: destino → Cabo Frio</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-date">Data</label>
+          <input id="f-date" type="date" required>
+        </div>
+        <div class="field small-field">
+          <label for="f-flex">Flexível</label>
+          <select id="f-flex"><option value="0" selected>data exata</option><option value="1">± 1 dia</option><option value="3">± 3 dias</option></select>
+        </div>
+        <div class="field small-field">
+          <label for="f-cabin">Cabine</label>
+          <select id="f-cabin"></select>
+        </div>
+        <div class="field">
+          <span class="label">Conexão em SP por</span>
+          <div class="hub-chips">
+            <label class="chip-check"><input type="checkbox" name="hub" value="GRU" checked><span>GRU</span></label>
+            <label class="chip-check"><input type="checkbox" name="hub" value="CGH" checked><span>CGH</span></label>
+            <label class="chip-check"><input type="checkbox" name="hub" value="VCP" checked><span>VCP</span></label>
+          </div>
+        </div>
+        <label class="switch"><input id="f-mix" type="checkbox" checked><span class="slider"></span><span>Misturar companhias</span></label>
+        <button class="btn primary" type="submit">Buscar</button>
+      </form>
+      <p id="schedule-note" class="muted small schedule-note"></p>
+      <div id="search-out"></div>
+    </section>
+
+    <!-- RESGATES -->
+    <section id="tab-awards" class="tab-panel" hidden>
+      <div class="panel-head">
+        <div>
+          <h1>Resgates em pontos — LATAM Pass, Smiles e Azul</h1>
+          <p class="muted">Funciona como a Seats.aero: guarda a disponibilidade de resgate por programa, rota e data num cache, e as buscas usam esse cache para mostrar o preço em pontos de cada voo. Um item vale por 3 horas. Quem alimenta o cache é você, com o botão nos favoritos, ou o coletor no seu PC.</p>
+        </div>
+      </div>
+      <div class="card bookmarklet-card">
+        <h2>Botão "Radar: capturar resgates"</h2>
+        <ol class="steps">
+          <li><strong>Arraste</strong> este botão para a barra de favoritos: <a id="bookmarklet" class="bookmarklet" href="#" title="Arraste para a barra de favoritos">✈ Radar: capturar</a> <span class="muted small">(no celular: copie o código abaixo e crie um favorito com ele)</span></li>
+          <li>Abra a busca <strong>em pontos</strong> no site da LATAM, Smiles ou Azul (use os atalhos da tabela abaixo) e clique no botão.</li>
+          <li>Faça (ou refaça) a busca. O botão lê os resgates que o próprio site recebeu e mostra <strong>Enviar ao Radar</strong>.</li>
+        </ol>
+        <p class="muted small">Não é robô: só lê o que o site já mostrou para você, no seu navegador. Nada de login, senha ou cookies sai da página do programa.</p>
+        <details><summary class="small">Código do favorito (para copiar)</summary><textarea id="bookmarklet-code" class="code" rows="3" readonly></textarea></details>
+      </div>
+      <div id="award-programs" class="award-programs mt"></div>
+      <div class="card mt">
+        <div class="row-between"><h2>Disponibilidade em cache</h2>
+          <div class="award-pick"><select id="aw-route"></select></div>
+        </div>
+        <div id="aw-table"></div>
+      </div>
+    </section>
+
+    <!-- MONITOR -->
+    <section id="tab-monitor" class="tab-panel" hidden>
+      <div class="panel-head">
+        <div>
+          <h1>Monitor</h1>
+          <p class="muted" id="monitor-desc"></p>
+        </div>
+        <button id="run-now-2" class="btn">Varrer agora</button>
+      </div>
+      <div class="monitor-grid">
+        <div class="card">
+          <h2>Destinos vigiados</h2>
+          <form id="watch-form" class="watch-form">
+            <input id="w-dest" list="dest-list" placeholder="Destino (ex.: Lisboa)" required>
+            <select id="w-dir"><option value="out">Ida</option><option value="back">Volta</option></select>
+            <select id="w-cabin"></select>
+            <input id="w-max" type="number" min="0" step="50" placeholder="Teto R$ (opcional)">
+            <button class="btn primary">Vigiar</button>
+          </form>
+          <table class="table" id="watch-table"><thead><tr><th>Destino</th><th>Sentido</th><th>Cabine</th><th>Teto</th><th>Ativo</th><th></th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="card">
+          <div class="row-between"><h2>Histórico de alertas</h2><button id="mark-read" class="btn ghost small">Marcar como lidos</button></div>
+          <div id="alerts-list" class="feed-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AJUSTES -->
+    <section id="tab-settings" class="tab-panel" hidden>
+      <h1>Ajustes</h1>
+      <div class="card" id="gh-card">
+        <h2>Conexão com o GitHub</h2>
+        <p class="muted small">Sem token, a página só mostra os dados. Com um token, você vigia destinos, faz buscas na hora, aciona o robô e salva resgates. O token fica <strong>só neste navegador</strong> e só é enviado para api.github.com.</p>
+        <form id="gh-form" class="kv">
+          <label>Dono do repositório<input id="gh-owner" autocomplete="off" placeholder="seu-usuario"></label>
+          <label>Repositório<input id="gh-repo" autocomplete="off" placeholder="radar-cabo-frio"></label>
+          <label class="wide">Token (fine-grained, só este repositório: Contents e Actions = leitura e escrita)<input id="gh-token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+          <div class="wide row-gap"><button class="btn primary">Salvar e testar</button><button type="button" id="gh-forget" class="btn ghost small">Esquecer token</button><span id="gh-status" class="small"></span></div>
+        </form>
+      </div>
+      <form id="settings-form" class="settings-grid mt">
+        <div class="card">
+          <h2>Pontos e milhas</h2>
+          <p class="muted small">O <strong>valor do milheiro</strong> é quanto vale (ou quanto você paga por) 1.000 pontos de cada programa. Ele decide, trecho a trecho, se compensa pagar em pontos ou em dinheiro, e converte preços em pontos.</p>
+          <div id="milheiro-fields" class="kv"></div>
+          <div class="field"><label for="s-pref">Programa principal (para mostrar a equivalência em pontos)</label><select id="s-pref"></select></div>
+        </div>
+        <div class="card">
+          <h2>Oportunidades</h2>
+          <div class="field"><label for="s-alert">Alertar quando estiver pelo menos <strong id="s-alert-v"></strong> abaixo da referência</label><input id="s-alert" type="range" min="5" max="50" step="1"></div>
+          <h2 class="mt">Autoconexão em São Paulo</h2>
+          <p class="muted small">Com bilhetes separados você retira a bagagem e faz novo check-in. Só entram combinações que respeitam estes tempos (mais o deslocamento entre aeroportos: GRU↔CGH 1h30, GRU↔VCP 1h50, CGH↔VCP 2h).</p>
+          <div class="kv">
+            <label>Desembarque + bagagem (min)<input id="s-deplane" type="number" min="0"></label>
+            <label>Antecedência voo nacional (min)<input id="s-dom" type="number" min="0"></label>
+            <label>Antecedência voo internacional (min)<input id="s-intl" type="number" min="0"></label>
+            <label>Conexão máxima (horas)<input id="s-maxlay" type="number" min="1" max="48"></label>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Robô e notificações</h2>
+          <div id="provider-info" class="small"></div>
+        </div>
+        <div class="settings-actions"><button class="btn primary">Salvar ajustes</button><span id="settings-saved" class="muted small"></span></div>
+      </form>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

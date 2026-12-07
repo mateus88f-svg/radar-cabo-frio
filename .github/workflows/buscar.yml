@@ -1,0 +1,43 @@
+name: buscar
+
+# Busca sob demanda, disparada pela aba "Buscar voos" da página.
+run-name: buscar ${{ inputs.dest }} ${{ inputs.date }} (${{ inputs.id }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: 'id da busca', required: true }
+      dest: { description: 'destino (IATA)', required: true }
+      date: { description: 'data AAAA-MM-DD', required: true }
+      flex: { description: 'dias de flexibilidade', default: '0' }
+      dir: { description: 'out (ida) ou back (volta)', default: 'out' }
+      cabin: { description: 'cabine', default: 'economy' }
+      hubs: { description: 'aeroportos de SP', default: 'GRU,CGH,VCP' }
+      mix: { description: 'misturar companhias (1/0)', default: '1' }
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          BUSCA_ID: ${{ inputs.id }}
+          BUSCA_DEST: ${{ inputs.dest }}
+          BUSCA_DATE: ${{ inputs.date }}
+          BUSCA_FLEX: ${{ inputs.flex }}
+          BUSCA_DIR: ${{ inputs.dir }}
+          BUSCA_CABIN: ${{ inputs.cabin }}
+          BUSCA_HUBS: ${{ inputs.hubs }}
+          BUSCA_MIX: ${{ inputs.mix }}
+        run: node robo/buscar.mjs
+      - name: Gravar resultado
+        run: bash robo/commit.sh "busca ${{ inputs.dest }} ${{ inputs.date }}"
