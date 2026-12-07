@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796611633415,
+ "generatedAt": 1796612110444,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -866,11 +866,11 @@
   }
  ],
  "monitor": {
-  "at": 1796611557128,
-  "ms": 76282,
-  "scanned": 12,
+  "at": 1796612107694,
+  "ms": 1,
+  "scanned": 0,
   "reason": "manual",
-  "error": null,
+  "error": "Cota de hoje do monitor já usada (6 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 12
@@ -878,11 +878,14 @@
  "usage": {
   "day": "2026-12-06",
   "calls": 85,
-  "max": 300
+  "max": 300,
+  "month": 85,
+  "monthMax": 240,
+  "monitorToday": 6
  },
  "sourceErrors": [],
  "notifications": {
-  "telegram": false,
+  "telegram": true,
   "webhook": false,
   "errors": []
  },
