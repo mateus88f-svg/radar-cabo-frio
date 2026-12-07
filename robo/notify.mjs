@@ -1,4 +1,5 @@
 // Alertas no Telegram e em um webhook qualquer (Zapier, Make, n8n…).
+import { createHash } from 'node:crypto';
 const brl = (n) => `R$ ${Math.round(n).toLocaleString('pt-BR')}`;
 const env = (k) => process.env[k]?.trim() || '';
 
@@ -17,11 +18,14 @@ export function alertText(a, { demo = false, siteUrl = '' } = {}) {
 }
 
 // Na primeira vez que o Telegram é configurado (ou o chat muda), manda uma mensagem de boas-vindas
-// para confirmar que o bot e o chat estão certos. Guarda o chat em state.telegramHello.
+// para confirmar que o bot e o chat estão certos. Guarda só uma impressão (hash) do chat em
+// state.telegramHello, porque data/estado.json é público.
 export async function telegramHello(state, { siteUrl = '' } = {}) {
   const tg = env('TELEGRAM_BOT_TOKEN');
   const chat = env('TELEGRAM_CHAT_ID');
-  if (!tg || !chat || state.telegramHello === chat) return null;
+  if (!tg || !chat) return null;
+  const mark = createHash('sha256').update(`radar-cfb|${chat}`).digest('hex').slice(0, 16);
+  if (state.telegramHello === mark || state.telegramHello === chat) { state.telegramHello = mark; return null; }
   const text = ['✅ <b>Radar Cabo Frio conectado</b>', 'A partir de agora os alertas de preço chegam aqui.', siteUrl && `<a href="${siteUrl}">Abrir o Radar</a>`].filter(Boolean).join('\n');
   try {
     const r = await fetch(`https://api.telegram.org/bot${tg}/sendMessage`, {
@@ -29,7 +33,7 @@ export async function telegramHello(state, { siteUrl = '' } = {}) {
       body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true }), signal: AbortSignal.timeout(15000),
     });
     if (!r.ok) return `Telegram ${r.status}: ${(await r.json().catch(() => ({}))).description || 'falhou'}`;
-    state.telegramHello = chat;
+    state.telegramHello = mark;
     return null;
   } catch (e) { return `Telegram: ${e.message}`; }
 }
