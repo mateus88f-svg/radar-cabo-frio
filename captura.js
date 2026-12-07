@@ -16,6 +16,7 @@ var localTime = function (v) {
   var s = String(v).replace(' ', 'T');
   var m = s.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/);
   if (m) return m[1] + 'T' + m[2] + ':' + m[3];
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s + 'T00:00'; // só a data (ex.: departureDate=2027-02-12)
   m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})\s*(\d{2}):(\d{2})/); // 11/02/2027 19:40
   return m ? m[3] + '-' + m[2] + '-' + m[1] + 'T' + m[4] + ':' + m[5] : null;
 };
@@ -87,7 +88,9 @@ function parseLatam(json, url) {
   return out;
 }
 
-// Smiles: emissão de passagem. Resposta: requestedFlightSegmentList[].flightList[] com legList e fareList (miles).
+// Smiles: emissão de passagem (api-air-flightsearch…/v1/airlines/search, formato conferido em dez/2026).
+// requestedFlightSegmentList[].flightList[] {cabin:'ECONOMIC', stops, departure{date,airport{code}}, legList[], fareList[]};
+// fareList[].type: SMILES (só milhas, preço normal) | SMILES_CLUB | SMILES_MONEY | SMILES_MONEY_CLUB | MONEY; taxa em g3.costTax.
 function parseSmiles(json, url) {
   var out = [];
   var segsList = json && json.requestedFlightSegmentList;
@@ -98,7 +101,8 @@ function parseSmiles(json, url) {
     (seg.flightList || []).forEach(function (f) {
       var legs = f.legList || [];
       var flights = legs.map(function (l) { return flightCode(l.marketingAirline && l.marketingAirline.code || l.operationAirline && l.operationAirline.code, l.flightNumber); }).filter(Boolean);
-      var carriers = legs.map(function (l) { return (l.marketingAirline && l.marketingAirline.code || '').toUpperCase(); }).filter(function (c, i, a) { return c && a.indexOf(c) === i; });
+      // companhia que opera cada trecho (o número do voo é o da que vende)
+      var carriers = legs.map(function (l) { var a = l.operationAirline || l.marketingAirline || {}; return String(a.code || '').toUpperCase(); }).filter(function (c, i, a) { return c && a.indexOf(c) === i; });
       // Só o preço todo em milhas; "Smiles e dinheiro" (SMILES_MONEY) e o preço de clube ficam de fora
       var fares = (f.fareList || []).filter(function (x) { return /^SMILES$/i.test(x.type) && num(x.miles); });
       if (!fares.length) fares = (f.fareList || []).filter(function (x) { return !/MONEY|CLUB/i.test(x.type || '') && num(x.miles); });

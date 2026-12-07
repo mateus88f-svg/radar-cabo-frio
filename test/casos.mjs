@@ -173,6 +173,24 @@ export const casos = [
     eq(c.trips, [{ cabin: 'Y', flights: ['AD4232', 'AD2988'], carriers: ['AD'], departAt: '2026-12-31T05:00', arriveAt: '2026-12-31T12:30', stops: 1, points: 128700, taxes: 75.65, seats: 12 }]);
     eq(parseAzul({ data: json }).length, 1, 'aceita também {data:{trips}}');
   }],
+  ['leitor Smiles: formato real da busca (preço só em milhas, sem clube nem dinheiro)', async () => {
+    const { parseSmiles } = await leitores();
+    const ap = (code) => ({ code, name: code });
+    const g3 = { code: 'G3', name: 'GOL (G3)' };
+    const fare = (type, miles, money) => ({ baseMiles: 211000, g3: { costTax: '99.34', productClass: 'LI' }, money, miles, type });
+    const json = { requestedFlightSegmentList: [{ type: 'SEGMENT_1', flightList: [{
+      cabin: 'ECONOMIC', stops: 1, airline: g3,
+      departure: { date: '2027-02-12T05:05:00', airport: ap('GRU') }, arrival: { date: '2027-02-12T21:45:00', airport: ap('LIS') },
+      legList: [
+        { flightNumber: '1562', marketingAirline: g3, operationAirline: g3, departure: { date: '2027-02-12T05:05:00', airport: ap('GRU') }, arrival: { date: '2027-02-12T06:10:00', airport: ap('GIG') } },
+        { flightNumber: '7020', marketingAirline: g3, operationAirline: g3, departure: { date: '2027-02-12T09:05:00', airport: ap('GIG') }, arrival: { date: '2027-02-12T21:45:00', airport: ap('LIS') } },
+      ],
+      fareList: [fare('SMILES', 211000, 0), fare('SMILES_CLUB', 200500, 0), fare('SMILES_MONEY_CLUB', 134340, 1238), fare('MONEY', 0, 2821.51)],
+    }] }] };
+    const [c] = parseSmiles(json, 'https://api-air-flightsearch-blue.smiles.com.br/v1/airlines/search?cabin=ALL&originAirportCode=GRU&destinationAirportCode=LIS&departureDate=2027-02-12');
+    eq([c.origin, c.destination, c.date], ['GRU', 'LIS', '2027-02-12']);
+    eq(c.trips, [{ cabin: 'Y', flights: ['G31562', 'G37020'], carriers: ['G3'], departAt: '2027-02-12T05:05', arriveAt: '2027-02-12T21:45', stops: 1, points: 211000, taxes: 99.34, seats: null }]);
+  }],
 ];
 
 // Os leitores do favorito (captura.js) rodam no site da companhia; aqui carregamos o mesmo arquivo em modo de teste.
