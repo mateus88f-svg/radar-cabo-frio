@@ -1,16 +1,16 @@
 {
- "generatedAt": 1796736783455,
+ "generatedAt": 1796757409463,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
   {
-   "id": "apzihl",
+   "id": "1c6epxb",
    "type": "direct",
-   "travelDate": "2026-12-11",
+   "travelDate": "2026-12-13",
    "cash": 389,
    "effective": 389,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-11T21:00",
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-13T21:00",
    "durationMin": 80,
    "carriers": [
     "LA"
@@ -24,8 +24,8 @@
     {
      "origin": "CFB",
      "destination": "GRU",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-11T21:00",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-13T21:00",
      "carriers": [
       "LA"
      ],
@@ -46,142 +46,18 @@
     "taxes": 0
    },
    "deal": {
-    "pct": 0.249,
+    "pct": 0.236,
     "level": "otima",
     "label": "Ótimo preço",
-    "reference": 518,
-    "savings": 129,
+    "reference": 509,
+    "savings": 120,
     "recordLow": false
    },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
    "route": "CFB-GRU",
-   "observedAt": 1796613117604,
+   "observedAt": 1796715378675,
    "dest": "GRU",
    "city": "São Paulo",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "1albfs5",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 1447,
-   "effective": 1447,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T09:10",
-   "durationMin": 810,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "BPS",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T09:10",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1447,
-     "flights": [
-      "LA 4615",
-      "LA 3240"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 51700
-   },
-   "payment": {
-    "cashPart": 1447,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.232,
-    "level": "otima",
-    "label": "Ótimo preço",
-    "reference": 1885,
-    "savings": 438,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDQlBTQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-BPS",
-   "observedAt": 1796613153265,
-   "dest": "BPS",
-   "city": "Porto Seguro",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "1emhdu6",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 2008,
-   "effective": 2008,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T02:55",
-   "durationMin": 435,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": false,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "NAT",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T02:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2008,
-     "flights": [
-      "LA 4615",
-      "LA 3444"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 71700
-   },
-   "payment": {
-    "cashPart": 2008,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.083,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2189,
-    "savings": 181,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDTkFUQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-NAT",
-   "observedAt": 1796613139721,
-   "dest": "NAT",
-   "city": "Natal",
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
@@ -246,14 +122,14 @@
    "direction": "back"
   },
   {
-   "id": "yog44",
+   "id": "1hqe1nq",
    "type": "protected",
-   "travelDate": "2026-12-11",
+   "travelDate": "2026-12-13",
    "cash": 1815,
    "effective": 1815,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T01:10",
-   "durationMin": 330,
+   "departAt": "2026-12-13T19:40",
+   "arriveAt": "2026-12-14T01:35",
+   "durationMin": 355,
    "carriers": [
     "LA"
    ],
@@ -268,8 +144,8 @@
     {
      "origin": "CFB",
      "destination": "SSA",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T01:10",
+     "departAt": "2026-12-13T19:40",
+     "arriveAt": "2026-12-14T01:35",
      "carriers": [
       "LA"
      ],
@@ -291,290 +167,26 @@
     "taxes": 0
    },
    "deal": {
-    "pct": -0.041,
+    "pct": -0.047,
     "level": "normal",
     "label": "Preço normal",
-    "reference": 1744,
-    "savings": -71,
+    "reference": 1733,
+    "savings": -82,
     "recordLow": false
    },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDQ0ZCcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
    "route": "CFB-SSA",
-   "observedAt": 1796613121959,
+   "observedAt": 1796715385292,
    "dest": "SSA",
    "city": "Salvador",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "1ccf1m",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 2588,
-   "effective": 2588,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T17:35",
-   "durationMin": 1315,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "MCZ",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T17:35",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2588,
-     "flights": [
-      "LA 4615",
-      "LA 3448"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 92400
-   },
-   "payment": {
-    "cashPart": 2588,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.041,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2485,
-    "savings": -103,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-MCZ",
-   "observedAt": 1796613147287,
-   "dest": "MCZ",
-   "city": "Maceió",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "173hqci",
-   "type": "self",
-   "travelDate": "2026-12-11",
-   "cash": 2185,
-   "effective": 2185,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-13T16:10",
-   "durationMin": 2670,
-   "carriers": [
-    "LA",
-    "G3"
-   ],
-   "carrierNames": [
-    "LATAM",
-    "GOL"
-   ],
-   "mixed": true,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": false,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "GRU",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-11T21:00",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 389,
-     "flights": [
-      "LA 4615"
-     ]
-    },
-    {
-     "origin": "GRU",
-     "destination": "REC",
-     "departAt": "2026-12-12T20:55",
-     "arriveAt": "2026-12-13T16:10",
-     "carriers": [
-      "G3"
-     ],
-     "cash": 1796,
-     "flights": [
-      "G3 1380",
-      "G3 1886",
-      "G3 1922"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 78000
-   },
-   "payment": {
-    "cashPart": 2185,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.072,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2039,
-    "savings": -146,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDR1JVcgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-REC",
-   "observedAt": 1796613128477,
-   "dest": "REC",
-   "city": "Recife",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "188ths5",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 2739,
-   "effective": 2739,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T02:45",
-   "durationMin": 425,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": false,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "FOR",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T02:45",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2739,
-     "flights": [
-      "LA 4615",
-      "LA 3324"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 97800
-   },
-   "payment": {
-    "cashPart": 2739,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.238,
-    "level": "cara",
-    "label": "Acima do normal",
-    "reference": 2212,
-    "savings": -527,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-FOR",
-   "observedAt": 1796613130353,
-   "dest": "FOR",
-   "city": "Fortaleza",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "1t95kw7",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 1673,
-   "effective": 1673,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T07:55",
-   "durationMin": 735,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "FLN",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T07:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1673,
-     "flights": [
-      "LA 4615",
-      "LA 3300"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 59800
-   },
-   "payment": {
-    "cashPart": 1673,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.269,
-    "level": "cara",
-    "label": "Acima do normal",
-    "reference": 1318,
-    "savings": -355,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDRkxOQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-FLN",
-   "observedAt": 1796613160149,
-   "dest": "FLN",
-   "city": "Florianópolis",
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
   }
  ],
  "monitor": {
-  "at": 1796736783454,
-  "ms": 0,
+  "at": 1796757409461,
+  "ms": 1,
   "scanned": 0,
   "reason": "agendado",
   "error": "Cota de hoje do monitor já usada (4 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
