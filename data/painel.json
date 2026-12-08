@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796693515483,
+ "generatedAt": 1796715385799,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -187,13 +187,13 @@
    "direction": "out"
   },
   {
-   "id": "a5m5tj",
+   "id": "dko3j1",
    "type": "direct",
-   "travelDate": "2026-12-11",
+   "travelDate": "2026-12-13",
    "cash": 1364,
    "effective": 1364,
-   "departAt": "2026-12-11T17:50",
-   "arriveAt": "2026-12-11T19:00",
+   "departAt": "2026-12-13T17:50",
+   "arriveAt": "2026-12-13T19:00",
    "durationMin": 70,
    "carriers": [
     "LA"
@@ -207,8 +207,8 @@
     {
      "origin": "GRU",
      "destination": "CFB",
-     "departAt": "2026-12-11T17:50",
-     "arriveAt": "2026-12-11T19:00",
+     "departAt": "2026-12-13T17:50",
+     "arriveAt": "2026-12-13T19:00",
      "carriers": [
       "LA"
      ],
@@ -236,76 +236,14 @@
     "savings": -4,
     "recordLow": false
    },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDR1JVcgcIARIDQ0ZCQAFIAXABmAEC&tfu=EgIIAQ",
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDR1JVcgcIARIDQ0ZCQAFIAXABmAEC&tfu=EgIIAQ",
    "route": "GRU-CFB",
-   "observedAt": 1796613119379,
+   "observedAt": 1796715381815,
    "dest": "GRU",
    "city": "São Paulo",
    "country": "Brasil",
    "region": "nacional",
    "direction": "back"
-  },
-  {
-   "id": "1ccf1m",
-   "type": "protected",
-   "travelDate": "2026-12-11",
-   "cash": 2588,
-   "effective": 2588,
-   "departAt": "2026-12-11T19:40",
-   "arriveAt": "2026-12-12T17:35",
-   "durationMin": 1315,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "MCZ",
-     "departAt": "2026-12-11T19:40",
-     "arriveAt": "2026-12-12T17:35",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2588,
-     "flights": [
-      "LA 4615",
-      "LA 3448"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 92400
-   },
-   "payment": {
-    "cashPart": 2588,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.041,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2485,
-    "savings": -103,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-MCZ",
-   "observedAt": 1796613147287,
-   "dest": "MCZ",
-   "city": "Maceió",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
   },
   {
    "id": "yog44",
@@ -365,6 +303,68 @@
    "observedAt": 1796613121959,
    "dest": "SSA",
    "city": "Salvador",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
+  },
+  {
+   "id": "1ccf1m",
+   "type": "protected",
+   "travelDate": "2026-12-11",
+   "cash": 2588,
+   "effective": 2588,
+   "departAt": "2026-12-11T19:40",
+   "arriveAt": "2026-12-12T17:35",
+   "durationMin": 1315,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MCZ",
+     "departAt": "2026-12-11T19:40",
+     "arriveAt": "2026-12-12T17:35",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2588,
+     "flights": [
+      "LA 4615",
+      "LA 3448"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 92400
+   },
+   "payment": {
+    "cashPart": 2588,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.041,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 2485,
+    "savings": -103,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTExagcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-MCZ",
+   "observedAt": 1796613147287,
+   "dest": "MCZ",
+   "city": "Maceió",
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
@@ -573,20 +573,20 @@
   }
  ],
  "monitor": {
-  "at": 1796693515481,
-  "ms": 0,
-  "scanned": 0,
+  "at": 1796715374597,
+  "ms": 10695,
+  "scanned": 3,
   "reason": "agendado",
-  "error": "Cota de hoje do monitor já usada (4 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
+  "error": null,
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
  },
  "usage": {
-  "day": "2026-12-07",
-  "calls": 20,
+  "day": "2026-12-08",
+  "calls": 5,
   "max": 300,
-  "month": 105,
+  "month": 110,
   "monthMax": 240,
   "monitorToday": 4
  },
