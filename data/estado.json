@@ -39,64 +39,6 @@
  "mode": "serpapi",
  "recent": [
   {
-   "id": "1gpsjon",
-   "type": "protected",
-   "travelDate": "2026-12-14",
-   "cash": 1879,
-   "effective": 1879,
-   "departAt": "2026-12-14T19:40",
-   "arriveAt": "2026-12-15T15:45",
-   "durationMin": 1205,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "REC",
-     "departAt": "2026-12-14T19:40",
-     "arriveAt": "2026-12-15T15:45",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1879,
-     "flights": [
-      "LA 4615",
-      "LA 3682",
-      "LA 4779"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 67100
-   },
-   "payment": {
-    "cashPart": 1879,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.065,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2010,
-    "savings": 131,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTE0agcIARIDQ0ZCcgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-REC",
-   "observedAt": 1796803469873
-  },
-  {
    "id": "1evq04q",
    "type": "protected",
    "travelDate": "2026-12-17",
