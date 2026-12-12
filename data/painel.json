@@ -1,8 +1,71 @@
 {
- "generatedAt": 1797040452126,
+ "generatedAt": 1797061934475,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
+  {
+   "id": "1ryqprc",
+   "type": "protected",
+   "travelDate": "2026-12-18",
+   "cash": 2303,
+   "effective": 2303,
+   "departAt": "2026-12-18T19:40",
+   "arriveAt": "2026-12-20T10:25",
+   "durationMin": 2325,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MCZ",
+     "departAt": "2026-12-18T19:40",
+     "arriveAt": "2026-12-20T10:25",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2303,
+     "flights": [
+      "LA 4615",
+      "LA 4676",
+      "LA 3362"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 82300
+   },
+   "payment": {
+    "cashPart": 2303,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.042,
+    "level": "normal",
+    "label": "Preço normal",
+    "reference": 2403,
+    "savings": 100,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-MCZ",
+   "observedAt": 1797061934473,
+   "dest": "MCZ",
+   "city": "Maceió",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
+  },
   {
    "id": "12wyixm",
    "type": "protected",
@@ -67,20 +130,20 @@
   }
  ],
  "monitor": {
-  "at": 1797040452124,
-  "ms": 1,
-  "scanned": 0,
+  "at": 1797061922136,
+  "ms": 12338,
+  "scanned": 1,
   "reason": "agendado",
-  "error": "Cota de hoje do monitor já usada (4 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
+  "error": null,
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
  },
  "usage": {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "calls": 4,
   "max": 300,
-  "month": 122,
+  "month": 126,
   "monthMax": 240,
   "monitorToday": 4
  },
