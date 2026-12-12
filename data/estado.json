@@ -39,64 +39,6 @@
  "mode": "serpapi",
  "recent": [
   {
-   "id": "1evq04q",
-   "type": "protected",
-   "travelDate": "2026-12-17",
-   "cash": 2154,
-   "effective": 2154,
-   "departAt": "2026-12-17T19:40",
-   "arriveAt": "2026-12-18T09:35",
-   "durationMin": 835,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": false,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "FOR",
-     "departAt": "2026-12-17T19:40",
-     "arriveAt": "2026-12-18T09:35",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2154,
-     "flights": [
-      "LA 4615",
-      "LA 4535",
-      "LA 3024"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 76900
-   },
-   "payment": {
-    "cashPart": 2154,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.044,
-    "level": "normal",
-    "label": "Preço normal",
-    "reference": 2252,
-    "savings": 98,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDQ0ZCcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-FOR",
-   "observedAt": 1796890431288
-  },
-  {
    "id": "12wyixm",
    "type": "protected",
    "travelDate": "2026-12-17",
