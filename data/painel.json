@@ -1,70 +1,8 @@
 {
- "generatedAt": 1797277137479,
+ "generatedAt": 1797299711891,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
-  {
-   "id": "1h0slul",
-   "type": "protected",
-   "travelDate": "2026-12-21",
-   "cash": 1341,
-   "effective": 1341,
-   "departAt": "2026-12-21T19:40",
-   "arriveAt": "2026-12-22T18:40",
-   "durationMin": 1380,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "BPS",
-     "departAt": "2026-12-21T19:40",
-     "arriveAt": "2026-12-22T18:40",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1341,
-     "flights": [
-      "LA 4615",
-      "LA 3490"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 47900
-   },
-   "payment": {
-    "cashPart": 1341,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.367,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 2119,
-    "savings": 778,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDQ0ZCcgcIARIDQlBTQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-BPS",
-   "observedAt": 1797169192574,
-   "dest": "BPS",
-   "city": "Porto Seguro",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
   {
    "id": "1gjiam3",
    "type": "protected",
@@ -129,7 +67,7 @@
   }
  ],
  "monitor": {
-  "at": 1797277137478,
+  "at": 1797299711890,
   "ms": 0,
   "scanned": 0,
   "reason": "agendado",
