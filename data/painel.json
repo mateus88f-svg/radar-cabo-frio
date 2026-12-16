@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797384346194,
+ "generatedAt": 1797405137799,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -197,23 +197,99 @@
    "country": "Brasil",
    "region": "nacional",
    "direction": "back"
+  },
+  {
+   "id": "nkbtar",
+   "type": "self",
+   "travelDate": "2026-12-25",
+   "cash": 2950,
+   "effective": 2950,
+   "departAt": "2026-12-25T19:40",
+   "arriveAt": "2026-12-27T02:00",
+   "durationMin": 1820,
+   "carriers": [
+    "LA",
+    "AD"
+   ],
+   "carrierNames": [
+    "LATAM",
+    "Azul"
+   ],
+   "mixed": true,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-25T19:40",
+     "arriveAt": "2026-12-25T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 226,
+     "flights": [
+      "LA 4615"
+     ]
+    },
+    {
+     "origin": "GRU",
+     "destination": "REC",
+     "departAt": "2026-12-26T23:00",
+     "arriveAt": "2026-12-27T02:00",
+     "carriers": [
+      "AD"
+     ],
+     "cash": 2724,
+     "flights": [
+      "AD 4152"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 105400
+   },
+   "payment": {
+    "cashPart": 2950,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": -0.645,
+    "level": "cara",
+    "label": "Acima do normal",
+    "reference": 1793,
+    "savings": -1157,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI2agcIARIDR1JVcgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-REC",
+   "observedAt": 1797405137797,
+   "dest": "REC",
+   "city": "Recife",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
   }
  ],
  "monitor": {
-  "at": 1797384346192,
-  "ms": 1,
-  "scanned": 0,
+  "at": 1797405128747,
+  "ms": 9051,
+  "scanned": 1,
   "reason": "agendado",
-  "error": "Cota de hoje do monitor já usada (4 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
+  "error": null,
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
  },
  "usage": {
-  "day": "2026-12-15",
-  "calls": 5,
+  "day": "2026-12-16",
+  "calls": 4,
   "max": 300,
-  "month": 142,
+  "month": 146,
   "monthMax": 240,
   "monitorToday": 4
  },
