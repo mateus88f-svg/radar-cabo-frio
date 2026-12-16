@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797363617032,
+ "generatedAt": 1797384346194,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -140,68 +140,6 @@
    "direction": "out"
   },
   {
-   "id": "1gjiam3",
-   "type": "protected",
-   "travelDate": "2026-12-21",
-   "cash": 1754,
-   "effective": 1754,
-   "departAt": "2026-12-21T19:40",
-   "arriveAt": "2026-12-22T07:55",
-   "durationMin": 735,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "FLN",
-     "departAt": "2026-12-21T19:40",
-     "arriveAt": "2026-12-22T07:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1754,
-     "flights": [
-      "LA 4615",
-      "LA 3300"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 62600
-   },
-   "payment": {
-    "cashPart": 1754,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": -0.307,
-    "level": "cara",
-    "label": "Acima do normal",
-    "reference": 1342,
-    "savings": -412,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDQ0ZCcgcIARIDRkxOQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-FLN",
-   "observedAt": 1797237625360,
-   "dest": "FLN",
-   "city": "Florianópolis",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
    "id": "kv2u5n",
    "type": "direct",
    "travelDate": "2026-12-24",
@@ -262,7 +200,7 @@
   }
  ],
  "monitor": {
-  "at": 1797363617030,
+  "at": 1797384346192,
   "ms": 1,
   "scanned": 0,
   "reason": "agendado",
