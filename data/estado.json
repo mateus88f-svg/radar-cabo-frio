@@ -1,17 +1,284 @@
 {
- "cache": {},
+ "cache": {
+  "serpapi|CFB|GRU|2026-12-27|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-27T19:40",
+     "arriveAt": "2026-12-27T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2026-12-27T19:40",
+       "arriveAt": "2026-12-27T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 984,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2026-12-27T19:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-27T13:40",
+     "arriveAt": "2026-12-29T16:30",
+     "durationMin": 3050,
+     "segments": [
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1349",
+       "origin": "CFB",
+       "destination": "EZE",
+       "departAt": "2026-12-27T13:40",
+       "arriveAt": "2026-12-27T17:00",
+       "durationMin": 200
+      },
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1410",
+       "origin": "AEP",
+       "destination": "MDZ",
+       "departAt": "2026-12-28T09:05",
+       "arriveAt": "2026-12-28T11:05",
+       "durationMin": 120
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "8020",
+       "origin": "MDZ",
+       "destination": "GRU",
+       "departAt": "2026-12-29T13:00",
+       "arriveAt": "2026-12-29T16:30",
+       "durationMin": 210
+      }
+     ],
+     "cash": 5049,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AR",
+      "LA"
+     ],
+     "stops": 2,
+     "key": "serpapi:AR1349@2026-12-27T13:40+AR1410@2026-12-28T09:05+LA8020@2026-12-29T13:00"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-27T13:40",
+     "arriveAt": "2026-12-28T08:05",
+     "durationMin": 1105,
+     "segments": [
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1349",
+       "origin": "CFB",
+       "destination": "EZE",
+       "departAt": "2026-12-27T13:40",
+       "arriveAt": "2026-12-27T17:00",
+       "durationMin": 200
+      },
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1270",
+       "origin": "AEP",
+       "destination": "GIG",
+       "departAt": "2026-12-27T21:00",
+       "arriveAt": "2026-12-27T23:55",
+       "durationMin": 175
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1381",
+       "origin": "GIG",
+       "destination": "GRU",
+       "departAt": "2026-12-28T06:50",
+       "arriveAt": "2026-12-28T08:05",
+       "durationMin": 75
+      }
+     ],
+     "cash": 6204,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AR",
+      "G3"
+     ],
+     "stops": 2,
+     "key": "serpapi:AR1349@2026-12-27T13:40+AR1270@2026-12-27T21:00+G31381@2026-12-28T06:50"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-27T13:40",
+     "arriveAt": "2026-12-28T16:40",
+     "durationMin": 1620,
+     "segments": [
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1349",
+       "origin": "CFB",
+       "destination": "EZE",
+       "departAt": "2026-12-27T13:40",
+       "arriveAt": "2026-12-27T17:00",
+       "durationMin": 200
+      },
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1900",
+       "origin": "AEP",
+       "destination": "GIG",
+       "departAt": "2026-12-28T08:20",
+       "arriveAt": "2026-12-28T11:15",
+       "durationMin": 175
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1377",
+       "origin": "GIG",
+       "destination": "GRU",
+       "departAt": "2026-12-28T15:25",
+       "arriveAt": "2026-12-28T16:40",
+       "durationMin": 75
+      }
+     ],
+     "cash": 7006,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AR",
+      "G3"
+     ],
+     "stops": 2,
+     "key": "serpapi:AR1349@2026-12-27T13:40+AR1900@2026-12-28T08:20+G31377@2026-12-28T15:25"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2026-12-27T13:40",
+     "arriveAt": "2026-12-28T16:40",
+     "durationMin": 1620,
+     "segments": [
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1349",
+       "origin": "CFB",
+       "destination": "EZE",
+       "departAt": "2026-12-27T13:40",
+       "arriveAt": "2026-12-27T17:00",
+       "durationMin": 200
+      },
+      {
+       "carrier": "AR",
+       "carrierName": "Aerolineas Argentinas",
+       "flightNo": "1260",
+       "origin": "AEP",
+       "destination": "GIG",
+       "departAt": "2026-12-28T06:00",
+       "arriveAt": "2026-12-28T08:55",
+       "durationMin": 175
+      },
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1377",
+       "origin": "GIG",
+       "destination": "GRU",
+       "departAt": "2026-12-28T15:25",
+       "arriveAt": "2026-12-28T16:40",
+       "durationMin": 75
+      }
+     ],
+     "cash": 7006,
+     "awards": [],
+     "typical": [
+      205,
+      830
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AR",
+      "G3"
+     ],
+     "stops": 2,
+     "key": "serpapi:AR1349@2026-12-27T13:40+AR1260@2026-12-28T06:00+G31377@2026-12-28T15:25"
+    }
+   ],
+   "exp": 1797502415939
+  },
+  "serpapi|CFB|FOR|2026-12-27|economy": {
+   "v": [],
+   "exp": 1797502427718
+  },
+  "serpapi|GRU|FOR|2026-12-27|economy": {
+   "v": [],
+   "exp": 1797502429937
+  },
+  "serpapi|GRU|FOR|2026-12-28|economy": {
+   "v": [],
+   "exp": 1797502435213
+  }
+ },
  "usage": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "calls": 4,
   "month": "2026-12",
-  "monthCalls": 146
+  "monthCalls": 150
  },
  "cursors": {
   "1": 5,
   "2": 5,
   "3": 5,
   "4": 5,
-  "5": 4,
+  "5": 5,
   "6": 4,
   "7": 4,
   "8": 4,
@@ -25,7 +292,7 @@
   "2": 1797322286266,
   "3": 1797322288547,
   "4": 1797405128748,
-  "5": 1797149660465,
+  "5": 1797491608091,
   "6": 1797149660465,
   "7": 1797149660465,
   "8": 1797169186387,
@@ -34,7 +301,7 @@
   "11": 1796611626294,
   "12": 1796611629313
  },
- "watchCursor": 4,
+ "watchCursor": 5,
  "telegramHello": "69c9e3cf135b907b",
  "mode": "serpapi",
  "recent": [
