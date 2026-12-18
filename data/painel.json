@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797599154769,
+ "generatedAt": 1797620312777,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -68,7 +68,7 @@
   }
  ],
  "monitor": {
-  "at": 1797599154759,
+  "at": 1797620312776,
   "ms": 0,
   "scanned": 0,
   "reason": "agendado",
