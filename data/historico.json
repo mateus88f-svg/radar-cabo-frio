@@ -32,5 +32,6 @@
 {"route":"CFB-GRU","travelDate":"2026-12-24","observedAt":1797322286006,"cash":226,"effective":226,"points":null,"program":null},
 {"route":"GRU-CFB","travelDate":"2026-12-24","observedAt":1797322288546,"cash":1863,"effective":1863,"points":null,"program":null},
 {"route":"CFB-SSA","travelDate":"2026-12-24","observedAt":1797322291393,"cash":1808,"effective":1808,"points":null,"program":null},
-{"route":"CFB-REC","travelDate":"2026-12-25","observedAt":1797405137797,"cash":2950,"effective":2950,"points":null,"program":null}
+{"route":"CFB-REC","travelDate":"2026-12-25","observedAt":1797405137797,"cash":2950,"effective":2950,"points":null,"program":null},
+{"route":"CFB-NAT","travelDate":"2026-12-27","observedAt":1797578230772,"cash":2120,"effective":2120,"points":null,"program":null}
 ]
