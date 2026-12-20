@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797706320836,
+ "generatedAt": 1797728889022,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -65,73 +65,10 @@
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
-  },
-  {
-   "id": "1bjaaln",
-   "type": "protected",
-   "travelDate": "2026-12-27",
-   "cash": 2120,
-   "effective": 2120,
-   "departAt": "2026-12-27T19:40",
-   "arriveAt": "2026-12-28T23:55",
-   "durationMin": 1695,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU→VCP",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "NAT",
-     "departAt": "2026-12-27T19:40",
-     "arriveAt": "2026-12-28T23:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2120,
-     "flights": [
-      "LA 4615",
-      "LA 3237",
-      "LA 3992"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 75700
-   },
-   "payment": {
-    "cashPart": 2120,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.13,
-    "level": "boa",
-    "label": "Bom preço",
-    "reference": 2438,
-    "savings": 318,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDQ0ZCcgcIARIDTkFUQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-NAT",
-   "observedAt": 1797578230772,
-   "dest": "NAT",
-   "city": "Natal",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
   }
  ],
  "monitor": {
-  "at": 1797706320834,
+  "at": 1797728888980,
   "ms": 0,
   "scanned": 0,
   "reason": "agendado",
