@@ -39,64 +39,6 @@
  "mode": "serpapi",
  "recent": [
   {
-   "id": "1xlnwwk",
-   "type": "protected",
-   "travelDate": "2026-12-28",
-   "cash": 2150,
-   "effective": 2150,
-   "departAt": "2026-12-28T19:40",
-   "arriveAt": "2026-12-29T23:40",
-   "durationMin": 1680,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "MCZ",
-     "departAt": "2026-12-28T19:40",
-     "arriveAt": "2026-12-29T23:40",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2150,
-     "flights": [
-      "LA 4615",
-      "LA 4579",
-      "LA 3742"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 76800
-   },
-   "payment": {
-    "cashPart": 2150,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.142,
-    "level": "boa",
-    "label": "Bom preço",
-    "reference": 2505,
-    "savings": 355,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-MCZ",
-   "observedAt": 1797663604134
-  },
-  {
    "id": "manuom",
    "type": "self",
    "travelDate": "2026-12-31",

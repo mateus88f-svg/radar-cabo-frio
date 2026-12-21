@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797793055295,
+ "generatedAt": 1797817213263,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -80,69 +80,6 @@
    "direction": "out"
   },
   {
-   "id": "1xlnwwk",
-   "type": "protected",
-   "travelDate": "2026-12-28",
-   "cash": 2150,
-   "effective": 2150,
-   "departAt": "2026-12-28T19:40",
-   "arriveAt": "2026-12-29T23:40",
-   "durationMin": 1680,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "MCZ",
-     "departAt": "2026-12-28T19:40",
-     "arriveAt": "2026-12-29T23:40",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 2150,
-     "flights": [
-      "LA 4615",
-      "LA 4579",
-      "LA 3742"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 76800
-   },
-   "payment": {
-    "cashPart": 2150,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.142,
-    "level": "boa",
-    "label": "Bom preço",
-    "reference": 2505,
-    "savings": 355,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-MCZ",
-   "observedAt": 1797663604134,
-   "dest": "MCZ",
-   "city": "Maceió",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
    "id": "1ytgqkp",
    "type": "self",
    "travelDate": "2026-12-31",
@@ -218,8 +155,8 @@
   }
  ],
  "monitor": {
-  "at": 1797793055294,
-  "ms": 0,
+  "at": 1797817213261,
+  "ms": 1,
   "scanned": 0,
   "reason": "agendado",
   "error": "Cota de hoje do monitor já usada (5 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
