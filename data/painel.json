@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797902168169,
+ "generatedAt": 1797924105063,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -63,6 +63,68 @@
    "direction": "back"
   },
   {
+   "id": "1s1jblh",
+   "type": "protected",
+   "travelDate": "2027-01-01",
+   "cash": 1282,
+   "effective": 1282,
+   "departAt": "2027-01-01T19:40",
+   "arriveAt": "2027-01-02T18:45",
+   "durationMin": 1385,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "REC",
+     "departAt": "2027-01-01T19:40",
+     "arriveAt": "2027-01-02T18:45",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1282,
+     "flights": [
+      "LA 4615",
+      "LA 3676"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 45800
+   },
+   "payment": {
+    "cashPart": 1282,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.724,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4645,
+    "savings": 3363,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ0ZCcgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-REC",
+   "observedAt": 1797924099152,
+   "dest": "REC",
+   "city": "Recife",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
+  },
+  {
    "id": "1pyw0rz",
    "type": "direct",
    "travelDate": "2027-01-01",
@@ -117,6 +179,68 @@
    "observedAt": 1797838681387,
    "dest": "GRU",
    "city": "São Paulo",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
+  },
+  {
+   "id": "125mrwh",
+   "type": "protected",
+   "travelDate": "2027-01-01",
+   "cash": 1608,
+   "effective": 1608,
+   "departAt": "2027-01-01T19:40",
+   "arriveAt": "2027-01-02T10:25",
+   "durationMin": 885,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "FOR",
+     "departAt": "2027-01-01T19:40",
+     "arriveAt": "2027-01-02T10:25",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1608,
+     "flights": [
+      "LA 4615",
+      "LA 3682"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 57400
+   },
+   "payment": {
+    "cashPart": 1608,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.66,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4730,
+    "savings": 3122,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ0ZCcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-FOR",
+   "observedAt": 1797924103716,
+   "dest": "FOR",
+   "city": "Fortaleza",
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
@@ -185,20 +309,20 @@
   }
  ],
  "monitor": {
-  "at": 1797902168167,
-  "ms": 0,
-  "scanned": 0,
+  "at": 1797924090482,
+  "ms": 13235,
+  "scanned": 2,
   "reason": "agendado",
-  "error": "Cota de hoje do monitor já usada (5 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
+  "error": null,
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
  },
  "usage": {
-  "day": "2026-12-21",
-  "calls": 5,
+  "day": "2026-12-22",
+  "calls": 7,
   "max": 300,
-  "month": 170,
+  "month": 177,
   "monthMax": 240,
   "monitorToday": 5
  },
