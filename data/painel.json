@@ -1,67 +1,8 @@
 {
- "generatedAt": 1797966230456,
+ "generatedAt": 1797988762114,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
-  {
-   "id": "2t2obd",
-   "type": "direct",
-   "travelDate": "2027-01-01",
-   "cash": 702,
-   "effective": 702,
-   "departAt": "2027-01-01T17:50",
-   "arriveAt": "2027-01-01T18:55",
-   "durationMin": 65,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "protected": false,
-   "legs": [
-    {
-     "origin": "GRU",
-     "destination": "CFB",
-     "departAt": "2027-01-01T17:50",
-     "arriveAt": "2027-01-01T18:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 702,
-     "flights": [
-      "LA 4614"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 25100
-   },
-   "payment": {
-    "cashPart": 702,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.81,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 3693,
-    "savings": 2991,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDR1JVcgcIARIDQ0ZCQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "GRU-CFB",
-   "observedAt": 1797838683920,
-   "dest": "GRU",
-   "city": "São Paulo",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "back"
-  },
   {
    "id": "1s1jblh",
    "type": "protected",
@@ -120,65 +61,6 @@
    "observedAt": 1797924099152,
    "dest": "REC",
    "city": "Recife",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "1pyw0rz",
-   "type": "direct",
-   "travelDate": "2027-01-01",
-   "cash": 997,
-   "effective": 997,
-   "departAt": "2027-01-01T19:40",
-   "arriveAt": "2027-01-01T21:00",
-   "durationMin": 80,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "protected": false,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "GRU",
-     "departAt": "2027-01-01T19:40",
-     "arriveAt": "2027-01-01T21:00",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 997,
-     "flights": [
-      "LA 4615"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 35600
-   },
-   "payment": {
-    "cashPart": 997,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.724,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 3606,
-    "savings": 2609,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-GRU",
-   "observedAt": 1797838681387,
-   "dest": "GRU",
-   "city": "São Paulo",
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
@@ -244,73 +126,11 @@
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
-  },
-  {
-   "id": "qjqpb6",
-   "type": "protected",
-   "travelDate": "2027-01-01",
-   "cash": 1589,
-   "effective": 1589,
-   "departAt": "2027-01-01T19:40",
-   "arriveAt": "2027-01-02T08:55",
-   "durationMin": 795,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU→CGH",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "SSA",
-     "departAt": "2027-01-01T19:40",
-     "arriveAt": "2027-01-02T08:55",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1589,
-     "flights": [
-      "LA 4615",
-      "LA 3622"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 56800
-   },
-   "payment": {
-    "cashPart": 1589,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.609,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 4059,
-    "savings": 2470,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDQ0ZCcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-SSA",
-   "observedAt": 1797838687926,
-   "dest": "SSA",
-   "city": "Salvador",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
   }
  ],
  "monitor": {
-  "at": 1797966230453,
-  "ms": 1,
+  "at": 1797988762112,
+  "ms": 0,
   "scanned": 0,
   "reason": "agendado",
   "error": "Cota de hoje do monitor já usada (5 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
