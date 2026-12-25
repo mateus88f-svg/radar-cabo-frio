@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798183278041,
+ "generatedAt": 1798203709736,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -309,11 +309,11 @@
   }
  ],
  "monitor": {
-  "at": 1798183270713,
-  "ms": 6102,
-  "scanned": 3,
+  "at": 1798203709734,
+  "ms": 0,
+  "scanned": 0,
   "reason": "agendado",
-  "error": null,
+  "error": "Cota de hoje do monitor já usada (5 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
