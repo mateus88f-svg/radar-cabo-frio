@@ -1,132 +1,8 @@
 {
- "generatedAt": 1798138727574,
+ "generatedAt": 1798161448100,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
-  {
-   "id": "fqmo2d",
-   "type": "protected",
-   "travelDate": "2027-01-03",
-   "cash": 1571,
-   "effective": 1571,
-   "departAt": "2027-01-03T19:40",
-   "arriveAt": "2027-01-04T02:10",
-   "durationMin": 390,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": false,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "MCZ",
-     "departAt": "2027-01-03T19:40",
-     "arriveAt": "2027-01-04T02:10",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1571,
-     "flights": [
-      "LA 4615",
-      "LA 4772"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 56100
-   },
-   "payment": {
-    "cashPart": 1571,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.645,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 4426,
-    "savings": 2855,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-MCZ",
-   "observedAt": 1798010491539,
-   "dest": "MCZ",
-   "city": "Maceió",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "5t382a",
-   "type": "protected",
-   "travelDate": "2027-01-03",
-   "cash": 1902,
-   "effective": 1902,
-   "departAt": "2027-01-03T19:40",
-   "arriveAt": "2027-01-04T03:00",
-   "durationMin": 440,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": false,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "NAT",
-     "departAt": "2027-01-03T19:40",
-     "arriveAt": "2027-01-04T03:00",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1902,
-     "flights": [
-      "LA 4615",
-      "LA 3444"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 67900
-   },
-   "payment": {
-    "cashPart": 1902,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.547,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 4199,
-    "savings": 2297,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDQ0ZCcgcIARIDTkFUQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-NAT",
-   "observedAt": 1798010483755,
-   "dest": "NAT",
-   "city": "Natal",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
   {
    "id": "y2eu5",
    "type": "protected",
@@ -253,7 +129,7 @@
   }
  ],
  "monitor": {
-  "at": 1798138727571,
+  "at": 1798161448097,
   "ms": 1,
   "scanned": 0,
   "reason": "agendado",
