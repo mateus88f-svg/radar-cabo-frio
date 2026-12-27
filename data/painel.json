@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798334077223,
+ "generatedAt": 1798355313658,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
@@ -126,23 +126,149 @@
    "country": "Brasil",
    "region": "nacional",
    "direction": "out"
+  },
+  {
+   "id": "1xmkpz5",
+   "type": "protected",
+   "travelDate": "2027-01-10",
+   "cash": 2075,
+   "effective": 2075,
+   "departAt": "2027-01-10T19:40",
+   "arriveAt": "2027-01-12T11:45",
+   "durationMin": 2405,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU→CGH",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "NAT",
+     "departAt": "2027-01-10T19:40",
+     "arriveAt": "2027-01-12T11:45",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2075,
+     "flights": [
+      "LA 4615",
+      "LA 3712",
+      "LA 3758"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 74100
+   },
+   "payment": {
+    "cashPart": 2075,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.49,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4068,
+    "savings": 1993,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEwagcIARIDQ0ZCcgcIARIDTkFUQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-NAT",
+   "observedAt": 1798355305723,
+   "dest": "NAT",
+   "city": "Natal",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
+  },
+  {
+   "id": "1az8d2f",
+   "type": "protected",
+   "travelDate": "2027-01-10",
+   "cash": 2374,
+   "effective": 2374,
+   "departAt": "2027-01-10T19:40",
+   "arriveAt": "2027-01-11T23:40",
+   "durationMin": 1680,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU→VCP",
+   "overnight": true,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "MCZ",
+     "departAt": "2027-01-10T19:40",
+     "arriveAt": "2027-01-11T23:40",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 2374,
+     "flights": [
+      "LA 4615",
+      "LA 3237",
+      "LA 3742"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 84800
+   },
+   "payment": {
+    "cashPart": 2374,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.443,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 4261,
+    "savings": 1887,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEwagcIARIDQ0ZCcgcIARIDTUNaQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-MCZ",
+   "observedAt": 1798355312570,
+   "dest": "MCZ",
+   "city": "Maceió",
+   "country": "Brasil",
+   "region": "nacional",
+   "direction": "out"
   }
  ],
  "monitor": {
-  "at": 1798334077221,
-  "ms": 0,
-  "scanned": 0,
+  "at": 1798355301413,
+  "ms": 11158,
+  "scanned": 2,
   "reason": "agendado",
-  "error": "Cota de hoje do monitor já usada (5 consultas; o plano grátis da SerpApi tem 240 por mês). Continua amanhã.",
+  "error": null,
   "intervalHours": 6,
   "datesPerTick": 1,
   "watching": 9
  },
  "usage": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "calls": 7,
   "max": 300,
-  "month": 203,
+  "month": 210,
   "monthMax": 240,
   "monitorToday": 5
  },
