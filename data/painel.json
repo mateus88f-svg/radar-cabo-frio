@@ -1,132 +1,8 @@
 {
- "generatedAt": 1798397680178,
+ "generatedAt": 1798421019347,
  "demo": false,
  "provider": "Google Flights (SerpApi)",
  "board": [
-  {
-   "id": "5fwe8b",
-   "type": "protected",
-   "travelDate": "2027-01-08",
-   "cash": 1282,
-   "effective": 1282,
-   "departAt": "2027-01-08T19:40",
-   "arriveAt": "2027-01-09T18:45",
-   "durationMin": 1385,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "REC",
-     "departAt": "2027-01-08T19:40",
-     "arriveAt": "2027-01-09T18:45",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1282,
-     "flights": [
-      "LA 4615",
-      "LA 3676"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 45800
-   },
-   "payment": {
-    "cashPart": 1282,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.707,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 4377,
-    "savings": 3095,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDQ0ZCcgcIARIDUkVDQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-REC",
-   "observedAt": 1798268999508,
-   "dest": "REC",
-   "city": "Recife",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
-  {
-   "id": "ulyhhj",
-   "type": "protected",
-   "travelDate": "2027-01-08",
-   "cash": 1608,
-   "effective": 1608,
-   "departAt": "2027-01-08T19:40",
-   "arriveAt": "2027-01-09T10:25",
-   "durationMin": 885,
-   "carriers": [
-    "LA"
-   ],
-   "carrierNames": [
-    "LATAM"
-   ],
-   "mixed": false,
-   "connectionAt": "GRU",
-   "overnight": true,
-   "protected": true,
-   "legs": [
-    {
-     "origin": "CFB",
-     "destination": "FOR",
-     "departAt": "2027-01-08T19:40",
-     "arriveAt": "2027-01-09T10:25",
-     "carriers": [
-      "LA"
-     ],
-     "cash": 1608,
-     "flights": [
-      "LA 4615",
-      "LA 3682"
-     ]
-    }
-   ],
-   "allPoints": null,
-   "pointsEquivalent": {
-    "program": "latampass",
-    "points": 57400
-   },
-   "payment": {
-    "cashPart": 1608,
-    "pointsParts": [],
-    "taxes": 0
-   },
-   "deal": {
-    "pct": 0.641,
-    "level": "imperdivel",
-    "label": "Oportunidade imperdível",
-    "reference": 4482,
-    "savings": 2874,
-    "recordLow": false
-   },
-   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDQ0ZCcgcIARIDRk9SQAFIAXABmAEC&tfu=EgIIAQ",
-   "route": "CFB-FOR",
-   "observedAt": 1798269001684,
-   "dest": "FOR",
-   "city": "Fortaleza",
-   "country": "Brasil",
-   "region": "nacional",
-   "direction": "out"
-  },
   {
    "id": "1xmkpz5",
    "type": "protected",
@@ -255,7 +131,7 @@
   }
  ],
  "monitor": {
-  "at": 1798397680175,
+  "at": 1798421019344,
   "ms": 1,
   "scanned": 0,
   "reason": "agendado",
