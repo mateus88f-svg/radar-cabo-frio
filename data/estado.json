@@ -1,15 +1,1200 @@
 {
- "cache": {},
+ "cache": {
+  "serpapi|CFB|GRU|2027-01-11|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2027-01-11T19:40",
+     "arriveAt": "2027-01-11T21:00",
+     "durationMin": 80,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2027-01-11T19:40",
+       "arriveAt": "2027-01-11T21:00",
+       "durationMin": 80
+      }
+     ],
+     "cash": 1387,
+     "awards": [],
+     "typical": [
+      620,
+      8300
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4615@2027-01-11T19:40"
+    }
+   ],
+   "exp": 1798540373968
+  },
+  "serpapi|GRU|CFB|2027-01-11|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "CFB",
+     "departAt": "2027-01-11T17:50",
+     "arriveAt": "2027-01-11T18:55",
+     "durationMin": 65,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4614",
+       "origin": "GRU",
+       "destination": "CFB",
+       "departAt": "2027-01-11T17:50",
+       "arriveAt": "2027-01-11T18:55",
+       "durationMin": 65
+      }
+     ],
+     "cash": 702,
+     "awards": [],
+     "typical": [
+      450,
+      8000
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDQ0ZCQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4614@2027-01-11T17:50"
+    }
+   ],
+   "exp": 1798540374959
+  },
+  "serpapi|GRU|SSA|2027-01-12|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T10:00",
+     "arriveAt": "2027-01-12T14:50",
+     "durationMin": 290,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4570",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-12T10:00",
+       "arriveAt": "2027-01-12T11:10",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4300",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-12T13:05",
+       "arriveAt": "2027-01-12T14:50",
+       "durationMin": 105
+      }
+     ],
+     "cash": 1345,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD4570@2027-01-12T10:00+AD4300@2027-01-12T13:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T11:00",
+     "arriveAt": "2027-01-12T13:20",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3652",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T11:00",
+       "arriveAt": "2027-01-12T13:20",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3652@2027-01-12T11:00"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T11:40",
+     "arriveAt": "2027-01-12T14:00",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1352",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T11:40",
+       "arriveAt": "2027-01-12T14:00",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31352@2027-01-12T11:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T13:55",
+     "arriveAt": "2027-01-12T19:40",
+     "durationMin": 345,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "5031",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-12T13:55",
+       "arriveAt": "2027-01-12T15:05",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2484",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-12T17:55",
+       "arriveAt": "2027-01-12T19:40",
+       "durationMin": 105
+      }
+     ],
+     "cash": 1345,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD5031@2027-01-12T13:55+AD2484@2027-01-12T17:55"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T21:25",
+     "arriveAt": "2027-01-13T01:25",
+     "durationMin": 240,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2881",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-12T21:25",
+       "arriveAt": "2027-01-12T22:35",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2752",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-12T23:40",
+       "arriveAt": "2027-01-13T01:25",
+       "durationMin": 105
+      }
+     ],
+     "cash": 1345,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD2881@2027-01-12T21:25+AD2752@2027-01-12T23:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T08:05",
+     "arriveAt": "2027-01-12T10:25",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4722",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T08:05",
+       "arriveAt": "2027-01-12T10:25",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4722@2027-01-12T08:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T10:05",
+     "arriveAt": "2027-01-12T12:25",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1690",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T10:05",
+       "arriveAt": "2027-01-12T12:25",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31690@2027-01-12T10:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T13:50",
+     "arriveAt": "2027-01-12T16:10",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3548",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T13:50",
+       "arriveAt": "2027-01-12T16:10",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3548@2027-01-12T13:50"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T14:25",
+     "arriveAt": "2027-01-12T16:45",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1692",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T14:25",
+       "arriveAt": "2027-01-12T16:45",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31692@2027-01-12T14:25"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T16:10",
+     "arriveAt": "2027-01-12T18:30",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3354",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T16:10",
+       "arriveAt": "2027-01-12T18:30",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3354@2027-01-12T16:10"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T17:00",
+     "arriveAt": "2027-01-12T19:25",
+     "durationMin": 145,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1356",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T17:00",
+       "arriveAt": "2027-01-12T19:25",
+       "durationMin": 145
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31356@2027-01-12T17:00"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T17:45",
+     "arriveAt": "2027-01-12T20:00",
+     "durationMin": 135,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3346",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T17:45",
+       "arriveAt": "2027-01-12T20:00",
+       "durationMin": 135
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3346@2027-01-12T17:45"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T20:50",
+     "arriveAt": "2027-01-12T23:10",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3598",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T20:50",
+       "arriveAt": "2027-01-12T23:10",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3598@2027-01-12T20:50"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T22:05",
+     "arriveAt": "2027-01-13T00:25",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1696",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T22:05",
+       "arriveAt": "2027-01-13T00:25",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31696@2027-01-12T22:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T22:20",
+     "arriveAt": "2027-01-13T00:40",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "9034",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T22:20",
+       "arriveAt": "2027-01-13T00:40",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA9034@2027-01-12T22:20"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T23:20",
+     "arriveAt": "2027-01-13T01:40",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4564",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-12T23:20",
+       "arriveAt": "2027-01-13T01:40",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1358,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4564@2027-01-12T23:20"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-12T06:00",
+     "arriveAt": "2027-01-12T09:40",
+     "durationMin": 220,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4522",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-12T06:00",
+       "arriveAt": "2027-01-12T07:10",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2738",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-12T07:55",
+       "arriveAt": "2027-01-12T09:40",
+       "durationMin": 105
+      }
+     ],
+     "cash": 2433,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD4522@2027-01-12T06:00+AD2738@2027-01-12T07:55"
+    }
+   ],
+   "exp": 1798540376600
+  },
+  "serpapi|CFB|SSA|2027-01-11|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "CFB",
+     "destination": "SSA",
+     "departAt": "2027-01-11T19:40",
+     "arriveAt": "2027-01-12T00:40",
+     "durationMin": 300,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4615",
+       "origin": "CFB",
+       "destination": "GRU",
+       "departAt": "2027-01-11T19:40",
+       "arriveAt": "2027-01-11T21:00",
+       "durationMin": 80
+      },
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "9034",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T22:20",
+       "arriveAt": "2027-01-12T00:40",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1794,
+     "awards": [],
+     "typical": [
+      1050,
+      5100
+     ],
+     "priceLevel": "typical",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQ0ZCcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 1,
+     "key": "serpapi:LA4615@2027-01-11T19:40+LA9034@2027-01-11T22:20"
+    }
+   ],
+   "exp": 1798540377206
+  },
+  "serpapi|GRU|SSA|2027-01-11|economy": {
+   "v": [
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T10:05",
+     "arriveAt": "2027-01-11T12:25",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1690",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T10:05",
+       "arriveAt": "2027-01-11T12:25",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31690@2027-01-11T10:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T11:00",
+     "arriveAt": "2027-01-11T13:20",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3652",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T11:00",
+       "arriveAt": "2027-01-11T13:20",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3652@2027-01-11T11:00"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T14:25",
+     "arriveAt": "2027-01-11T16:45",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1692",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T14:25",
+       "arriveAt": "2027-01-11T16:45",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31692@2027-01-11T14:25"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T08:10",
+     "arriveAt": "2027-01-11T10:30",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "9020",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T08:10",
+       "arriveAt": "2027-01-11T10:30",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G39020@2027-01-11T08:10"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T13:50",
+     "arriveAt": "2027-01-11T16:10",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3548",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T13:50",
+       "arriveAt": "2027-01-11T16:10",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3548@2027-01-11T13:50"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T17:00",
+     "arriveAt": "2027-01-11T19:25",
+     "durationMin": 145,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1356",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T17:00",
+       "arriveAt": "2027-01-11T19:25",
+       "durationMin": 145
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31356@2027-01-11T17:00"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T17:45",
+     "arriveAt": "2027-01-11T20:00",
+     "durationMin": 135,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3346",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T17:45",
+       "arriveAt": "2027-01-11T20:00",
+       "durationMin": 135
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3346@2027-01-11T17:45"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T20:55",
+     "arriveAt": "2027-01-11T23:15",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "3598",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T20:55",
+       "arriveAt": "2027-01-11T23:15",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA3598@2027-01-11T20:55"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T22:05",
+     "arriveAt": "2027-01-12T00:25",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "G3",
+       "carrierName": "Gol",
+       "flightNo": "1696",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T22:05",
+       "arriveAt": "2027-01-12T00:25",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "G3"
+     ],
+     "stops": 0,
+     "key": "serpapi:G31696@2027-01-11T22:05"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T22:20",
+     "arriveAt": "2027-01-12T00:40",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "9034",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T22:20",
+       "arriveAt": "2027-01-12T00:40",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA9034@2027-01-11T22:20"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T23:20",
+     "arriveAt": "2027-01-12T01:40",
+     "durationMin": 140,
+     "segments": [
+      {
+       "carrier": "LA",
+       "carrierName": "LATAM",
+       "flightNo": "4564",
+       "origin": "GRU",
+       "destination": "SSA",
+       "departAt": "2027-01-11T23:20",
+       "arriveAt": "2027-01-12T01:40",
+       "durationMin": 140
+      }
+     ],
+     "cash": 1734,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "LA"
+     ],
+     "stops": 0,
+     "key": "serpapi:LA4564@2027-01-11T23:20"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T21:10",
+     "arriveAt": "2027-01-12T01:25",
+     "durationMin": 255,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2881",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-11T21:10",
+       "arriveAt": "2027-01-11T22:20",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2752",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-11T23:40",
+       "arriveAt": "2027-01-12T01:25",
+       "durationMin": 105
+      }
+     ],
+     "cash": 1834,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD2881@2027-01-11T21:10+AD2752@2027-01-11T23:40"
+    },
+    {
+     "provider": "serpapi",
+     "origin": "GRU",
+     "destination": "SSA",
+     "departAt": "2027-01-11T06:00",
+     "arriveAt": "2027-01-11T09:40",
+     "durationMin": 220,
+     "segments": [
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "4522",
+       "origin": "GRU",
+       "destination": "CNF",
+       "departAt": "2027-01-11T06:00",
+       "arriveAt": "2027-01-11T07:10",
+       "durationMin": 70
+      },
+      {
+       "carrier": "AD",
+       "carrierName": "Azul",
+       "flightNo": "2738",
+       "origin": "CNF",
+       "destination": "SSA",
+       "departAt": "2027-01-11T07:55",
+       "arriveAt": "2027-01-11T09:40",
+       "durationMin": 105
+      }
+     ],
+     "cash": 1924,
+     "awards": [],
+     "typical": [
+      335,
+      870
+     ],
+     "priceLevel": "high",
+     "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+     "carriers": [
+      "AD"
+     ],
+     "stops": 1,
+     "key": "serpapi:AD4522@2027-01-11T06:00+AD2738@2027-01-11T07:55"
+    }
+   ],
+   "exp": 1798540381207
+  }
+ },
  "usage": {
-  "day": "2026-12-28",
-  "calls": 7,
+  "day": "2026-12-29",
+  "calls": 5,
   "month": "2026-12",
-  "monthCalls": 217
+  "monthCalls": 222
  },
  "cursors": {
-  "1": 7,
-  "2": 7,
-  "3": 7,
+  "1": 8,
+  "2": 8,
+  "3": 8,
   "4": 7,
   "5": 7,
   "6": 7,
@@ -21,9 +1206,9 @@
   "12": 1
  },
  "lastScan": {
-  "1": 1798183270714,
-  "2": 1798183272035,
-  "3": 1798183273922,
+  "1": 1798529572430,
+  "2": 1798529574003,
+  "3": 1798529574959,
   "4": 1798268993442,
   "5": 1798268999614,
   "6": 1798355301414,
@@ -34,7 +1219,7 @@
   "11": 1796611626294,
   "12": 1796611629313
  },
- "watchCursor": 0,
+ "watchCursor": 3,
  "telegramHello": "69c9e3cf135b907b",
  "mode": "serpapi",
  "recent": [
@@ -151,6 +1336,171 @@
    "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTEwagcIARIDQ0ZCcgcIARIDRkxOQAFIAXABmAEC&tfu=EgIIAQ",
    "route": "CFB-FLN",
    "observedAt": 1798443704354
+  },
+  {
+   "id": "15wtkga",
+   "type": "direct",
+   "travelDate": "2027-01-11",
+   "cash": 1387,
+   "effective": 1387,
+   "departAt": "2027-01-11T19:40",
+   "arriveAt": "2027-01-11T21:00",
+   "durationMin": 80,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "GRU",
+     "departAt": "2027-01-11T19:40",
+     "arriveAt": "2027-01-11T21:00",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1387,
+     "flights": [
+      "LA 4615"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 49500
+   },
+   "payment": {
+    "cashPart": 1387,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.553,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 3103,
+    "savings": 1716,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQ0ZCcgcIARIDR1JVQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-GRU",
+   "observedAt": 1798529573969
+  },
+  {
+   "id": "1swehzo",
+   "type": "direct",
+   "travelDate": "2027-01-11",
+   "cash": 702,
+   "effective": 702,
+   "departAt": "2027-01-11T17:50",
+   "arriveAt": "2027-01-11T18:55",
+   "durationMin": 65,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "protected": false,
+   "legs": [
+    {
+     "origin": "GRU",
+     "destination": "CFB",
+     "departAt": "2027-01-11T17:50",
+     "arriveAt": "2027-01-11T18:55",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 702,
+     "flights": [
+      "LA 4614"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 25100
+   },
+   "payment": {
+    "cashPart": 702,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.785,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 3271,
+    "savings": 2569,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDR1JVcgcIARIDQ0ZCQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "GRU-CFB",
+   "observedAt": 1798529574959
+  },
+  {
+   "id": "9zujfa",
+   "type": "protected",
+   "travelDate": "2027-01-11",
+   "cash": 1794,
+   "effective": 1794,
+   "departAt": "2027-01-11T19:40",
+   "arriveAt": "2027-01-12T00:40",
+   "durationMin": 300,
+   "carriers": [
+    "LA"
+   ],
+   "carrierNames": [
+    "LATAM"
+   ],
+   "mixed": false,
+   "connectionAt": "GRU",
+   "overnight": false,
+   "protected": true,
+   "legs": [
+    {
+     "origin": "CFB",
+     "destination": "SSA",
+     "departAt": "2027-01-11T19:40",
+     "arriveAt": "2027-01-12T00:40",
+     "carriers": [
+      "LA"
+     ],
+     "cash": 1794,
+     "flights": [
+      "LA 4615",
+      "LA 9034"
+     ]
+    }
+   ],
+   "allPoints": null,
+   "pointsEquivalent": {
+    "program": "latampass",
+    "points": 64100
+   },
+   "payment": {
+    "cashPart": 1794,
+    "pointsParts": [],
+    "taxes": 0
+   },
+   "deal": {
+    "pct": 0.515,
+    "level": "imperdivel",
+    "label": "Oportunidade imperdível",
+    "reference": 3701,
+    "savings": 1907,
+    "recordLow": false
+   },
+   "bookingUrl": "https://www.google.com/travel/flights?hl=pt&gl=br&curr=BRL&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQ0ZCcgcIARIDU1NBQAFIAXABmAEC&tfu=EgIIAQ",
+   "route": "CFB-SSA",
+   "observedAt": 1798529581208
   }
  ]
 }
