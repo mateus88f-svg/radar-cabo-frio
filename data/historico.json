@@ -64,5 +64,7 @@
 {"route":"CFB-MCZ","travelDate":"2027-01-15","observedAt":1798701910861,"cash":1314,"effective":1314,"points":null,"program":null},
 {"route":"CFB-BPS","travelDate":"2027-01-15","observedAt":1798701913856,"cash":1391,"effective":1391,"points":null,"program":null},
 {"route":"CFB-FLN","travelDate":"2027-01-15","observedAt":1798788374315,"cash":1683,"effective":1683,"points":null,"program":null},
-{"route":"CFB-GRU","travelDate":"2027-01-17","observedAt":1798788375457,"cash":2751,"effective":2751,"points":null,"program":null}
+{"route":"CFB-GRU","travelDate":"2027-01-17","observedAt":1798788375457,"cash":2751,"effective":2751,"points":null,"program":null},
+{"route":"GRU-CFB","travelDate":"2027-01-18","observedAt":1798873714653,"cash":599,"effective":599,"points":null,"program":null},
+{"route":"CFB-SSA","travelDate":"2027-01-18","observedAt":1798873718584,"cash":1743,"effective":1743,"points":null,"program":null}
 ]
